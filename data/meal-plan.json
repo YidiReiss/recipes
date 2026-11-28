@@ -3896,6 +3896,10 @@
             ]
           },
           "dinner": {
+            "recipe": null,
+            "custom": null,
+            "skipped": false,
+            "note": "",
             "dishes": [
               {
                 "custom": "Burgers",
@@ -3904,10 +3908,16 @@
                 "drafted": false,
                 "reason": null,
                 "locked": true
+              },
+              {
+                "custom": "Burgers",
+                "leftovers": false,
+                "cookDate": null,
+                "drafted": false,
+                "reason": null,
+                "locked": true
               }
-            ],
-            "skipped": false,
-            "note": ""
+            ]
           }
         },
         {
