@@ -3786,17 +3786,7 @@
             "recipe": null,
             "custom": null,
             "skipped": false,
-            "note": "",
-            "dishes": [
-              {
-                "recipe": "christina-contis-pasta-caprese",
-                "leftovers": false,
-                "cookDate": null,
-                "drafted": true,
-                "locked": false,
-                "reason": "Favorite · Leftovers cover a lunch"
-              }
-            ]
+            "note": ""
           }
         },
         {
@@ -3805,17 +3795,7 @@
             "custom": null,
             "skipped": false,
             "note": "",
-            "dishes": [
-              {
-                "recipe": "christina-contis-pasta-caprese",
-                "leftovers": true,
-                "cookDate": null,
-                "drafted": true,
-                "locked": false,
-                "variant": null,
-                "reason": "Leftovers from a dinner this week"
-              }
-            ]
+            "dishes": []
           },
           "dinner": {
             "recipe": null,
@@ -3988,6 +3968,12 @@
       },
       "carryInPool": {},
       "lunchWarnings": [
+        {
+          "day": 1,
+          "kind": "uncovered",
+          "have": 0,
+          "need": 2
+        },
         {
           "day": 5,
           "kind": "uncovered",
