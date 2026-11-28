@@ -2552,7 +2552,7 @@
   },
   {
     "id": "makie-fray-grilled-chicken",
-    "title": "Makie/Fray Grilled Chicken",
+    "title": "Grilled Pargiot",
     "banner_image": "assets/images/makie-fray-grilled-chicken.jpg",
     "kosher_status": "meat",
     "kosher_for_passover": false,
@@ -2572,7 +2572,7 @@
     "needs_side": false,
     "tags_need_review": true,
     "photo_generated": false,
-    "pdf_stale": false,
+    "pdf_stale": true,
     "search_text": "pargiot (dark chicken cutlets) olive oil honey mustard (Grey Poupon Dijon) garlic powder salt black pepper onion powder dried parsley jerusalem mix Honey: card says 1/4 C, amended in blue ink to 2 1/2 tbsp — used the amended amount (flagged for review). Mustard's 'grey poupon-mild or coarse…' is cut off in the photo.",
     "ingredients_text": "pargiot (dark chicken cutlets) olive oil honey mustard (Grey Poupon Dijon) garlic powder salt black pepper onion powder dried parsley jerusalem mix"
   },
