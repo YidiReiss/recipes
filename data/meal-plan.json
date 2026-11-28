@@ -3824,12 +3824,12 @@
             "note": "",
             "dishes": [
               {
-                "recipe": "salmon-loaf-en-croute-with-cucumber-dill-sauce",
+                "recipe": "saucy-salmon-bites",
                 "leftovers": false,
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Fish / veg night · Favorite · Not made in 6 wks · Leftovers cover a lunch"
+                "reason": "Favorite · Leftovers cover a lunch"
               }
             ]
           }
@@ -3842,7 +3842,7 @@
             "note": "",
             "dishes": [
               {
-                "recipe": "salmon-loaf-en-croute-with-cucumber-dill-sauce",
+                "recipe": "saucy-salmon-bites",
                 "leftovers": true,
                 "cookDate": null,
                 "drafted": true,
@@ -3912,7 +3912,7 @@
             "note": "",
             "dishes": [
               {
-                "recipe": "salmon-loaf-en-croute-with-cucumber-dill-sauce",
+                "recipe": "penne-alla-vodka",
                 "leftovers": true,
                 "cookDate": null,
                 "drafted": true,
@@ -3945,17 +3945,7 @@
             "custom": null,
             "skipped": false,
             "note": "",
-            "dishes": [
-              {
-                "recipe": "penne-alla-vodka",
-                "leftovers": true,
-                "cookDate": null,
-                "drafted": true,
-                "locked": false,
-                "variant": null,
-                "reason": "Leftovers from a dinner this week"
-              }
-            ]
+            "dishes": []
           },
           "dinner": {
             "recipe": null,
@@ -4007,7 +3997,14 @@
         "useUp": []
       },
       "carryInPool": {},
-      "lunchWarnings": [],
+      "lunchWarnings": [
+        {
+          "day": 5,
+          "kind": "uncovered",
+          "have": 0,
+          "need": 1
+        }
+      ],
       "haveGenerated": [],
       "manualItems": [],
       "optionalPromoted": []
