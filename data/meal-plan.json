@@ -3789,12 +3789,12 @@
             "note": "",
             "dishes": [
               {
-                "recipe": "simple-sesame-noodles",
+                "recipe": "christina-contis-pasta-caprese",
                 "leftovers": false,
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Favorite · Not made in 6 wks · Leftovers cover a lunch"
+                "reason": "Favorite · Leftovers cover a lunch"
               }
             ]
           }
@@ -3807,7 +3807,7 @@
             "note": "",
             "dishes": [
               {
-                "recipe": "simple-sesame-noodles",
+                "recipe": "christina-contis-pasta-caprese",
                 "leftovers": true,
                 "cookDate": null,
                 "drafted": true,
@@ -3877,7 +3877,7 @@
             "note": "",
             "dishes": [
               {
-                "recipe": "simple-sesame-noodles",
+                "recipe": "cornflake-chicken",
                 "leftovers": true,
                 "cookDate": null,
                 "drafted": true,
@@ -3912,7 +3912,7 @@
             "note": "",
             "dishes": [
               {
-                "recipe": "simple-sesame-noodles",
+                "recipe": "salmon-loaf-en-croute-with-cucumber-dill-sauce",
                 "leftovers": true,
                 "cookDate": null,
                 "drafted": true,
@@ -3947,7 +3947,7 @@
             "note": "",
             "dishes": [
               {
-                "recipe": "salmon-loaf-en-croute-with-cucumber-dill-sauce",
+                "recipe": "penne-alla-vodka",
                 "leftovers": true,
                 "cookDate": null,
                 "drafted": true,
