@@ -3783,25 +3783,31 @@
             "note": ""
           },
           "dinner": {
+            "recipe": null,
+            "custom": null,
+            "skipped": false,
+            "note": "",
             "dishes": [
               {
-                "recipe": "christina-contis-pasta-caprese",
+                "recipe": "simple-sesame-noodles",
                 "leftovers": false,
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Pasta night · Favorite · Leftovers cover a lunch"
+                "reason": "Favorite · Not made in 6 wks · Leftovers cover a lunch"
               }
-            ],
-            "skipped": false,
-            "note": ""
+            ]
           }
         },
         {
           "lunch": {
+            "recipe": null,
+            "custom": null,
+            "skipped": false,
+            "note": "",
             "dishes": [
               {
-                "recipe": "christina-contis-pasta-caprese",
+                "recipe": "simple-sesame-noodles",
                 "leftovers": true,
                 "cookDate": null,
                 "drafted": true,
@@ -3809,11 +3815,13 @@
                 "variant": null,
                 "reason": "Leftovers from a dinner this week"
               }
-            ],
-            "skipped": false,
-            "note": ""
+            ]
           },
           "dinner": {
+            "recipe": null,
+            "custom": null,
+            "skipped": false,
+            "note": "",
             "dishes": [
               {
                 "recipe": "salmon-loaf-en-croute-with-cucumber-dill-sauce",
@@ -3823,13 +3831,15 @@
                 "locked": false,
                 "reason": "Fish / veg night · Favorite · Not made in 6 wks · Leftovers cover a lunch"
               }
-            ],
-            "skipped": false,
-            "note": ""
+            ]
           }
         },
         {
           "lunch": {
+            "recipe": null,
+            "custom": null,
+            "skipped": false,
+            "note": "",
             "dishes": [
               {
                 "recipe": "salmon-loaf-en-croute-with-cucumber-dill-sauce",
@@ -3840,11 +3850,13 @@
                 "variant": null,
                 "reason": "Leftovers from a dinner this week"
               }
-            ],
-            "skipped": false,
-            "note": ""
+            ]
           },
           "dinner": {
+            "recipe": null,
+            "custom": null,
+            "skipped": false,
+            "note": "",
             "dishes": [
               {
                 "recipe": "cornflake-chicken",
@@ -3854,16 +3866,18 @@
                 "locked": false,
                 "reason": "Chicken night · Rated fine · Not made in 3 wks · Leftovers cover a lunch"
               }
-            ],
-            "skipped": false,
-            "note": ""
+            ]
           }
         },
         {
           "lunch": {
+            "recipe": null,
+            "custom": null,
+            "skipped": false,
+            "note": "",
             "dishes": [
               {
-                "recipe": "cornflake-chicken",
+                "recipe": "simple-sesame-noodles",
                 "leftovers": true,
                 "cookDate": null,
                 "drafted": true,
@@ -3871,11 +3885,13 @@
                 "variant": null,
                 "reason": "Leftovers from a dinner this week"
               }
-            ],
-            "skipped": false,
-            "note": ""
+            ]
           },
           "dinner": {
+            "recipe": null,
+            "custom": null,
+            "skipped": false,
+            "note": "",
             "dishes": [
               {
                 "recipe": "penne-alla-vodka",
@@ -3885,13 +3901,50 @@
                 "locked": false,
                 "reason": "Pasta night · #2 this week · Favorite · Leftovers cover a lunch"
               }
-            ],
-            "skipped": false,
-            "note": ""
+            ]
           }
         },
         {
           "lunch": {
+            "recipe": null,
+            "custom": null,
+            "skipped": false,
+            "note": "",
+            "dishes": [
+              {
+                "recipe": "simple-sesame-noodles",
+                "leftovers": true,
+                "cookDate": null,
+                "drafted": true,
+                "locked": false,
+                "variant": null,
+                "reason": "Leftovers from a dinner this week"
+              }
+            ]
+          },
+          "dinner": {
+            "recipe": null,
+            "custom": null,
+            "skipped": false,
+            "note": "",
+            "dishes": [
+              {
+                "custom": "Pizza",
+                "leftovers": false,
+                "cookDate": null,
+                "locked": true,
+                "drafted": true,
+                "reason": "Standing — Thursday pizza night"
+              }
+            ]
+          }
+        },
+        {
+          "lunch": {
+            "recipe": null,
+            "custom": null,
+            "skipped": false,
+            "note": "",
             "dishes": [
               {
                 "recipe": "salmon-loaf-en-croute-with-cucumber-dill-sauce",
@@ -3902,42 +3955,13 @@
                 "variant": null,
                 "reason": "Leftovers from a dinner this week"
               }
-            ],
-            "skipped": false,
-            "note": ""
+            ]
           },
           "dinner": {
-            "dishes": [
-              {
-                "custom": "Pizza",
-                "leftovers": false,
-                "cookDate": null,
-                "locked": true,
-                "drafted": true,
-                "reason": "Standing — Thursday pizza night"
-              }
-            ],
+            "recipe": null,
+            "custom": null,
             "skipped": false,
-            "note": ""
-          }
-        },
-        {
-          "lunch": {
-            "dishes": [
-              {
-                "recipe": "penne-alla-vodka",
-                "leftovers": true,
-                "cookDate": null,
-                "drafted": true,
-                "locked": false,
-                "variant": null,
-                "reason": "Leftovers from a dinner this week"
-              }
-            ],
-            "skipped": false,
-            "note": ""
-          },
-          "dinner": {
+            "note": "",
             "dishes": [
               {
                 "recipe": "chicken-mushroom-marsala",
@@ -3947,13 +3971,15 @@
                 "locked": false,
                 "reason": "Shabbat dinner · Favorite · Never made — worth a try"
               }
-            ],
-            "skipped": false,
-            "note": ""
+            ]
           }
         },
         {
           "lunch": {
+            "recipe": null,
+            "custom": null,
+            "skipped": false,
+            "note": "",
             "dishes": [
               {
                 "recipe": "chulent",
@@ -3963,14 +3989,14 @@
                 "locked": false,
                 "reason": "Shabbat lunch · Favorite"
               }
-            ],
-            "skipped": false,
-            "note": ""
+            ]
           },
           "dinner": {
-            "dishes": [],
+            "recipe": null,
+            "custom": null,
             "skipped": false,
-            "note": ""
+            "note": "",
+            "dishes": []
           }
         }
       ],
