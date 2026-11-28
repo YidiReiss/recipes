@@ -3954,12 +3954,12 @@
             "note": "",
             "dishes": [
               {
-                "recipe": "crispy-baked-chicken-wings",
+                "recipe": "chicken-mushroom-marsala",
                 "leftovers": false,
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": null
+                "reason": "Favorite"
               }
             ]
           }
