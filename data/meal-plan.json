@@ -3783,6 +3783,10 @@
             "note": ""
           },
           "dinner": {
+            "recipe": null,
+            "custom": null,
+            "skipped": false,
+            "note": "",
             "dishes": [
               {
                 "recipe": "penne-alla-vodka",
@@ -3792,9 +3796,7 @@
                 "reason": null,
                 "locked": true
               }
-            ],
-            "skipped": false,
-            "note": ""
+            ]
           }
         },
         {
@@ -3948,6 +3950,12 @@
                 "drafted": true,
                 "locked": false,
                 "reason": null
+              },
+              {
+                "recipe": "makie-fray-grilled-chicken",
+                "drafted": false,
+                "reason": null,
+                "locked": false
               }
             ]
           }
