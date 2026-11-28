@@ -3769,7 +3769,15 @@
         }
       },
       "lunchWarnings": [],
-      "haveGenerated": [],
+      "haveGenerated": [
+        {
+          "key": "pizza dough (trader joe's preferred)|lb",
+          "session": "smx127ejx33o9zt",
+          "at": 1795909598062,
+          "qty": 1,
+          "unit": "lb"
+        }
+      ],
       "manualItems": [],
       "optionalPromoted": []
     },
