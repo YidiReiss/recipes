@@ -3772,6 +3772,219 @@
       "haveGenerated": [],
       "manualItems": [],
       "optionalPromoted": []
+    },
+    "2026-11-29": {
+      "days": [
+        {
+          "lunch": {
+            "recipe": null,
+            "custom": null,
+            "skipped": false,
+            "note": ""
+          },
+          "dinner": {
+            "dishes": [
+              {
+                "recipe": "christina-contis-pasta-caprese",
+                "leftovers": false,
+                "cookDate": null,
+                "drafted": true,
+                "locked": false,
+                "reason": "Pasta night · Favorite · Leftovers cover a lunch"
+              }
+            ],
+            "skipped": false,
+            "note": ""
+          }
+        },
+        {
+          "lunch": {
+            "dishes": [
+              {
+                "recipe": "christina-contis-pasta-caprese",
+                "leftovers": true,
+                "cookDate": null,
+                "drafted": true,
+                "locked": false,
+                "variant": null,
+                "reason": "Leftovers from a dinner this week"
+              }
+            ],
+            "skipped": false,
+            "note": ""
+          },
+          "dinner": {
+            "dishes": [
+              {
+                "recipe": "salmon-loaf-en-croute-with-cucumber-dill-sauce",
+                "leftovers": false,
+                "cookDate": null,
+                "drafted": true,
+                "locked": false,
+                "reason": "Fish / veg night · Favorite · Not made in 6 wks · Leftovers cover a lunch"
+              }
+            ],
+            "skipped": false,
+            "note": ""
+          }
+        },
+        {
+          "lunch": {
+            "dishes": [
+              {
+                "recipe": "salmon-loaf-en-croute-with-cucumber-dill-sauce",
+                "leftovers": true,
+                "cookDate": null,
+                "drafted": true,
+                "locked": false,
+                "variant": null,
+                "reason": "Leftovers from a dinner this week"
+              }
+            ],
+            "skipped": false,
+            "note": ""
+          },
+          "dinner": {
+            "dishes": [
+              {
+                "recipe": "cornflake-chicken",
+                "leftovers": false,
+                "cookDate": null,
+                "drafted": true,
+                "locked": false,
+                "reason": "Chicken night · Rated fine · Not made in 3 wks · Leftovers cover a lunch"
+              }
+            ],
+            "skipped": false,
+            "note": ""
+          }
+        },
+        {
+          "lunch": {
+            "dishes": [
+              {
+                "recipe": "cornflake-chicken",
+                "leftovers": true,
+                "cookDate": null,
+                "drafted": true,
+                "locked": false,
+                "variant": null,
+                "reason": "Leftovers from a dinner this week"
+              }
+            ],
+            "skipped": false,
+            "note": ""
+          },
+          "dinner": {
+            "dishes": [
+              {
+                "recipe": "penne-alla-vodka",
+                "leftovers": false,
+                "cookDate": null,
+                "drafted": true,
+                "locked": false,
+                "reason": "Pasta night · #2 this week · Favorite · Leftovers cover a lunch"
+              }
+            ],
+            "skipped": false,
+            "note": ""
+          }
+        },
+        {
+          "lunch": {
+            "dishes": [
+              {
+                "recipe": "salmon-loaf-en-croute-with-cucumber-dill-sauce",
+                "leftovers": true,
+                "cookDate": null,
+                "drafted": true,
+                "locked": false,
+                "variant": null,
+                "reason": "Leftovers from a dinner this week"
+              }
+            ],
+            "skipped": false,
+            "note": ""
+          },
+          "dinner": {
+            "dishes": [
+              {
+                "custom": "Pizza",
+                "leftovers": false,
+                "cookDate": null,
+                "locked": true,
+                "drafted": true,
+                "reason": "Standing — Thursday pizza night"
+              }
+            ],
+            "skipped": false,
+            "note": ""
+          }
+        },
+        {
+          "lunch": {
+            "dishes": [
+              {
+                "recipe": "penne-alla-vodka",
+                "leftovers": true,
+                "cookDate": null,
+                "drafted": true,
+                "locked": false,
+                "variant": null,
+                "reason": "Leftovers from a dinner this week"
+              }
+            ],
+            "skipped": false,
+            "note": ""
+          },
+          "dinner": {
+            "dishes": [
+              {
+                "recipe": "chicken-mushroom-marsala",
+                "leftovers": false,
+                "cookDate": null,
+                "drafted": true,
+                "locked": false,
+                "reason": "Shabbat dinner · Favorite · Never made — worth a try"
+              }
+            ],
+            "skipped": false,
+            "note": ""
+          }
+        },
+        {
+          "lunch": {
+            "dishes": [
+              {
+                "recipe": "chulent",
+                "leftovers": false,
+                "cookDate": null,
+                "drafted": true,
+                "locked": false,
+                "reason": "Shabbat lunch · Favorite"
+              }
+            ],
+            "skipped": false,
+            "note": ""
+          },
+          "dinner": {
+            "dishes": [],
+            "skipped": false,
+            "note": ""
+          }
+        }
+      ],
+      "draftChips": {
+        "hostingFri": false,
+        "hostingSat": false,
+        "eatOut": [],
+        "useUp": []
+      },
+      "carryInPool": {},
+      "lunchWarnings": [],
+      "haveGenerated": [],
+      "manualItems": [],
+      "optionalPromoted": []
     }
   },
   "recipePrefs": {
@@ -5655,6 +5868,418 @@
             "dishes": [
               {
                 "recipe": "gochujang-korean-tofu",
+                "leftovers": true,
+                "cookDate": null,
+                "drafted": true,
+                "locked": false,
+                "variant": null,
+                "reason": "Leftovers from a dinner this week"
+              }
+            ],
+            "skipped": false,
+            "note": ""
+          },
+          "dinner": {
+            "dishes": [
+              {
+                "recipe": "chicken-mushroom-marsala",
+                "leftovers": false,
+                "cookDate": null,
+                "drafted": true,
+                "locked": false,
+                "reason": "Shabbat dinner · Favorite · Never made — worth a try"
+              }
+            ],
+            "skipped": false,
+            "note": ""
+          }
+        },
+        {
+          "lunch": {
+            "dishes": [
+              {
+                "recipe": "chulent",
+                "leftovers": false,
+                "cookDate": null,
+                "drafted": true,
+                "locked": false,
+                "reason": "Shabbat lunch · Favorite"
+              }
+            ],
+            "skipped": false,
+            "note": ""
+          },
+          "dinner": {
+            "dishes": [],
+            "skipped": false,
+            "note": ""
+          }
+        }
+      ],
+      "lunchWarnings": []
+    },
+    "2026-11-29": {
+      "draftedAt": "2026-11-28T23:33:16.685Z",
+      "firstDraftedAt": "2026-11-28T23:33:16.685Z",
+      "draftCount": 1,
+      "chips": {
+        "hostingFri": false,
+        "hostingSat": false,
+        "eatOut": [],
+        "useUp": []
+      },
+      "days": [
+        {
+          "lunch": {
+            "recipe": null,
+            "custom": null,
+            "skipped": false,
+            "note": ""
+          },
+          "dinner": {
+            "dishes": [
+              {
+                "recipe": "christina-contis-pasta-caprese",
+                "leftovers": false,
+                "cookDate": null,
+                "drafted": true,
+                "locked": false,
+                "reason": "Pasta night · Favorite · Leftovers cover a lunch"
+              }
+            ],
+            "skipped": false,
+            "note": ""
+          }
+        },
+        {
+          "lunch": {
+            "dishes": [
+              {
+                "recipe": "christina-contis-pasta-caprese",
+                "leftovers": true,
+                "cookDate": null,
+                "drafted": true,
+                "locked": false,
+                "variant": null,
+                "reason": "Leftovers from a dinner this week"
+              }
+            ],
+            "skipped": false,
+            "note": ""
+          },
+          "dinner": {
+            "dishes": [
+              {
+                "recipe": "salmon-loaf-en-croute-with-cucumber-dill-sauce",
+                "leftovers": false,
+                "cookDate": null,
+                "drafted": true,
+                "locked": false,
+                "reason": "Fish / veg night · Favorite · Not made in 6 wks · Leftovers cover a lunch"
+              }
+            ],
+            "skipped": false,
+            "note": ""
+          }
+        },
+        {
+          "lunch": {
+            "dishes": [
+              {
+                "recipe": "salmon-loaf-en-croute-with-cucumber-dill-sauce",
+                "leftovers": true,
+                "cookDate": null,
+                "drafted": true,
+                "locked": false,
+                "variant": null,
+                "reason": "Leftovers from a dinner this week"
+              }
+            ],
+            "skipped": false,
+            "note": ""
+          },
+          "dinner": {
+            "dishes": [
+              {
+                "recipe": "cornflake-chicken",
+                "leftovers": false,
+                "cookDate": null,
+                "drafted": true,
+                "locked": false,
+                "reason": "Chicken night · Rated fine · Not made in 3 wks · Leftovers cover a lunch"
+              }
+            ],
+            "skipped": false,
+            "note": ""
+          }
+        },
+        {
+          "lunch": {
+            "dishes": [
+              {
+                "recipe": "cornflake-chicken",
+                "leftovers": true,
+                "cookDate": null,
+                "drafted": true,
+                "locked": false,
+                "variant": null,
+                "reason": "Leftovers from a dinner this week"
+              }
+            ],
+            "skipped": false,
+            "note": ""
+          },
+          "dinner": {
+            "dishes": [
+              {
+                "recipe": "penne-alla-vodka",
+                "leftovers": false,
+                "cookDate": null,
+                "drafted": true,
+                "locked": false,
+                "reason": "Pasta night · #2 this week · Favorite · Leftovers cover a lunch"
+              }
+            ],
+            "skipped": false,
+            "note": ""
+          }
+        },
+        {
+          "lunch": {
+            "dishes": [
+              {
+                "recipe": "salmon-loaf-en-croute-with-cucumber-dill-sauce",
+                "leftovers": true,
+                "cookDate": null,
+                "drafted": true,
+                "locked": false,
+                "variant": null,
+                "reason": "Leftovers from a dinner this week"
+              }
+            ],
+            "skipped": false,
+            "note": ""
+          },
+          "dinner": {
+            "dishes": [
+              {
+                "custom": "Pizza",
+                "leftovers": false,
+                "cookDate": null,
+                "locked": true,
+                "drafted": true,
+                "reason": "Standing — Thursday pizza night"
+              }
+            ],
+            "skipped": false,
+            "note": ""
+          }
+        },
+        {
+          "lunch": {
+            "dishes": [
+              {
+                "recipe": "penne-alla-vodka",
+                "leftovers": true,
+                "cookDate": null,
+                "drafted": true,
+                "locked": false,
+                "variant": null,
+                "reason": "Leftovers from a dinner this week"
+              }
+            ],
+            "skipped": false,
+            "note": ""
+          },
+          "dinner": {
+            "dishes": [
+              {
+                "recipe": "chicken-mushroom-marsala",
+                "leftovers": false,
+                "cookDate": null,
+                "drafted": true,
+                "locked": false,
+                "reason": "Shabbat dinner · Favorite · Never made — worth a try"
+              }
+            ],
+            "skipped": false,
+            "note": ""
+          }
+        },
+        {
+          "lunch": {
+            "dishes": [
+              {
+                "recipe": "chulent",
+                "leftovers": false,
+                "cookDate": null,
+                "drafted": true,
+                "locked": false,
+                "reason": "Shabbat lunch · Favorite"
+              }
+            ],
+            "skipped": false,
+            "note": ""
+          },
+          "dinner": {
+            "dishes": [],
+            "skipped": false,
+            "note": ""
+          }
+        }
+      ],
+      "firstDays": [
+        {
+          "lunch": {
+            "recipe": null,
+            "custom": null,
+            "skipped": false,
+            "note": ""
+          },
+          "dinner": {
+            "dishes": [
+              {
+                "recipe": "christina-contis-pasta-caprese",
+                "leftovers": false,
+                "cookDate": null,
+                "drafted": true,
+                "locked": false,
+                "reason": "Pasta night · Favorite · Leftovers cover a lunch"
+              }
+            ],
+            "skipped": false,
+            "note": ""
+          }
+        },
+        {
+          "lunch": {
+            "dishes": [
+              {
+                "recipe": "christina-contis-pasta-caprese",
+                "leftovers": true,
+                "cookDate": null,
+                "drafted": true,
+                "locked": false,
+                "variant": null,
+                "reason": "Leftovers from a dinner this week"
+              }
+            ],
+            "skipped": false,
+            "note": ""
+          },
+          "dinner": {
+            "dishes": [
+              {
+                "recipe": "salmon-loaf-en-croute-with-cucumber-dill-sauce",
+                "leftovers": false,
+                "cookDate": null,
+                "drafted": true,
+                "locked": false,
+                "reason": "Fish / veg night · Favorite · Not made in 6 wks · Leftovers cover a lunch"
+              }
+            ],
+            "skipped": false,
+            "note": ""
+          }
+        },
+        {
+          "lunch": {
+            "dishes": [
+              {
+                "recipe": "salmon-loaf-en-croute-with-cucumber-dill-sauce",
+                "leftovers": true,
+                "cookDate": null,
+                "drafted": true,
+                "locked": false,
+                "variant": null,
+                "reason": "Leftovers from a dinner this week"
+              }
+            ],
+            "skipped": false,
+            "note": ""
+          },
+          "dinner": {
+            "dishes": [
+              {
+                "recipe": "cornflake-chicken",
+                "leftovers": false,
+                "cookDate": null,
+                "drafted": true,
+                "locked": false,
+                "reason": "Chicken night · Rated fine · Not made in 3 wks · Leftovers cover a lunch"
+              }
+            ],
+            "skipped": false,
+            "note": ""
+          }
+        },
+        {
+          "lunch": {
+            "dishes": [
+              {
+                "recipe": "cornflake-chicken",
+                "leftovers": true,
+                "cookDate": null,
+                "drafted": true,
+                "locked": false,
+                "variant": null,
+                "reason": "Leftovers from a dinner this week"
+              }
+            ],
+            "skipped": false,
+            "note": ""
+          },
+          "dinner": {
+            "dishes": [
+              {
+                "recipe": "penne-alla-vodka",
+                "leftovers": false,
+                "cookDate": null,
+                "drafted": true,
+                "locked": false,
+                "reason": "Pasta night · #2 this week · Favorite · Leftovers cover a lunch"
+              }
+            ],
+            "skipped": false,
+            "note": ""
+          }
+        },
+        {
+          "lunch": {
+            "dishes": [
+              {
+                "recipe": "salmon-loaf-en-croute-with-cucumber-dill-sauce",
+                "leftovers": true,
+                "cookDate": null,
+                "drafted": true,
+                "locked": false,
+                "variant": null,
+                "reason": "Leftovers from a dinner this week"
+              }
+            ],
+            "skipped": false,
+            "note": ""
+          },
+          "dinner": {
+            "dishes": [
+              {
+                "custom": "Pizza",
+                "leftovers": false,
+                "cookDate": null,
+                "locked": true,
+                "drafted": true,
+                "reason": "Standing — Thursday pizza night"
+              }
+            ],
+            "skipped": false,
+            "note": ""
+          }
+        },
+        {
+          "lunch": {
+            "dishes": [
+              {
+                "recipe": "penne-alla-vodka",
                 "leftovers": true,
                 "cookDate": null,
                 "drafted": true,
