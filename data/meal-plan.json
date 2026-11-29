@@ -4175,6 +4175,44 @@
           "at": 1795982289718,
           "qty": 2,
           "unit": "oz"
+        },
+        {
+          "key": "mustard (grey poupon dijon)|tbsp",
+          "session": "smx28n1fr2u0had",
+          "at": 1795982297717,
+          "qty": 1,
+          "unit": "tbsp"
+        },
+        {
+          "key": "hot paprika|tsp",
+          "session": "smx28n1fr2u0had",
+          "at": 1795982298780,
+          "qty": 1,
+          "unit": "tsp"
+        },
+        {
+          "key": "full-fat mayonnaise|cup",
+          "session": "smx28n1fr2u0had",
+          "at": 1795982299901,
+          "qty": 0.5,
+          "unit": "cup"
+        },
+        {
+          "key": "penne noodle|oz",
+          "session": "smx28n1fr2u0had",
+          "at": 1795982300942,
+          "qty": 16,
+          "unit": "oz"
+        },
+        {
+          "key": "tomato sauce or marinara|",
+          "session": "smx28n1fr2u0had",
+          "at": 1795982302008
+        },
+        {
+          "key": "ziti|",
+          "session": "smx28n1fr2u0had",
+          "at": 1795982302972
         }
       ],
       "manualItems": [
