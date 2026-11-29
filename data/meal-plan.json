@@ -4114,6 +4114,13 @@
           "at": 1795981289569,
           "qty": 0.5,
           "unit": "cup"
+        },
+        {
+          "key": "vodka|cup",
+          "session": "smx28n1fr2u0had",
+          "at": 1795981327407,
+          "qty": 0.75,
+          "unit": "cup"
         }
       ],
       "manualItems": [
