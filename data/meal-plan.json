@@ -3920,6 +3920,10 @@
             ]
           },
           "dinner": {
+            "recipe": null,
+            "custom": null,
+            "skipped": false,
+            "note": "",
             "dishes": [
               {
                 "custom": "Burgers",
@@ -3929,9 +3933,7 @@
                 "reason": null,
                 "locked": true
               }
-            ],
-            "skipped": false,
-            "note": ""
+            ]
           }
         },
         {
@@ -3983,14 +3985,6 @@
             "skipped": false,
             "note": "",
             "dishes": [
-              {
-                "recipe": "crispy-baked-chicken-wings",
-                "leftovers": false,
-                "cookDate": null,
-                "drafted": true,
-                "locked": false,
-                "reason": null
-              },
               {
                 "recipe": "makie-fray-grilled-chicken",
                 "drafted": false,
