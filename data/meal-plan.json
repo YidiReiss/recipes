@@ -3873,6 +3873,14 @@
                 "drafted": true,
                 "locked": false,
                 "reason": "Chicken night · Rated fine · Not made in 3 wks · Leftovers cover a lunch"
+              },
+              {
+                "recipe": "roasted-potatoes",
+                "leftovers": false,
+                "cookDate": null,
+                "drafted": false,
+                "reason": null,
+                "locked": true
               }
             ]
           }
