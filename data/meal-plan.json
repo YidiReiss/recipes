@@ -4148,9 +4148,14 @@
         {
           "id": "mmx28wnn5",
           "text": "Pickled hot peppers",
-          "have": false,
-          "updatedAt": 1795981320113,
-          "updatedBy": "smx28n1fr2u0had"
+          "have": true,
+          "updatedAt": 1795981978756,
+          "updatedBy": "smx28n1fr2u0had",
+          "haveSession": "smx28n1fr2u0had",
+          "haveAt": 1795981978756,
+          "haveSessions": [
+            "smx28n1fr2u0had"
+          ]
         },
         {
           "id": "mmx28zbl8",
