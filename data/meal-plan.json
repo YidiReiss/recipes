@@ -4147,6 +4147,34 @@
           "key": "shredded mozzarella|",
           "session": "smx28n1fr2u0had",
           "at": 1795982168664
+        },
+        {
+          "key": "heavy cream|cup",
+          "session": "smx28n1fr2u0had",
+          "at": 1795982286778,
+          "qty": 1,
+          "unit": "cup"
+        },
+        {
+          "key": "parmesan|cup",
+          "session": "smx28n1fr2u0had",
+          "at": 1795982287748,
+          "qty": 0.5,
+          "unit": "cup"
+        },
+        {
+          "key": "milk|cup",
+          "session": "smx28n1fr2u0had",
+          "at": 1795982288798,
+          "qty": 2,
+          "unit": "cup"
+        },
+        {
+          "key": "grated parmesan|oz",
+          "session": "smx28n1fr2u0had",
+          "at": 1795982289718,
+          "qty": 2,
+          "unit": "oz"
         }
       ],
       "manualItems": [
