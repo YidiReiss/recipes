@@ -4079,6 +4079,20 @@
           "key": "parsley|",
           "session": "smx28n1fr2u0had",
           "at": 1795980880230
+        },
+        {
+          "key": "garlic|clove",
+          "session": "smx28n1fr2u0had",
+          "at": 1795980888618,
+          "qty": 8,
+          "unit": "clove"
+        },
+        {
+          "key": "lemon|tbsp",
+          "session": "smx28n1fr2u0had",
+          "at": 1795980889547,
+          "qty": 3,
+          "unit": "tbsp"
         }
       ],
       "manualItems": [],
