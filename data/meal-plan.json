@@ -4050,7 +4050,13 @@
           "need": 1
         }
       ],
-      "haveGenerated": [],
+      "haveGenerated": [
+        {
+          "key": "cornflake, crushed slightly (for coating)|",
+          "session": "smx25b6waznwtjg",
+          "at": 1795975279786
+        }
+      ],
       "manualItems": [],
       "optionalPromoted": []
     }
