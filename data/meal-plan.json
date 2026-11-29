@@ -4055,6 +4055,13 @@
           "key": "cornflake, crushed slightly (for coating)|",
           "session": "smx25b6waznwtjg",
           "at": 1795975279786
+        },
+        {
+          "key": "dried parsley|tbsp",
+          "session": "smx25b6waznwtjg",
+          "at": 1795975285789,
+          "qty": 1,
+          "unit": "tbsp"
         }
       ],
       "manualItems": [],
