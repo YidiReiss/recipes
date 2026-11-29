@@ -771,8 +771,8 @@ async function main() {
     check('fill: Sun = pasta, Mon = chicken, Tue = fish (ranking order)',
       dinner(0)[0].recipe === 'fixture-pasta' && dinner(1)[0].recipe === 'fixture-chicken' &&
       dinner(2)[0].recipe === 'fixture-fish');
-    check('fill: Wed = pasta #2 (repeat inside the raised target of 2)',
-      dinner(3)[0].recipe === 'fixture-pasta-2', dinner(3)[0] && dinner(3)[0].recipe);
+    check('fill: Wed = chicken #2 (pasta #2 penalized past the target of 1, 2026-11-29)',
+      dinner(3)[0].recipe === 'fixture-chicken-2', dinner(3)[0] && dinner(3)[0].recipe);
     check('fill: the #2 dish reason says so',
       /#2 this week/.test(dinner(3)[0].reason || ''), dinner(3)[0].reason);
   }
