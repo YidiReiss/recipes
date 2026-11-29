@@ -4213,6 +4213,23 @@
           "key": "ziti|",
           "session": "smx28n1fr2u0had",
           "at": 1795982302972
+        },
+        {
+          "key": "pargiot (dark chicken cutlets)|lb",
+          "session": "smx28n1fr2u0had",
+          "at": 1795984340675,
+          "qty": 1.5,
+          "unit": "lb"
+        },
+        {
+          "key": "chicken piece|",
+          "session": "smx28n1fr2u0had",
+          "at": 1795984341804
+        },
+        {
+          "key": "salmon|",
+          "session": "smx28n1fr2u0had",
+          "at": 1795984343316
         }
       ],
       "manualItems": [
