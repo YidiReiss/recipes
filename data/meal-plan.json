@@ -4100,6 +4100,20 @@
           "at": 1795981224109,
           "qty": 2,
           "unit": ""
+        },
+        {
+          "key": "butter|tbsp",
+          "session": "smx28n1fr2u0had",
+          "at": 1795981288600,
+          "qty": 6,
+          "unit": "tbsp"
+        },
+        {
+          "key": "unsalted butter|cup",
+          "session": "smx28n1fr2u0had",
+          "at": 1795981289569,
+          "qty": 0.5,
+          "unit": "cup"
         }
       ],
       "manualItems": [],
