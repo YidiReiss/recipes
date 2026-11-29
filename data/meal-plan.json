@@ -4074,6 +4074,11 @@
           "at": 1795980871431,
           "qty": 0.25,
           "unit": "cup"
+        },
+        {
+          "key": "parsley|",
+          "session": "smx28n1fr2u0had",
+          "at": 1795980880230
         }
       ],
       "manualItems": [],
