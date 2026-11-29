@@ -4135,6 +4135,18 @@
           "at": 1795981420847,
           "qty": 1,
           "unit": "can"
+        },
+        {
+          "key": "cottage cheese|oz",
+          "session": "smx28n1fr2u0had",
+          "at": 1795982166696,
+          "qty": 16,
+          "unit": "oz"
+        },
+        {
+          "key": "shredded mozzarella|",
+          "session": "smx28n1fr2u0had",
+          "at": 1795982168664
         }
       ],
       "manualItems": [
