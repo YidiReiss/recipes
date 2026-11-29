@@ -4060,6 +4060,13 @@
           "at": 1795975450324,
           "qty": 2,
           "unit": ""
+        },
+        {
+          "key": "onion soup mix|tbsp",
+          "session": "smx25b6waznwtjg",
+          "at": 1795975731285,
+          "qty": 2,
+          "unit": "tbsp"
         }
       ],
       "manualItems": [],
