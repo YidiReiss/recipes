@@ -4116,7 +4116,15 @@
           "unit": "cup"
         }
       ],
-      "manualItems": [],
+      "manualItems": [
+        {
+          "id": "mmx28wdlj",
+          "text": "Jalapenos",
+          "have": false,
+          "updatedAt": 1795981307095,
+          "updatedBy": "smx28n1fr2u0had"
+        }
+      ],
       "optionalPromoted": []
     }
   },
