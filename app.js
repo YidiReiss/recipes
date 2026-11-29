@@ -9576,7 +9576,7 @@ async function draftWeek(weekKey, chips) {
   // is day-aware (time bands, Yidi 2026-10-22): Sunday accepts the
   // weeknight + sunday tiers; Mon–Wed are weeknight only.
   {
-    const FRAMEWORK_TARGETS = { 'ground-beef': 1, 'pasta': 2, 'chicken': 2, 'fishveg': 1 };
+    const FRAMEWORK_TARGETS = { 'ground-beef': 1, 'pasta': 1, 'chicken': 2, 'fishveg': 1 };
     const FRAMEWORK_PRIORITY = ['ground-beef', 'pasta', 'chicken', 'fishveg'];
     const REPEAT_PENALTY = 25, OVER_TARGET_PENALTY = 60, ADJACENT_PENALTY = 15;
     const labels = {

@@ -1,5 +1,9 @@
 # Changelog — Reiss Family Recipes
 
+## 2026-11-29 — Planner: pasta soft target 2 → 1 (`app.js` `v=20261129a`, `index.html`, `sw.js`)
+
+- **What changed (Muse-built directly, small tuning change; Yidi's call after the Nov 22 planner review):** `FRAMEWORK_TARGETS.pasta` lowered from 2 to 1 — a second pasta dish in the same week now gets the over-target penalty, so Draft Week suggests one pasta night a week. Test 24 in `commit2-test.cjs` updated (Wed now goes to chicken #2 over the penalized pasta #2). Cache-busters and SW shell cache bumped to `v20261129a`. No Worker change. (Separate data edit same day: Simple Sesame Noodles recategorized main+pasta → side via /save-recipe, so it is no longer drafted as a main.)
+
 ## 2026-11-26 — Planner: main-only leftover buckets (`app.js` `v=20261126b`, `index.html`, `sw.js`)
 
 - **What changed (Muse-built directly, small fix):** the leftover-bucket system treated every dish served at a dinner as a leftover source, with no main-only check — so a dessert hand-added to a Shabbat dinner (Chocolate Chip Oreo Cookie Cake, Nov 20) entered the carry-in pool and was drafted as the only dish at three weekday lunches, and a side salad at a fourth. `buildCarryInPool` and the dinner-bucket collection in `recomputeWeekLunches` now apply the same `mainEligible` gate the Draft Week generator uses: only mains (category `main`, uncategorized, or slotClass override) become leftover sources. New test 8b in `commit2-test.cjs` covers dessert-at-Shabbat-dinner and side-at-weeknight-dinner. Cache-busters and SW shell cache bumped to `v20261126b`. No Worker change. Existing bad placements are drafted+unlocked, so the next lunch recompute clears them.
