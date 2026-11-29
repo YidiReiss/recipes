@@ -2446,5 +2446,16 @@
     "actor": "site-editor (Yidi)",
     "note": "Changed title",
     "created_at": "2026-11-28T23:41:29.801Z"
+  },
+  {
+    "id": "edit-mx1zs72g-rleb",
+    "status": "done",
+    "type": "direct-edit",
+    "edit_target": "simple-sesame-noodles",
+    "recipe_id": "simple-sesame-noodles",
+    "title": "Simple Sesame Noodles",
+    "actor": "Muse",
+    "note": "Recategorize: sesame noodles is a side, not a main pasta (Yidi, Nov 29)",
+    "created_at": "2026-11-29T15:26:33.986Z"
   }
 ]
