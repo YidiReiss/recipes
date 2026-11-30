@@ -3822,7 +3822,9 @@
                 "cookDate": null,
                 "drafted": false,
                 "reason": null,
-                "locked": true
+                "locked": true,
+                "cookedAt": 1796000557063,
+                "pantryDeductions": []
               }
             ]
           }
