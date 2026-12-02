@@ -3894,7 +3894,9 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Chicken night · Rated fine · Not made in 3 wks · Leftovers cover a lunch"
+                "reason": "Chicken night · Rated fine · Not made in 3 wks · Leftovers cover a lunch",
+                "cookedAt": 1796208131191,
+                "pantryDeductions": []
               },
               {
                 "recipe": "roasted-potatoes",
