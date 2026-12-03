@@ -35,6 +35,7 @@ let circularIndex = null; // weekly circular index (data/circulars/index.json) l
 let priceConversions = null; // per-lb / per-unit kitchen conversions (data/price-conversions.json) loaded at boot
 let shelfLifeTable = null; // USDA shelf-life & household storage table (data/shelf-life.json) loaded at boot
 let unitConversions = null; // purchase-to-recipe unit conversions (data/unit-conversions.json) loaded at boot
+let havdalahTimes = {};    // Saturday YYYY-MM-DD -> "HH:MM" local NY havdalah times (data/havdalah.json) loaded at boot
 // Fetch a full recipe JSON on demand; cached in byId after first load.
 async function ensureRecipe(id) {
   if (byId[id]) return byId[id];
@@ -412,14 +413,15 @@ async function boot() {
   const livePlanPromise = Promise.resolve().then(() => fetchLiveMealPlan()).catch(() => null);
   try {
     const cb = '?v=' + Date.now();
-    const [metaResSettled, secResSettled, directResSettled, convResSettled, circResSettled, shelfResSettled, unitConvResSettled] = await Promise.allSettled([
+    const [metaResSettled, secResSettled, directResSettled, convResSettled, circResSettled, shelfResSettled, unitConvResSettled, havdalahResSettled] = await Promise.allSettled([
       fetch('data/recipes/meta.json' + cb),
       fetch('data/shopping-sections.json' + cb),
       fetch('data/price-direct-matches.json' + cb),
       fetch('data/price-conversions.json' + cb),
       fetch('data/circulars/index.json' + cb),
       fetch('data/shelf-life.json' + cb),
-      fetch('data/unit-conversions.json' + cb)
+      fetch('data/unit-conversions.json' + cb),
+      fetch('data/havdalah.json' + cb)
     ]);
     const meta = (metaResSettled.status === 'fulfilled' && metaResSettled.value.ok)
       ? await metaResSettled.value.json()
@@ -466,6 +468,13 @@ async function boot() {
       if (uConvJson && typeof uConvJson === 'object' && !Array.isArray(uConvJson)) {
         unitConversions = uConvJson;
         if (typeof globalThis !== 'undefined') globalThis.unitConversions = unitConversions;
+      }
+    }
+    if (havdalahResSettled && havdalahResSettled.status === 'fulfilled' && havdalahResSettled.value && havdalahResSettled.value.ok) {
+      const havJson = await havdalahResSettled.value.json();
+      if (havJson && typeof havJson === 'object' && !Array.isArray(havJson)) {
+        havdalahTimes = havJson;
+        if (typeof globalThis !== 'undefined') globalThis.havdalahTimes = havdalahTimes;
       }
     }
   } catch (e) { loadError(); return; }
@@ -8012,8 +8021,21 @@ async function saveNewRecipe() {
 const blankSlot = () => ({ recipe: null, custom: null, skipped: false, note: '' });
 
 function sundayOf(offset) {
-  const d = new Date();
+  const now = new Date();
+  const d = new Date(now);
   d.setHours(0, 0, 0, 0);
+  if (d.getDay() === 6) {
+    const tbl = (typeof havdalahTimes !== 'undefined' && havdalahTimes && Object.keys(havdalahTimes).length)
+      ? havdalahTimes
+      : ((typeof globalThis !== 'undefined' && globalThis.havdalahTimes) || null);
+    const hm = tbl && typeof tbl === 'object' ? tbl[ymd(d)] : null;
+    const m = typeof hm === 'string' ? /^(\d{1,2}):(\d{2})$/.exec(hm.trim()) : null;
+    if (m) {
+      const nowMins = now.getHours() * 60 + now.getMinutes();
+      const havMins = Number(m[1]) * 60 + Number(m[2]);
+      if (nowMins >= havMins) d.setDate(d.getDate() + 1);
+    }
+  }
   d.setDate(d.getDate() - d.getDay() + offset * 7);
   return d;
 }

@@ -254,7 +254,7 @@ Tap **Meal Planner** in the top navigation bar to open the weekly planner (`#/pl
 <img src="assets/guide/shot-13.jpg" alt="Shot 13 — Meal Planner (#/planner) showing an empty week with the week navigation bar (‹ Prev, This week, Next ›), the Shopping day row, the Draft Week chip bar (Hosting, Eating out day chips, Use up input, Tune rotation link, Draft Week ✨ button), and Sunday–Saturday day cards" width="373">
 
 ### Navigating Between Weeks and Setting the Shopping Day
-1. **Week Navigation:** Weeks run from **Sunday** through **Saturday**.
+1. **Week Navigation:** Weeks run from **Sunday** through **Saturday**. On **Saturday night after havdalah** (end of Shabbat), "this week" becomes the **coming week** (starting tomorrow, Sunday), so Saturday-night planning and shopping already target the new week. Before havdalah on Saturday, "this week" is still the ending week.
    - Tap **‹ Prev** or **Next ›** at the top to view past or upcoming weeks.
    - Whenever you are viewing a past or future week, a **Back to this week** button appears below the header—tap it to return to the current week.
 2. **Shopping Day (`🛒 Shopping day`):**
