@@ -1153,6 +1153,74 @@ async function main() {
       notesPart.otherMatches[0].id === 'honey-lemon-chicken');
   }
 
+  /* ============ 11. Havdalah Saturday-night week flip (v20261202a) ============ */
+  {
+    const havdalahPath = path.join(SITE_DIR, 'data', 'havdalah.json');
+    const realHavdalah = JSON.parse(fs.readFileSync(havdalahPath, 'utf8'));
+    const RealDate = globalThis.Date;
+    function withFakeNow(y, m, day, hh, mm, tbl, fn) {
+      const fixedNow = new RealDate(y, m - 1, day, hh, mm, 0, 0);
+      function FakeDate(...args) {
+        if (!new.target) return fixedNow.toString();
+        if (args.length === 0) return new RealDate(fixedNow.getTime());
+        return new RealDate(...args);
+      }
+      FakeDate.now = () => fixedNow.getTime();
+      FakeDate.parse = RealDate.parse;
+      FakeDate.UTC = RealDate.UTC;
+      FakeDate.prototype = RealDate.prototype;
+      const prevTbl = globalThis.havdalahTimes;
+      globalThis.Date = FakeDate;
+      globalThis.havdalahTimes = tbl;
+      try {
+        return fn();
+      } finally {
+        globalThis.Date = RealDate;
+        globalThis.havdalahTimes = prevTbl;
+      }
+    }
+
+    check('havdalah: data/havdalah.json has 62 Saturday entries and boot() fetches data/havdalah.json',
+      Object.keys(realHavdalah).length === 62 &&
+      realHavdalah['2026-12-05'] === '17:13' &&
+      SRC.includes("fetch('data/havdalah.json' + cb)"));
+
+    const satBefore = withFakeNow(2026, 12, 5, 16, 0, realHavdalah, () => thisWeekKey());
+    check('havdalah: Saturday 16:00 with havdalah 17:13 -> week key = the Sunday BEFORE (2026-11-29, no shift)',
+      satBefore === '2026-11-29', satBefore);
+
+    const satAfter = withFakeNow(2026, 12, 5, 18, 0, realHavdalah, () => thisWeekKey());
+    const satExact = withFakeNow(2026, 12, 5, 17, 13, realHavdalah, () => thisWeekKey());
+    check('havdalah: Saturday 18:00 (and exact 17:13) with havdalah 17:13 -> week key = tomorrow\'s Sunday (2026-12-06, shifted)',
+      satAfter === '2026-12-06' && satExact === '2026-12-06', satAfter + ' / ' + satExact);
+
+    const sunKey = withFakeNow(2026, 12, 6, 10, 0, realHavdalah, () => thisWeekKey());
+    check('havdalah: Sunday -> its own Sunday (2026-12-06, unchanged)',
+      sunKey === '2026-12-06', sunKey);
+
+    const monKey = withFakeNow(2026, 12, 7, 9, 30, realHavdalah, () => thisWeekKey());
+    check('havdalah: Monday -> the Sunday just passed (2026-12-06, unchanged)',
+      monKey === '2026-12-06', monKey);
+
+    const satEmptyTbl = withFakeNow(2026, 12, 5, 18, 0, {}, () => thisWeekKey());
+    const satNullTbl = withFakeNow(2026, 12, 5, 18, 0, null, () => thisWeekKey());
+    const satMissingDate = withFakeNow(2026, 10, 3, 20, 0, realHavdalah, () => thisWeekKey());
+    check('havdalah: empty/missing table on a Saturday evening -> no shift (fallback)',
+      satEmptyTbl === '2026-11-29' && satNullTbl === '2026-11-29' && satMissingDate === '2026-09-27',
+      satEmptyTbl + ' / ' + satNullTbl + ' / ' + satMissingDate);
+
+    const shiftedOffsets = withFakeNow(2026, 12, 5, 18, 0, realHavdalah, () => ({
+      minus1: ymd(sundayOf(-1)),
+      zero: ymd(sundayOf(0)),
+      plus1: ymd(sundayOf(1))
+    }));
+    check('havdalah: plannerOffset +1/-1 from a shifted Saturday still land on the correct Sundays (2026-12-13 / 2026-11-29)',
+      shiftedOffsets.zero === '2026-12-06' &&
+      shiftedOffsets.plus1 === '2026-12-13' &&
+      shiftedOffsets.minus1 === '2026-11-29',
+      JSON.stringify(shiftedOffsets));
+  }
+
   const failed = results.filter(r => !r.pass);
   console.log('\n==== ' + (results.length - failed.length) + '/' + results.length + ' assertions passed ====');
   if (failed.length) process.exit(1);
