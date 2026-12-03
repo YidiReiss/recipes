@@ -1,5 +1,11 @@
 # Changelog — Reiss Family Recipes
 
+## 2026-12-02 — Week flips Saturday night at havdalah (`app.js` `v=20261202a`, `index.html`, `sw.js`, `data/havdalah.json`)
+
+- **Saturday-night havdalah rollover (Neon-built, Muse-reviewed; Yidi's request after planning on Saturday nights):** the planner/shopping "this week" now flips to the coming week on Saturday night after havdalah (end of Shabbat), instead of waiting until Sunday at local midnight. Before havdalah on Saturday the week is still the ending week; at/after havdalah it becomes the week starting tomorrow (Sunday). All other days/times unchanged; a Saturday with no table entry falls back to the old Sunday-midnight flip.
+- **New data file `data/havdalah.json`:** 62 Saturday dates (`YYYY-MM-DD`) → havdalah time (`HH:MM`, 24h local NY), 2026-10-10 through 2028-01-01, loaded at startup with the other `data/*.json` files.
+- **Implementation:** single change in `sundayOf(offset)` (app.js) — an "effective today" step advances Saturday to Sunday once local time is at/after that Saturday's havdalah time, before the existing Sunday math. `thisWeekKey()`, `plannerOffset` navigation, and all other week math untouched. Tests: new Section 11 in `commit2-test.cjs` (Sat before/after/exact havdalah, Sunday, Monday, empty/missing-table fallback, offsets ±1 from a shifted Saturday); version strings updated in `commit2-ui-test.cjs`. Cache-busters and SW shell cache bumped to `v20261202a`. No Worker change.
+
 ## 2026-11-29 — Planner: pasta soft target 2 → 1 (`app.js` `v=20261129a`, `index.html`, `sw.js`)
 
 - **What changed (Muse-built directly, small tuning change; Yidi's call after the Nov 22 planner review):** `FRAMEWORK_TARGETS.pasta` lowered from 2 to 1 — a second pasta dish in the same week now gets the over-target penalty, so Draft Week suggests one pasta night a week. Test 24 in `commit2-test.cjs` updated (Wed now goes to chicken #2 over the penalized pasta #2). Cache-busters and SW shell cache bumped to `v20261129a`. No Worker change. (Separate data edit same day: Simple Sesame Noodles recategorized main+pasta → side via /save-recipe, so it is no longer drafted as a main.)
