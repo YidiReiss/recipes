@@ -1,4 +1,992 @@
 {
+  "2026-12-06": {
+    "orange juice": {
+      "price_cents": 350,
+      "basis": "pack",
+      "raw_name": "Tropicana Premium Orange Juice Assorted 46 oz",
+      "section": "Deals of the Week",
+      "pack_size": "46 oz",
+      "multi_buy": "2/$7",
+      "reg_price_cents": 350
+    },
+    "shredded cheese": {
+      "price_cents": 300,
+      "basis": "pack",
+      "raw_name": "Les Petites Shredded Cheese Assorted 8 oz",
+      "section": "Deals of the Week",
+      "pack_size": "8 oz",
+      "multi_buy": "2/$6",
+      "reg_price_cents": 300
+    },
+    "waffle": {
+      "price_cents": 699,
+      "basis": "pack",
+      "raw_name": "Eggo Waffles Family Pack Assorted 24 Pack",
+      "section": "Deals of the Week",
+      "pack_size": "24 pack",
+      "reg_price_cents": 699
+    },
+    "pizza": {
+      "price_cents": 999,
+      "basis": "pack",
+      "raw_name": "Old Williamsburg Pizza Classic 8 Pack",
+      "section": "Deals of the Week",
+      "pack_size": "8 pack",
+      "reg_price_cents": 999
+    },
+    "instant coffee": {
+      "price_cents": 699,
+      "basis": "pack",
+      "raw_name": "Elite Original Instant Coffee 7 oz",
+      "section": "Deals of the Week",
+      "pack_size": "7 oz",
+      "reg_price_cents": 699
+    },
+    "instant noodle soup": {
+      "price_cents": 1299,
+      "basis": "pack",
+      "raw_name": "Gefen Instant Noodle Soup 12 Pack",
+      "section": "Deals of the Week",
+      "pack_size": "12 pack",
+      "reg_price_cents": 1299
+    },
+    "cabbage": {
+      "price_cents": 79,
+      "basis": "lb",
+      "raw_name": "Crisp Green Cabbage",
+      "section": "Produce",
+      "reg_price_cents": 79
+    },
+    "carrot": {
+      "price_cents": 250,
+      "basis": "pack",
+      "raw_name": "Cello Carrots",
+      "section": "Produce",
+      "multi_buy": "2/$5",
+      "reg_price_cents": 250
+    },
+    "romaine heart": {
+      "price_cents": 250,
+      "basis": "pack",
+      "raw_name": "Romaine Hearts",
+      "section": "Produce",
+      "multi_buy": "2/$5",
+      "reg_price_cents": 250
+    },
+    "eggplant": {
+      "price_cents": 149,
+      "basis": "lb",
+      "raw_name": "Black Beauty Eggplants",
+      "section": "Produce",
+      "reg_price_cents": 149
+    },
+    "persian cucumber": {
+      "price_cents": 169,
+      "basis": "lb",
+      "raw_name": "Persian Cucumber Loose",
+      "section": "Produce",
+      "reg_price_cents": 169
+    },
+    "yellow onion": {
+      "price_cents": 150,
+      "basis": "pack",
+      "raw_name": "Yellow Onions 2 lb Bag",
+      "section": "Produce",
+      "pack_size": "2 lb bag",
+      "multi_buy": "2/$3",
+      "reg_price_cents": 150
+    },
+    "green squash": {
+      "price_cents": 149,
+      "basis": "lb",
+      "raw_name": "Jumbo Green Squash",
+      "section": "Produce",
+      "reg_price_cents": 149
+    },
+    "navel orange": {
+      "price_cents": 75,
+      "basis": "each",
+      "raw_name": "Navel Oranges",
+      "section": "Produce",
+      "multi_buy": "4/$3",
+      "reg_price_cents": 75
+    },
+    "apple": {
+      "price_cents": 99,
+      "basis": "lb",
+      "raw_name": "Granny Smith Apples",
+      "section": "Produce",
+      "reg_price_cents": 99
+    },
+    "mixed pepper": {
+      "price_cents": 399,
+      "basis": "lb",
+      "raw_name": "Aron's Sliced Mixed Peppers",
+      "section": "Produce",
+      "reg_price_cents": 399
+    },
+    "mixed fruit": {
+      "price_cents": 399,
+      "basis": "lb",
+      "raw_name": "Aron's Mixed Fruit",
+      "section": "Produce",
+      "reg_price_cents": 399
+    },
+    "sweet potato": {
+      "price_cents": 99,
+      "basis": "lb",
+      "raw_name": "Sweet Potato Yams",
+      "section": "Produce",
+      "reg_price_cents": 99
+    },
+    "idaho potato": {
+      "price_cents": 250,
+      "basis": "pack",
+      "raw_name": "Idaho Potatoes 5 lb Bag",
+      "section": "Produce",
+      "pack_size": "5 lb bag",
+      "multi_buy": "2/$5",
+      "reg_price_cents": 250
+    },
+    "yukon gold potato": {
+      "price_cents": 149,
+      "basis": "lb",
+      "raw_name": "Yukon Gold Potatoes",
+      "section": "Produce",
+      "reg_price_cents": 149
+    },
+    "whole chicken": {
+      "price_cents": 299,
+      "basis": "lb",
+      "raw_name": "Whole Chicken Cut in Tenths Single Pack",
+      "section": "Meat",
+      "reg_price_cents": 299
+    },
+    "chicken combo": {
+      "price_cents": 289,
+      "basis": "lb",
+      "raw_name": "Chicken Combo Drums & Thighs",
+      "section": "Meat",
+      "reg_price_cents": 289
+    },
+    "chicken cutlet": {
+      "price_cents": 799,
+      "basis": "lb",
+      "raw_name": "Thin Cut Chicken Cutlets Family Pack",
+      "section": "Meat",
+      "pack_size": "family pack",
+      "reg_price_cents": 799
+    },
+    "chicken stir fry": {
+      "price_cents": 799,
+      "basis": "lb",
+      "raw_name": "Chicken Stir Fry White Meat",
+      "section": "Meat",
+      "reg_price_cents": 799
+    },
+    "turkey wing": {
+      "price_cents": 179,
+      "basis": "lb",
+      "raw_name": "Turkey Wings",
+      "section": "Meat",
+      "reg_price_cents": 179
+    },
+    "chuckeye roast": {
+      "price_cents": 1599,
+      "basis": "lb",
+      "raw_name": "American Black Angus Beef Chuckeye Roast",
+      "section": "Meat",
+      "reg_price_cents": 1599
+    },
+    "california steak": {
+      "price_cents": 1799,
+      "basis": "lb",
+      "raw_name": "American Black Angus Beef California Steak",
+      "section": "Meat",
+      "reg_price_cents": 1799
+    },
+    "medallion steak": {
+      "price_cents": 1799,
+      "basis": "lb",
+      "raw_name": "American Black Angus Beef Medallion Steak",
+      "section": "Meat",
+      "reg_price_cents": 1799
+    },
+    "shin meat": {
+      "price_cents": 699,
+      "basis": "lb",
+      "raw_name": "All Natural Grass Fed Beef Shin Meat",
+      "section": "Meat",
+      "reg_price_cents": 699
+    },
+    "beef stew": {
+      "price_cents": 899,
+      "basis": "lb",
+      "raw_name": "All Natural Grass Fed Beef Lean Beef Stew Family Pack",
+      "section": "Meat",
+      "pack_size": "family pack",
+      "reg_price_cents": 899
+    },
+    "round steak": {
+      "price_cents": 949,
+      "basis": "lb",
+      "raw_name": "All Natural Grass Fed Beef Round Steak",
+      "section": "Meat",
+      "reg_price_cents": 949
+    },
+    "sandwich steak": {
+      "price_cents": 899,
+      "basis": "lb",
+      "raw_name": "All Natural Grass Fed Beef Sandwich Steak",
+      "section": "Meat",
+      "reg_price_cents": 899
+    },
+    "beef strip": {
+      "price_cents": 899,
+      "basis": "lb",
+      "raw_name": "All Natural Grass Fed Beef Beef Strips",
+      "section": "Meat",
+      "reg_price_cents": 899
+    },
+    "lamb riblet": {
+      "price_cents": 1699,
+      "basis": "lb",
+      "raw_name": "Lamb Riblets",
+      "section": "Meat",
+      "reg_price_cents": 1699
+    },
+    "ground shoulder": {
+      "price_cents": 799,
+      "basis": "lb",
+      "raw_name": "Extra Lean Ground Shoulder Super Family Pack",
+      "section": "Meat",
+      "pack_size": "super family pack",
+      "reg_price_cents": 799
+    },
+    "shwarma chicken wing": {
+      "price_cents": 279,
+      "basis": "lb",
+      "raw_name": "Ready to Cook Shwarma Style Chicken Wings",
+      "section": "Meat",
+      "reg_price_cents": 279
+    },
+    "cream cheese": {
+      "price_cents": 399,
+      "basis": "pack",
+      "raw_name": "Philly Cream Cheese Cup Assorted Excluding Whipped 7.5-8 oz",
+      "section": "Dairy",
+      "pack_size": "7.5-8 oz",
+      "reg_price_cents": 399
+    },
+    "sour cream": {
+      "price_cents": 200,
+      "basis": "pack",
+      "raw_name": "Farms Creamery Sour Cream 16 oz",
+      "section": "Dairy",
+      "pack_size": "16 oz",
+      "multi_buy": "2/$4",
+      "reg_price_cents": 200
+    },
+    "pudding": {
+      "price_cents": 300,
+      "basis": "pack",
+      "raw_name": "Swiss Miss Pudding Assorted 6 Pack",
+      "section": "Dairy",
+      "pack_size": "6 pack",
+      "multi_buy": "2/$6",
+      "reg_price_cents": 300
+    },
+    "milk": {
+      "price_cents": 599,
+      "basis": "pack",
+      "raw_name": "Lactaid 100 Milk Assorted 96 oz",
+      "section": "Dairy",
+      "pack_size": "96 oz",
+      "reg_price_cents": 599
+    },
+    "iced coffee": {
+      "price_cents": 599,
+      "basis": "pack",
+      "raw_name": "Starbuck's Iced Coffee Assorted 40-48 oz",
+      "section": "Dairy",
+      "pack_size": "40-48 oz",
+      "reg_price_cents": 599
+    },
+    "yogurt": {
+      "price_cents": 100,
+      "basis": "pack",
+      "raw_name": "Givat Slim 60 Yogurt Assorted 5 oz",
+      "section": "Dairy",
+      "pack_size": "5 oz",
+      "multi_buy": "5/$5",
+      "reg_price_cents": 100
+    },
+    "greek yogurt": {
+      "price_cents": 100,
+      "basis": "pack",
+      "raw_name": "Chobani Zero Sugar Yogurt Assorted 5.3 oz",
+      "section": "Dairy",
+      "pack_size": "5.3 oz",
+      "multi_buy": "5/$5",
+      "reg_price_cents": 100
+    },
+    "smoothie": {
+      "price_cents": 399,
+      "basis": "pack",
+      "raw_name": "Stonyfield YoKids Smoothie Assorted 6 Pack",
+      "section": "Dairy",
+      "pack_size": "6 pack",
+      "reg_price_cents": 399
+    },
+    "coffee creamer": {
+      "price_cents": 399,
+      "basis": "pack",
+      "raw_name": "Coffee Mate Creamer Assorted 32 oz",
+      "section": "Dairy",
+      "pack_size": "32 oz",
+      "reg_price_cents": 399
+    },
+    "half and half": {
+      "price_cents": 300,
+      "basis": "pack",
+      "raw_name": "Land O'Lakes Half & Half Creamer Assorted 32 oz",
+      "section": "Dairy",
+      "pack_size": "32 oz",
+      "multi_buy": "2/$6",
+      "reg_price_cents": 300
+    },
+    "ricotta cheese": {
+      "price_cents": 299,
+      "basis": "pack",
+      "raw_name": "Galbani Ricotta Cheese Assorted 15 oz",
+      "section": "Dairy",
+      "pack_size": "15 oz",
+      "reg_price_cents": 299
+    },
+    "yogurt pouch": {
+      "price_cents": 399,
+      "basis": "pack",
+      "raw_name": "Stonyfield YoBaby Assorted 6 Pack",
+      "section": "Dairy",
+      "pack_size": "6 pack",
+      "reg_price_cents": 399
+    },
+    "farmer cheese": {
+      "price_cents": 279,
+      "basis": "pack",
+      "raw_name": "Friendship Farmer Cheese Assorted 7.5 oz",
+      "section": "Dairy",
+      "pack_size": "7.5 oz",
+      "reg_price_cents": 279
+    },
+    "cinnamon bun": {
+      "price_cents": 749,
+      "basis": "pack",
+      "raw_name": "Kineret Cinnamon Buns Assorted 16.32 oz",
+      "section": "Frozen",
+      "pack_size": "16.32 oz",
+      "reg_price_cents": 749
+    },
+    "puff pastry": {
+      "price_cents": 799,
+      "basis": "pack",
+      "raw_name": "Mazors 36 Mini Puff Pastry Squares 28 oz",
+      "section": "Frozen",
+      "pack_size": "28 oz",
+      "reg_price_cents": 799
+    },
+    "french fry": {
+      "price_cents": 300,
+      "basis": "pack",
+      "raw_name": "McCain Fries Assorted Included Quick Cook 20-32 oz",
+      "section": "Frozen",
+      "pack_size": "20-32 oz",
+      "multi_buy": "2/$6",
+      "reg_price_cents": 300
+    },
+    "hash brown": {
+      "price_cents": 499,
+      "basis": "pack",
+      "raw_name": "Cavendish Hash Brown Patties 20 Pack",
+      "section": "Frozen",
+      "pack_size": "20 pack",
+      "reg_price_cents": 499
+    },
+    "veggie burger": {
+      "price_cents": 499,
+      "basis": "pack",
+      "raw_name": "Dr Praegers California Veggie Burgers 10 oz",
+      "section": "Frozen",
+      "pack_size": "10 oz",
+      "reg_price_cents": 499
+    },
+    "green pea": {
+      "price_cents": 200,
+      "basis": "pack",
+      "raw_name": "Yerek Green Peas 16 oz",
+      "section": "Frozen",
+      "pack_size": "16 oz",
+      "multi_buy": "2/$4",
+      "reg_price_cents": 200
+    },
+    "mixed vegetable": {
+      "price_cents": 250,
+      "basis": "pack",
+      "raw_name": "Birds Eye Steamfresh Mixed Vegetables 19 oz",
+      "section": "Frozen",
+      "pack_size": "19 oz",
+      "multi_buy": "2/$5",
+      "reg_price_cents": 250
+    },
+    "cauliflower floret": {
+      "price_cents": 399,
+      "basis": "pack",
+      "raw_name": "Mothers Cauliflower Florets 24 oz",
+      "section": "Frozen",
+      "pack_size": "24 oz",
+      "reg_price_cents": 399
+    },
+    "gefilte fish": {
+      "price_cents": 690,
+      "basis": "pack",
+      "raw_name": "Ungar's Classic Gefilte Fish 20 oz",
+      "section": "Frozen",
+      "pack_size": "20 oz",
+      "reg_price_cents": 690
+    },
+    "gnocchi": {
+      "price_cents": 300,
+      "basis": "pack",
+      "raw_name": "Tuscanini Gnocchi Assorted 17.6 oz",
+      "section": "Frozen",
+      "pack_size": "17.6 oz",
+      "multi_buy": "2/$6",
+      "reg_price_cents": 300
+    },
+    "broccoli floret": {
+      "price_cents": 399,
+      "basis": "pack",
+      "raw_name": "Mothers Broccoli Florets 24 oz",
+      "section": "Frozen",
+      "pack_size": "24 oz",
+      "reg_price_cents": 399
+    },
+    "strawberry": {
+      "price_cents": 300,
+      "basis": "pack",
+      "raw_name": "Dole Sliced Strawberries 14 oz",
+      "section": "Frozen",
+      "pack_size": "14 oz",
+      "multi_buy": "2/$6",
+      "reg_price_cents": 300
+    },
+    "green bean": {
+      "price_cents": 250,
+      "basis": "pack",
+      "raw_name": "Gefen Whole Green Beans 16 oz",
+      "section": "Frozen",
+      "pack_size": "16 oz",
+      "multi_buy": "2/$5",
+      "reg_price_cents": 250
+    },
+    "fish stick": {
+      "price_cents": 699,
+      "basis": "pack",
+      "raw_name": "Kosherific Fish Sticks 25 oz",
+      "section": "Frozen",
+      "pack_size": "25 oz",
+      "reg_price_cents": 699
+    },
+    "bourekas": {
+      "price_cents": 299,
+      "basis": "pack",
+      "raw_name": "Tnuva Maadanot Jaffa Bourekas Potato or Cheese 21.16 oz",
+      "section": "Frozen",
+      "pack_size": "21.16 oz",
+      "reg_price_cents": 299
+    },
+    "potato pancake": {
+      "price_cents": 399,
+      "basis": "pack",
+      "raw_name": "Golden Pancakes Potato 10.6 oz",
+      "section": "Frozen",
+      "pack_size": "10.6 oz",
+      "reg_price_cents": 399
+    },
+    "beef salami": {
+      "price_cents": 799,
+      "basis": "pack",
+      "raw_name": "Solomons Beef Salami 12 oz",
+      "section": "Provisions",
+      "pack_size": "12 oz",
+      "reg_price_cents": 799
+    },
+    "beef kielbasa": {
+      "price_cents": 999,
+      "basis": "pack",
+      "raw_name": "Solomons Beef Kielbasa 16 oz",
+      "section": "Provisions",
+      "pack_size": "16 oz",
+      "reg_price_cents": 999
+    },
+    "olive oil": {
+      "price_cents": 1199,
+      "basis": "pack",
+      "raw_name": "Zeta Extra Virgin Olive Oil 25.4 oz",
+      "section": "Grocery",
+      "pack_size": "25.4 oz",
+      "reg_price_cents": 1199
+    },
+    "tehina": {
+      "price_cents": 399,
+      "basis": "pack",
+      "raw_name": "Mighty Sesame Tahini Sesame Seed Paste 16 oz",
+      "section": "Grocery",
+      "pack_size": "16 oz",
+      "reg_price_cents": 399
+    },
+    "tuna": {
+      "price_cents": 200,
+      "basis": "pack",
+      "raw_name": "Gefen Chunk Light Tuna in Water 5 oz",
+      "section": "Grocery",
+      "pack_size": "5 oz",
+      "multi_buy": "2/$4",
+      "reg_price_cents": 200
+    },
+    "iodized salt": {
+      "price_cents": 80,
+      "basis": "pack",
+      "raw_name": "Bowl & Basket Iodized Salt 26 oz",
+      "section": "Grocery",
+      "pack_size": "26 oz",
+      "multi_buy": "5/$4",
+      "reg_price_cents": 80
+    },
+    "cooking oil": {
+      "price_cents": 1099,
+      "basis": "pack",
+      "raw_name": "Wesson Oil Vegetable or Canola 1 Gallon",
+      "section": "Grocery",
+      "pack_size": "1 gallon",
+      "reg_price_cents": 1099
+    },
+    "corn flake crumb": {
+      "price_cents": 350,
+      "basis": "pack",
+      "raw_name": "Kellogg's Corn Flake Crumbs 21 oz",
+      "section": "Grocery",
+      "pack_size": "21 oz",
+      "multi_buy": "2/$7",
+      "reg_price_cents": 350
+    },
+    "tomato paste": {
+      "price_cents": 167,
+      "basis": "pack",
+      "raw_name": "Tuscanini Tomato Paste Original Only 7.05 oz",
+      "section": "Grocery",
+      "pack_size": "7.05 oz",
+      "multi_buy": "3/$5",
+      "reg_price_cents": 167
+    },
+    "marinara sauce": {
+      "price_cents": 350,
+      "basis": "pack",
+      "raw_name": "Frescorti Homestyle Marinara Sauce 24 oz",
+      "section": "Grocery",
+      "pack_size": "24 oz",
+      "multi_buy": "2/$7",
+      "reg_price_cents": 350
+    },
+    "mandel": {
+      "price_cents": 399,
+      "basis": "pack",
+      "raw_name": "Osem Mini Mandel Jar 14.1 oz",
+      "section": "Grocery",
+      "pack_size": "14.1 oz",
+      "reg_price_cents": 399
+    },
+    "chick pea": {
+      "price_cents": 99,
+      "basis": "pack",
+      "raw_name": "Glick's Chick Peas 14 oz",
+      "section": "Grocery",
+      "pack_size": "14 oz",
+      "reg_price_cents": 99
+    },
+    "heart of palm": {
+      "price_cents": 250,
+      "basis": "pack",
+      "raw_name": "Galil Whole Hearts of Palm 14 oz",
+      "section": "Grocery",
+      "pack_size": "14 oz",
+      "multi_buy": "2/$5",
+      "reg_price_cents": 250
+    },
+    "duck sauce": {
+      "price_cents": 399,
+      "basis": "pack",
+      "raw_name": "Golds Sweet & Sour Duck Sauce 40 oz",
+      "section": "Grocery",
+      "pack_size": "40 oz",
+      "reg_price_cents": 399
+    },
+    "gherkin": {
+      "price_cents": 399,
+      "basis": "pack",
+      "raw_name": "B&G Kosher Dill Gherkins 32 oz",
+      "section": "Grocery",
+      "pack_size": "32 oz",
+      "reg_price_cents": 399
+    },
+    "grape leaf": {
+      "price_cents": 899,
+      "basis": "pack",
+      "raw_name": "Orlando Grape Leaves 16 oz",
+      "section": "Grocery",
+      "pack_size": "16 oz",
+      "reg_price_cents": 899
+    },
+    "rice cake": {
+      "price_cents": 125,
+      "basis": "pack",
+      "raw_name": "Liebers Sea Salt Rice Cakes 3.1 oz",
+      "section": "Grocery",
+      "pack_size": "3.1 oz",
+      "multi_buy": "4/$5",
+      "reg_price_cents": 125
+    },
+    "corn pop": {
+      "price_cents": 40,
+      "basis": "pack",
+      "raw_name": "Kitov Corn Pops Assorted 0.5 oz",
+      "section": "Grocery",
+      "pack_size": "0.5 oz",
+      "multi_buy": "5/$2",
+      "reg_price_cents": 40
+    },
+    "bamba": {
+      "price_cents": 100,
+      "basis": "pack",
+      "raw_name": "Osem Bamba Small 1 oz",
+      "section": "Grocery",
+      "pack_size": "1 oz",
+      "multi_buy": "5/$5",
+      "reg_price_cents": 100
+    },
+    "parchment cracker": {
+      "price_cents": 250,
+      "basis": "pack",
+      "raw_name": "Tuscanini Parchment Crackers Assorted 2.64 oz",
+      "section": "Grocery",
+      "pack_size": "2.64 oz",
+      "multi_buy": "2/$5",
+      "reg_price_cents": 250
+    },
+    "snackers": {
+      "price_cents": 399,
+      "basis": "pack",
+      "raw_name": "Lieber's Snackers Original Only 13.7 oz",
+      "section": "Grocery",
+      "pack_size": "13.7 oz",
+      "reg_price_cents": 399
+    },
+    "honey bunches of oats": {
+      "price_cents": 699,
+      "basis": "pack",
+      "raw_name": "Post Honey Bunches of Oats w/Almonds 28 oz",
+      "section": "Grocery",
+      "pack_size": "28 oz",
+      "reg_price_cents": 699
+    },
+    "lasagna": {
+      "price_cents": 229,
+      "basis": "pack",
+      "raw_name": "Ronzoni #80 Curly Lasagna 16 oz",
+      "section": "Grocery",
+      "pack_size": "16 oz",
+      "reg_price_cents": 229
+    },
+    "spaghetti": {
+      "price_cents": 125,
+      "basis": "pack",
+      "raw_name": "Ronzoni Spaghetti #8 16 oz",
+      "section": "Grocery",
+      "pack_size": "16 oz",
+      "multi_buy": "4/$5",
+      "reg_price_cents": 125
+    },
+    "wafer": {
+      "price_cents": 99,
+      "basis": "pack",
+      "raw_name": "Elite Afifiot Chocolate Wafers Gluten Free 7 oz",
+      "section": "Grocery",
+      "pack_size": "7 oz",
+      "reg_price_cents": 99
+    },
+    "sesame seed": {
+      "price_cents": 200,
+      "basis": "pack",
+      "raw_name": "Gefen Sesame Seeds 8 oz",
+      "section": "Grocery",
+      "pack_size": "8 oz",
+      "multi_buy": "2/$4",
+      "reg_price_cents": 200
+    },
+    "applesauce": {
+      "price_cents": 399,
+      "basis": "pack",
+      "raw_name": "Applesnax NSA Unsweetened Applesauce 46 oz",
+      "section": "Grocery",
+      "pack_size": "46 oz",
+      "reg_price_cents": 399
+    },
+    "latke mix": {
+      "price_cents": 250,
+      "basis": "pack",
+      "raw_name": "Manischewitz Potato Latke Mix 6 oz",
+      "section": "Grocery",
+      "pack_size": "6 oz",
+      "multi_buy": "2/$5",
+      "reg_price_cents": 250
+    },
+    "soda": {
+      "price_cents": 699,
+      "basis": "pack",
+      "raw_name": "Mini Coke Assorted 10 Pack",
+      "section": "Grocery",
+      "pack_size": "10 pack",
+      "reg_price_cents": 699
+    },
+    "cutlery": {
+      "price_cents": 499,
+      "basis": "pack",
+      "raw_name": "Luxe Cutlery Combo Clear & Gold 40 Pack",
+      "section": "Grocery",
+      "pack_size": "40 pack",
+      "reg_price_cents": 499
+    },
+    "plate": {
+      "price_cents": 799,
+      "basis": "pack",
+      "raw_name": "Coupeware Ribbed Plates Blue Combo Pk 8 Pack",
+      "section": "Grocery",
+      "pack_size": "8 pack",
+      "reg_price_cents": 799
+    },
+    "vanilla custard": {
+      "price_cents": 399,
+      "basis": "pack",
+      "raw_name": "Baker's Choice Vanilla Custard 12 oz",
+      "section": "Grocery",
+      "pack_size": "12 oz",
+      "reg_price_cents": 399
+    },
+    "raspberry jelly filling": {
+      "price_cents": 599,
+      "basis": "pack",
+      "raw_name": "Bakers Choice Raspberry Jelly Doughnut Filling 12 oz",
+      "section": "Grocery",
+      "pack_size": "12 oz",
+      "reg_price_cents": 599
+    },
+    "colored sprinkle": {
+      "price_cents": 349,
+      "basis": "pack",
+      "raw_name": "Bakers Choice Colored Sprinkles 10 oz",
+      "section": "Grocery",
+      "pack_size": "10 oz",
+      "reg_price_cents": 349
+    },
+    "chocolate coin": {
+      "price_cents": 50,
+      "basis": "pack",
+      "raw_name": "Bakol Milk Chocolate Coins 1 Pack",
+      "section": "Grocery",
+      "pack_size": "1 pack",
+      "multi_buy": "2/$1",
+      "reg_price_cents": 50
+    },
+    "candy dreidel": {
+      "price_cents": 150,
+      "basis": "each",
+      "raw_name": "Lieber's Large Candy Dreidel 1 Pack",
+      "section": "Grocery",
+      "multi_buy": "2/$3",
+      "reg_price_cents": 150
+    },
+    "dreidel treat": {
+      "price_cents": 150,
+      "basis": "pack",
+      "raw_name": "Paskesz Dreidel Treats 1.07 oz",
+      "section": "Grocery",
+      "pack_size": "1.07 oz",
+      "multi_buy": "2/$3",
+      "reg_price_cents": 150
+    },
+    "lox": {
+      "price_cents": 1299,
+      "basis": "pack",
+      "raw_name": "Ossie's Hand Sliced Lox Original Only 8 oz",
+      "section": "Fish",
+      "pack_size": "8 oz",
+      "reg_price_cents": 1299
+    },
+    "tuna steak": {
+      "price_cents": 1299,
+      "basis": "lb",
+      "raw_name": "Tuna Steaks Original Only",
+      "section": "Fish",
+      "reg_price_cents": 1299
+    },
+    "pecan": {
+      "price_cents": 1299,
+      "basis": "lb",
+      "raw_name": "Dry Roasted Pecans",
+      "section": "Nuts",
+      "reg_price_cents": 1299
+    },
+    "pistachio": {
+      "price_cents": 999,
+      "basis": "lb",
+      "raw_name": "Dry Roasted in Shell Salted Pistachios",
+      "section": "Nuts",
+      "reg_price_cents": 999
+    },
+    "dried mango": {
+      "price_cents": 1299,
+      "basis": "lb",
+      "raw_name": "Dried Natural Mango",
+      "section": "Nuts",
+      "reg_price_cents": 1299
+    },
+    "cashew": {
+      "price_cents": 1199,
+      "basis": "lb",
+      "raw_name": "Charcoal Roasted Cashews",
+      "section": "Nuts",
+      "reg_price_cents": 1199
+    },
+    "chocolate chip cookie": {
+      "price_cents": 749,
+      "basis": "each",
+      "raw_name": "Bubby's Chocolate Chip Cookies",
+      "section": "Bakery",
+      "reg_price_cents": 749
+    },
+    "fudge cookie": {
+      "price_cents": 999,
+      "basis": "each",
+      "raw_name": "Fudge Cookies",
+      "section": "Bakery",
+      "reg_price_cents": 999
+    },
+    "mini cupcake": {
+      "price_cents": 899,
+      "basis": "each",
+      "raw_name": "Mini Cupcakes Tops",
+      "section": "Bakery",
+      "reg_price_cents": 899
+    },
+    "cheese bun": {
+      "price_cents": 899,
+      "basis": "each",
+      "raw_name": "Dairy Cheese Buns",
+      "section": "Bakery",
+      "reg_price_cents": 899
+    },
+    "vegetable roll": {
+      "price_cents": 745,
+      "basis": "each",
+      "raw_name": "Vegetable Roll",
+      "section": "Sushi",
+      "reg_price_cents": 745
+    },
+    "volcano roll": {
+      "price_cents": 1495,
+      "basis": "each",
+      "raw_name": "Volcano Roll",
+      "section": "Sushi",
+      "reg_price_cents": 1495
+    },
+    "vegetable lo mein": {
+      "price_cents": 899,
+      "basis": "lb",
+      "raw_name": "Vegetable Lo Mein",
+      "section": "Deli",
+      "reg_price_cents": 899
+    },
+    "sesame noodle": {
+      "price_cents": 899,
+      "basis": "lb",
+      "raw_name": "Sesame Noodles",
+      "section": "Deli",
+      "reg_price_cents": 899
+    },
+    "chinese vegetable": {
+      "price_cents": 899,
+      "basis": "lb",
+      "raw_name": "Pan Seared Chinese Vegetables",
+      "section": "Deli",
+      "reg_price_cents": 899
+    },
+    "fried rice": {
+      "price_cents": 899,
+      "basis": "lb",
+      "raw_name": "Fried Rice",
+      "section": "Deli",
+      "reg_price_cents": 899
+    },
+    "asian dumpling": {
+      "price_cents": 899,
+      "basis": "lb",
+      "raw_name": "Asian Dumplings",
+      "section": "Deli",
+      "reg_price_cents": 899
+    },
+    "pepper steak": {
+      "price_cents": 1099,
+      "basis": "lb",
+      "raw_name": "Pepper Steak",
+      "section": "Deli",
+      "reg_price_cents": 1099
+    },
+    "general tso chicken": {
+      "price_cents": 1099,
+      "basis": "lb",
+      "raw_name": "General Tso's Chicken",
+      "section": "Deli",
+      "reg_price_cents": 1099
+    },
+    "chicken fried rice": {
+      "price_cents": 1099,
+      "basis": "lb",
+      "raw_name": "Chicken Fried Rice",
+      "section": "Deli",
+      "reg_price_cents": 1099
+    },
+    "sesame chicken": {
+      "price_cents": 1099,
+      "basis": "lb",
+      "raw_name": "Sesame Chicken",
+      "section": "Deli",
+      "reg_price_cents": 1099
+    },
+    "chicken broccoli": {
+      "price_cents": 1099,
+      "basis": "lb",
+      "raw_name": "Chicken & Broccoli",
+      "section": "Deli",
+      "reg_price_cents": 1099
+    },
+    "beef lo mein": {
+      "price_cents": 1099,
+      "basis": "lb",
+      "raw_name": "Beef Lo Mein",
+      "section": "Deli",
+      "reg_price_cents": 1099
+    }
+  },
   "2026-11-29": {
     "shredded cheese": {
       "price_cents": 799,

@@ -3,8 +3,17 @@
   "store": "Aron's Kissena Farms",
   "source_page": "https://www.aronskissenafarms.com/weekly-circular/",
   "retention_weeks_pdf": 4,
-  "latest_week": "2026-11-29",
+  "latest_week": "2026-12-06",
   "weeks": [
+    {
+      "week": "2026-12-06",
+      "valid_from": "2026-12-06",
+      "valid_to": "2026-12-11",
+      "pdf_url": "https://www.kissenafarms.com/wp-content/uploads/2026/12/1-AKF-Weekly-Circular-12-6-2026.pdf",
+      "items_path": "data/circulars/2026-12-06/items.json",
+      "item_count": 132,
+      "extracted_at": "2026-12-06T00:01:28Z"
+    },
     {
       "week": "2026-11-29",
       "valid_from": "2026-11-29",
