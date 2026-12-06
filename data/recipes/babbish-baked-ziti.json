@@ -61,17 +61,28 @@
           "unit": null
         },
         {
-          "item": "tomato sauce or marinara",
-          "qty": "",
-          "unit": null
+          "item": "marinara sauce",
+          "qty": "48",
+          "unit": "oz"
         },
         {
           "item": "shredded mozzarella",
+          "qty": "16",
+          "unit": "oz"
+        },
+        {
+          "item": "cubed mozzarella",
+          "qty": "1",
+          "unit": "cup",
+          "optional": true
+        },
+        {
+          "item": "grated parmesan",
           "qty": "",
           "unit": null
         },
         {
-          "item": "grated parmesan",
+          "item": "spray oil",
           "qty": "",
           "unit": null
         }
@@ -83,15 +94,15 @@
     "Cook the ziti al dente; drain.",
     "Mix the cottage cheese with the eggs, grated parmesan, and chopped basil.",
     "In a saucepan, melt the butter, whisk in the flour, and cook for 1 minute. Slowly whisk in the milk and cook 1-2 minutes until thick and creamy.",
-    "In a baking tin or bowl, toss the pasta with tomato sauce or marinara, then add the cheese mixture and the white sauce and mix together.",
-    "Add mozzarella and more sauce as needed, then top with sauce, mozzarella, and parmesan.",
+    "In a big bowl, mix together the cooked ziti, marinara sauce, the cheese mixture, the white sauce, half of the shredded mozzarella, and the cubed mozzarella (if using).",
+    "Spray a baking pan with spray oil, transfer the mixture to the pan, and top with the remaining shredded mozzarella and more grated parmesan.",
     "Cover and bake at 350°F for 30 minutes, then uncover and bake 15-20 minutes more."
   ],
   "kosher_for_passover": false,
   "kosher_status": "dairy",
   "leftover_friendly": false,
   "leftover_note": "",
-  "notes": "Handwritten recipe. Quantities for the ziti, tomato sauce/marinara, and mozzarella were not specified in the note. Parmesan is bought grated and mozzarella is bought shredded.",
+  "notes": "Handwritten recipe. Marinara is about 48 oz and shredded mozzarella about 16 oz or more; cubed mozzarella (about 1 cup) is optional. Quantity for the ziti was not specified in the note. Parmesan is bought grated and mozzarella is bought shredded.",
   "pairings": [],
   "pdf": "pdfs/babbish-baked-ziti.pdf",
   "photo_generated": true,
@@ -116,6 +127,35 @@
         }
       ],
       "reasoning": "Backfill: estimated missing servings=6 (dairy baked ziti, full tin with 16 oz cottage cheese + 2-cup white sauce; pasta qty unspecified, standard tin serves 6) via Sous Chef estimation logic."
+    },
+    {
+      "ts": "2026-12-06T22:44:33.500Z",
+      "actor": "sous-chef",
+      "action": "edit",
+      "changes": [
+        {
+          "field": "ingredients",
+          "from": "3 items ([section: 4 items]; [section: 3 items]; [section: 4 items])",
+          "to": "3 items ([section: 4 items]; [section: 3 items]; [section: 6 items])"
+        },
+        {
+          "field": "instructions",
+          "from": "6 items (Cook the ziti al dente; drain.; Mix the cottage cheese with the eggs, gr; In a saucepan, melt the butter, whisk in; …)",
+          "to": "6 items (Cook the ziti al dente; drain.; Mix the cottage cheese with the eggs, gr; In a saucepan, melt the butter, whisk in; …)"
+        },
+        {
+          "field": "notes",
+          "from": "Handwritten recipe. Quantities for the ziti, tomato sauce/marinara, and mozzarella were not specified in the note. Parmesan is bought grated and mozzarella is bought shredded.",
+          "to": "Handwritten recipe. Marinara is about 48 oz and shredded mozzarella about 16 oz or more; cubed mozzarella (about 1 cup) is optional. Quantity for the ziti was not specified in the note. Parmesan is bought grated and mozzarella is bought shredded."
+        },
+        {
+          "field": "pdf_stale",
+          "from": null,
+          "to": true
+        }
+      ],
+      "reasoning": "Edit request inbox-mxce0u1z-syc0: attached photo is the same handwritten Baked Ziti note the recipe already came from, confirming its ingredients/method. Per the submitter's combine_text: set marinara sauce to about 48 oz and shredded mozzarella to about 16 oz (or more), add optional cubed mozzarella (about 1 cup) to the mix, mix everything together in a big bowl, transfer to a pan sprayed with spray oil, and top with half the mozzarella and more parmesan. Ziti quantity remains unspecified in th"
     }
-  ]
+  ],
+  "pdf_stale": true
 }
