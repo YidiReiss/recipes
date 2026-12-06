@@ -5742,7 +5742,7 @@ async function main() {
       footerHtml43.includes('id="nav-guide"') &&
       footerHtml43.includes('href="#/guide"') &&
       SRC.includes('href="#/receipts" id="shop-history-link"') &&
-      /v=20261202[a-z]/.test(indexHtml43));
+      /v=20261206[a-z]/.test(indexHtml43));
 
     // 43(b) fmtPantryQty with digit-starting units ("3 pk", "6 oz")
     check('Section 43(b) (fmtPantryQty digit-starting units): fmtPantryQty(1, "3 pk") === "1 × 3 pk", fmtPantryQty(2, "6 oz") === "2 × 6 oz", fmtPantryQty(1.5, "lb") === "1½ lb"',
@@ -6267,7 +6267,7 @@ async function main() {
     const unsortedIdx44 = htmlDept44.indexOf('data-pantry-dept="Unsorted"');
     const expiredSectionPart44 = htmlDept44.split('pantry-expired-section')[1] || '';
     const indexHtml44 = fs.readFileSync(path.join(SITE_DIR, 'index.html'), 'utf8');
-    check('Section 44(h) (In Stock grouped by store department + cache-buster): In Stock renders Fresh Produce before Dairy before Unsorted with item counts, Expired section stays flat without department headers, and index.html uses ?v=20261202a',
+    check('Section 44(h) (In Stock grouped by store department + cache-buster): In Stock renders Fresh Produce before Dairy before Unsorted with item counts, Expired section stays flat without department headers, and index.html uses ?v=20261206a',
       prodIdx44 > -1 &&
       dairyIdx44 > prodIdx44 &&
       unsortedIdx44 > dairyIdx44 &&
@@ -6275,8 +6275,8 @@ async function main() {
       htmlDept44.includes('<span class="pantry-dept-name">Dairy</span> <span class="pantry-dept-count">(1)</span>') &&
       htmlDept44.includes('<span class="pantry-dept-name">Unsorted</span> <span class="pantry-dept-count">(1)</span>') &&
       !expiredSectionPart44.includes('data-pantry-dept=') &&
-      indexHtml44.includes('styles.css?v=20261202a') &&
-      indexHtml44.includes('app.js?v=20261202a'));
+      indexHtml44.includes('styles.css?v=20261206a') &&
+      indexHtml44.includes('app.js?v=20261206a'));
 
     // Section 45 — v20261120c Pantry "Finished" button (behavior updated in
     // v20261120e, Section 47): button shows only while stock remains;
@@ -6633,8 +6633,8 @@ async function main() {
     const shellCacheMatch = swSrc49.match(/var\s+SHELL_CACHE\s*=\s*"reiss-recipes-shell-v([0-9a-z]+)"/);
     const dataCacheMatch = swSrc49.match(/var\s+DATA_CACHE\s*=\s*"(reiss-recipes-data-v\d+)"/);
     const verLabel49 = cssVerMatch ? cssVerMatch[1] : null;
-    check('Section 50(b) (index.html PWA tags & version-label parity): index.html has manifest, theme-color #b4552d, apple-touch-icon, Apple web-app tags, #b4552d SVG favicon, silent SW registration with updateViaCache:"none", no controllerchange reload, and matching v20261202a across index.html & sw.js',
-      verLabel49 === '20261202a' &&
+    check('Section 50(b) (index.html PWA tags & version-label parity): index.html has manifest, theme-color #b4552d, apple-touch-icon, Apple web-app tags, #b4552d SVG favicon, silent SW registration with updateViaCache:"none", no controllerchange reload, and matching v20261206a across index.html & sw.js',
+      verLabel49 === '20261206a' &&
       jsVerMatch && jsVerMatch[1] === verLabel49 &&
       shellCacheMatch && shellCacheMatch[1] === verLabel49 &&
       dataCacheMatch && dataCacheMatch[1] === 'reiss-recipes-data-v1' &&
@@ -6772,7 +6772,7 @@ async function main() {
     await sw49.dispatchLifecycle('install');
     await sw49.dispatchLifecycle('activate');
     const shellUrls49 = Array.from(sw49.sandbox.SHELL || []);
-    const shellStore49 = sw49.stores.get('reiss-recipes-shell-v20261202a');
+    const shellStore49 = sw49.stores.get('reiss-recipes-shell-v20261206a');
     const flags49 = sw49.getLifecycleFlags();
     check('Section 50(c) (SW lifecycle & two-cache separation): SHELL URLs strictly relative (no leading /), install precaches all 8 shell entries + calls skipWaiting, activate deletes old shell cache while keeping SHELL_CACHE and DATA_CACHE + calls clients.claim',
       shellUrls49.length === 8 &&
@@ -6875,9 +6875,9 @@ async function main() {
     const phOff49 = await sw49.dispatchFetch({ url: 'https://recipe-bridge.leibreiss.workers.dev/price-history' });
     const psOff49 = await sw49.dispatchFetch({ url: 'https://recipe-bridge.leibreiss.workers.dev/pantry-stock' });
     const img3Off49 = await sw49.dispatchFetch({ url: 'https://yidireiss.github.io/recipes/assets/images/chulent.jpg' });
-    const appExact49 = await sw49.dispatchFetch({ url: 'https://yidireiss.github.io/recipes/app.js?v=20261202a' });
+    const appExact49 = await sw49.dispatchFetch({ url: 'https://yidireiss.github.io/recipes/app.js?v=20261206a' });
     const appWrongVer49 = await sw49.dispatchFetch({ url: 'https://yidireiss.github.io/recipes/app.js?v=99999999z' });
-    check('Section 50(f) (allow-listed bridge GETs, static SWR & exact versioned shell match): /price-history and /pantry-stock cache cors 200 and serve offline; static images use SWR into DATA_CACHE; app.js?v=20261202a matches SHELL_CACHE strictly by version query',
+    check('Section 50(f) (allow-listed bridge GETs, static SWR & exact versioned shell match): /price-history and /pantry-stock cache cors 200 and serve offline; static images use SWR into DATA_CACHE; app.js?v=20261206a matches SHELL_CACHE strictly by version query',
       phOn49.intercepted && phOn49.response.status === 200 &&
       psOn49.intercepted && psOn49.response.status === 200 &&
       img1On49.intercepted && (await img1On49.response.text()) === 'jpg-v1' &&
@@ -7302,6 +7302,329 @@ async function main() {
       pubHealth51.status === 200 &&
       pubFlagGet51.status === 200 &&
       failClosed51.status === 401);
+  }
+
+  // Section 52 — v20261206a AI edit attachments (photos + paste-a-version)
+  {
+    const vm = require('vm');
+    const makeEl52 = (id, tag) => {
+      const listeners = {};
+      const attrs = {};
+      return {
+        id,
+        tagName: tag || 'DIV',
+        value: '',
+        textContent: '',
+        innerHTML: '',
+        className: '',
+        disabled: false,
+        files: [],
+        style: {},
+        children: [],
+        parentElement: null,
+        onclick: null,
+        clicked: 0,
+        click() { this.clicked++; },
+        setAttribute(k, v) { attrs[k] = String(v); },
+        getAttribute(k) { return attrs[k]; },
+        removeAttribute(k) { delete attrs[k]; },
+        appendChild(ch) { this.children.push(ch); ch.parentElement = this; return ch; },
+        addEventListener(ev, fn) { (listeners[ev] = listeners[ev] || []).push(fn); },
+        async trigger(ev) {
+          for (const fn of (listeners[ev] || [])) await fn({});
+        }
+      };
+    };
+
+    // 52(a) & 52(b): Pure builders + validator
+    const pureEnv52 = vm.createContext({
+      window: { _aiEditPhotos: [], _submitPhotos: [] }
+    });
+    vm.runInContext([
+      extractDeclSemi('AI_EDIT_PHOTO_DEFAULT_HINT'),
+      extract('inboxEntryImages'),
+      extract('getAiEditPhotoTarget'),
+      extract('validateAiEditInput'),
+      extract('buildAiEditPhotoPaths'),
+      extract('buildAiEditEntry'),
+      extract('buildAiEditIndexRow'),
+      extract('formatAiEditAttachmentMarkers')
+    ].join('\n'), pureEnv52);
+
+    const paths52 = pureEnv52.buildAiEditPhotoPaths('inbox-abc-1234', [
+      { b64: 'AAA', ext: 'jpg' },
+      { b64: 'BBB', ext: 'PNG' },
+      { b64: 'CCC', ext: 'webp' }
+    ]);
+    const fullEntry52 = pureEnv52.buildAiEditEntry(
+      'inbox-abc-1234',
+      'chulent',
+      'Combine with Bubby version',
+      paths52,
+      '1 lb flanken, 1 cup barley',
+      '2026-12-06T12:00:00.000Z'
+    );
+    const fullRow52 = pureEnv52.buildAiEditIndexRow(fullEntry52);
+    const attachOnlyEntry52 = pureEnv52.buildAiEditEntry(
+      'inbox-att-5678',
+      'chulent',
+      '   ',
+      ['data/inbox/inbox-att-5678.jpg'],
+      'Extra notes version',
+      '2026-12-06T12:05:00.000Z'
+    );
+    const attachOnlyRow52 = pureEnv52.buildAiEditIndexRow(attachOnlyEntry52);
+    const textOnlyEntry52 = pureEnv52.buildAiEditEntry(
+      'inbox-txt-9999',
+      'chulent',
+      'Double the servings',
+      [],
+      '',
+      '2026-12-06T12:10:00.000Z'
+    );
+    const textOnlyRow52 = pureEnv52.buildAiEditIndexRow(textOnlyEntry52);
+
+    check('Section 52(a) (AI edit entry & index row shape with photos + combine_text): photo paths follow data/inbox/<id>.<ext> & -p<N>.<ext>; entry sets image/images/combine_text while preserving all existing fields and text:"" on attachment-only; index row sets has_photos/photo_count/has_combine_text',
+      JSON.stringify(paths52) === JSON.stringify([
+        'data/inbox/inbox-abc-1234.jpg',
+        'data/inbox/inbox-abc-1234-p2.png',
+        'data/inbox/inbox-abc-1234-p3.webp'
+      ]) &&
+      fullEntry52.type === 'edit' &&
+      fullEntry52.edit_target === 'chulent' &&
+      fullEntry52.url === null &&
+      fullEntry52.note === null &&
+      fullEntry52.status === 'pending' &&
+      fullEntry52.recipe_id === null &&
+      fullEntry52.fail_reason === null &&
+      fullEntry52.image === 'data/inbox/inbox-abc-1234.jpg' &&
+      Array.isArray(fullEntry52.images) && fullEntry52.images.length === 3 &&
+      fullEntry52.combine_text === '1 lb flanken, 1 cup barley' &&
+      fullRow52.has_photos === true &&
+      fullRow52.photo_count === 3 &&
+      fullRow52.has_combine_text === true &&
+      fullRow52.text === 'Combine with Bubby version' &&
+      attachOnlyEntry52.text === '' &&
+      attachOnlyEntry52.image === 'data/inbox/inbox-att-5678.jpg' &&
+      attachOnlyEntry52.combine_text === 'Extra notes version' &&
+      attachOnlyRow52.text === '' &&
+      attachOnlyRow52.has_photos === true &&
+      attachOnlyRow52.photo_count === 1 &&
+      attachOnlyRow52.has_combine_text === true &&
+      textOnlyEntry52.image === null &&
+      textOnlyEntry52.images === null &&
+      textOnlyEntry52.combine_text === null &&
+      textOnlyRow52.has_photos === false &&
+      textOnlyRow52.has_combine_text === false &&
+      textOnlyRow52.photo_count === undefined);
+
+    const vEmpty52 = pureEnv52.validateAiEditInput('', [], '');
+    const vSpaces52 = pureEnv52.validateAiEditInput('   ', [], ' \n ');
+    const vTextOnly52 = pureEnv52.validateAiEditInput('Make it parve', [], '');
+    const vPhotoOnly52 = pureEnv52.validateAiEditInput('', [{ b64: 'AAA', ext: 'jpg' }], '');
+    const vCombineOnly52 = pureEnv52.validateAiEditInput('', [], '2 cups flour');
+    const vBothAttach52 = pureEnv52.validateAiEditInput('', [{ b64: 'AAA', ext: 'jpg' }], '2 cups flour');
+
+    check('Section 52(b) (AI edit validation): blocks empty/whitespace-only submit with clear error; allows text-only, photos-only, combine-text-only, and attachments-only combo',
+      vEmpty52.ok === false && vEmpty52.error.length > 10 &&
+      vSpaces52.ok === false &&
+      vTextOnly52.ok === true &&
+      vPhotoOnly52.ok === true &&
+      vCombineOnly52.ok === true &&
+      vBothAttach52.ok === true);
+
+    // 52(c) & 52(d): Full wireAiEdit submit flow + photo state isolation between Edit and Add
+    const domMap52 = {};
+    const registerEl52 = (id, tag) => { const el = makeEl52(id, tag); domMap52['#' + id] = el; return el; };
+    const editSubmitBtn52 = registerEl52('ai-edit-submit', 'BUTTON');
+    const editReqEl52 = registerEl52('ai-edit-request', 'TEXTAREA');
+    const editCombineEl52 = registerEl52('ai-edit-combine', 'TEXTAREA');
+    const editStatusEl52 = registerEl52('ai-edit-status', 'DIV');
+    const editChooseBtn52 = registerEl52('ai-edit-choose-btn', 'BUTTON');
+    const editCamBtn52 = registerEl52('ai-edit-camera-btn', 'BUTTON');
+    const editPhotoIn52 = registerEl52('ai-edit-photo', 'INPUT');
+    const editPhotoParent52 = makeEl52('ai-edit-photo-field', 'DIV');
+    const editPhotoHint52 = registerEl52('ai-edit-photo-hint', 'DIV');
+    editPhotoParent52.appendChild(editPhotoHint52);
+    const addPhotoParent52 = makeEl52('s-photo-field', 'DIV');
+    const addPhotoHint52 = registerEl52('s-photo-hint', 'DIV');
+    addPhotoParent52.appendChild(addPhotoHint52);
+    const addPhotoIn52 = registerEl52('s-photo', 'INPUT');
+
+    const b64Uploads52 = [];
+    const jsonUploads52 = [];
+    let authCalls52 = 0;
+    let draftSaves52 = 0;
+    const toasts52 = [];
+
+    const flowEnv52 = vm.createContext({
+      window: {
+        _submitPhotos: [{ b64: 'ADD_EXISTING', name: 'add1.jpg', ext: 'jpg' }],
+        _aiEditPhotos: []
+      },
+      document: {
+        createElement: (tag) => {
+          const el = makeEl52('', tag.toUpperCase());
+          const origIdDesc = Object.getOwnPropertyDescriptor(el, 'id');
+          let _id = '';
+          Object.defineProperty(el, 'id', {
+            get() { return _id; },
+            set(v) { _id = v; if (v) domMap52['#' + v] = el; }
+          });
+          return el;
+        }
+      },
+      $: (sel) => domMap52[sel] || null,
+      toast: (msg) => toasts52.push(msg),
+      saveSubmitDraft: () => { draftSaves52++; },
+      resizePhotoFile: async (file, nameOverride) => ({
+        b64: 'B64_' + (nameOverride || file.name),
+        name: nameOverride || file.name,
+        ext: file.ext || 'jpg'
+      }),
+      isSignedInForWrite: () => true,
+      requireAuthForWrite: async () => { authCalls52++; },
+      isAuthMidSequenceError: () => false,
+      withMultiStepWrite: async (fn) => fn(),
+      ghPutB64: async (p, b64, msg) => { b64Uploads52.push({ path: p, b64, msg }); return { ok: true }; },
+      ghPut: async (p, content, msg) => { jsonUploads52.push({ path: p, content, msg }); return { ok: true }; },
+      fetch: async () => ({ ok: true, json: async () => [] })
+    });
+    vm.runInContext([
+      extractDeclSemi('AI_EDIT_PHOTO_DEFAULT_HINT'),
+      extract('inboxEntryImages'),
+      extract('getAiEditPhotoTarget'),
+      extract('validateAiEditInput'),
+      extract('buildAiEditPhotoPaths'),
+      extract('buildAiEditEntry'),
+      extract('buildAiEditIndexRow'),
+      extract('resolvePhotoTarget'),
+      extract('processPhotoFile'),
+      extract('updatePhotoPreview'),
+      extract('removePhotoAt'),
+      extract('removeSubmitPhotoAt'),
+      extract('wireAiEdit')
+    ].join('\n'), flowEnv52);
+
+    await flowEnv52.wireAiEdit('chulent');
+
+    // Empty submit blocked before any bridge write
+    await editSubmitBtn52.onclick();
+    const emptyBlocked52 = editStatusEl52.className === 'form-status error' &&
+      b64Uploads52.length === 0 && jsonUploads52.length === 0;
+
+    // Pick 2 photos into edit box via processPhotoFile(file, name, editTarget)
+    const editTarget52 = flowEnv52.getAiEditPhotoTarget();
+    await flowEnv52.processPhotoFile({ name: 'note1.jpg', ext: 'jpg' }, undefined, editTarget52);
+    await flowEnv52.processPhotoFile({ name: 'note2.png', ext: 'png' }, undefined, editTarget52);
+    const afterEditPick_editCount = flowEnv52.window._aiEditPhotos.length;
+    const afterEditPick_addCount = flowEnv52.window._submitPhotos.length;
+    const afterEditPick_draftSaves = draftSaves52;
+
+    // Pick 1 photo into Add screen via processPhotoFile(file) — no opts
+    await flowEnv52.processPhotoFile({ name: 'add2.jpg', ext: 'jpg' });
+    const afterAddPick_editCount = flowEnv52.window._aiEditPhotos.length;
+    const afterAddPick_addCount = flowEnv52.window._submitPhotos.length;
+    const afterAddPick_draftSaves = draftSaves52;
+
+    // Submit attachments-only (2 edit photos + combine text, empty instruction text)
+    editReqEl52.value = '';
+    editCombineEl52.value = 'Bubby chulent: add 2 tbsp honey and 1 onion';
+    await editSubmitBtn52.onclick();
+
+    const entryPut52 = jsonUploads52.find(u => /^data\/inbox\/inbox-.*\.json$/.test(u.path));
+    const indexPut52 = jsonUploads52.find(u => u.path === 'data/inbox/index.json');
+    const savedEntry52 = entryPut52 ? JSON.parse(entryPut52.content) : null;
+    const savedIdx52 = indexPut52 ? JSON.parse(indexPut52.content) : null;
+    const savedRow52 = Array.isArray(savedIdx52) ? savedIdx52[0] : null;
+    const renderEditSrc52 = extract('renderEdit');
+
+    check('Section 52(c) (wireAiEdit upload flow, reset & renderEdit UI): empty submit blocked; attachments-only submit uploads photos via ghPutB64 with -p<N> naming, writes entry with text:"" & combine_text, appends index row with has_photos/has_combine_text, and clears inputs & edit photos',
+      emptyBlocked52 &&
+      b64Uploads52.length === 2 &&
+      savedEntry52 &&
+      b64Uploads52[0].path === 'data/inbox/' + savedEntry52.id + '.jpg' &&
+      b64Uploads52[1].path === 'data/inbox/' + savedEntry52.id + '-p2.png' &&
+      savedEntry52.type === 'edit' &&
+      savedEntry52.edit_target === 'chulent' &&
+      savedEntry52.text === '' &&
+      savedEntry52.image === 'data/inbox/' + savedEntry52.id + '.jpg' &&
+      Array.isArray(savedEntry52.images) && savedEntry52.images.length === 2 &&
+      savedEntry52.combine_text === 'Bubby chulent: add 2 tbsp honey and 1 onion' &&
+      savedRow52 && savedRow52.has_photos === true && savedRow52.photo_count === 2 && savedRow52.has_combine_text === true &&
+      editStatusEl52.className === 'form-status ok' &&
+      editReqEl52.value === '' &&
+      editCombineEl52.value === '' &&
+      flowEnv52.window._aiEditPhotos.length === 0 &&
+      editPhotoHint52.textContent === flowEnv52.AI_EDIT_PHOTO_DEFAULT_HINT &&
+      renderEditSrc52.includes('id="ai-edit-photo"') &&
+      renderEditSrc52.includes('id="ai-edit-choose-btn"') &&
+      renderEditSrc52.includes('id="ai-edit-camera-btn"') &&
+      renderEditSrc52.includes('id="ai-edit-combine"') &&
+      renderEditSrc52.includes('Paste another version to combine (optional)'));
+
+    check('Section 52(d) (Photo state isolation between Edit box and Add screen): edit photos never mutate _submitPhotos or saveSubmitDraft; Add photos never mutate _aiEditPhotos; submitting edit box clears _aiEditPhotos while keeping _submitPhotos intact',
+      afterEditPick_editCount === 2 &&
+      afterEditPick_addCount === 1 &&
+      afterEditPick_draftSaves === 0 &&
+      afterAddPick_editCount === 2 &&
+      afterAddPick_addCount === 2 &&
+      afterAddPick_draftSaves === 1 &&
+      flowEnv52.window._aiEditPhotos.length === 0 &&
+      flowEnv52.window._submitPhotos.length === 2 &&
+      flowEnv52.window._submitPhotos[0].b64 === 'ADD_EXISTING');
+
+    // 52(e): Recent submissions log display markers for edit rows
+    const mBoth52 = pureEnv52.formatAiEditAttachmentMarkers({ has_photos: true, photo_count: 2, has_combine_text: true });
+    const mOne52 = pureEnv52.formatAiEditAttachmentMarkers({ has_photos: true, photo_count: 1, has_combine_text: false });
+    const mBoolOnly52 = pureEnv52.formatAiEditAttachmentMarkers({ has_photos: true, has_combine_text: false });
+    const mCombine52 = pureEnv52.formatAiEditAttachmentMarkers({ has_photos: false, has_combine_text: true });
+    const mNone52 = pureEnv52.formatAiEditAttachmentMarkers({ has_photos: false, has_combine_text: false });
+
+    const inboxHost52 = makeEl52('inbox-list', 'DIV');
+    const fetchedPaths52 = [];
+    const logEnv52 = vm.createContext({
+      window: { _inboxShowAll: false, _inboxRefreshTimer: 1, _inboxRowsById: {} },
+      document: { getElementById: (id) => (id === 'inbox-list' ? inboxHost52 : null) },
+      $: (sel) => (sel === '#inbox-list' ? inboxHost52 : null),
+      esc: globalThis.esc,
+      recipeMeta: (id) => (id === 'chulent' ? { title: 'Shabbos Chulent' } : null),
+      formatLogTimestamp: () => 'Dec 6, 12:00 PM',
+      isInboxRespondActive: () => false,
+      renderInboxThumbsHTML: () => '',
+      formatNeedsList: () => '',
+      fetchLiveInboxJson: async (p) => {
+        fetchedPaths52.push(p);
+        if (p === 'data/inbox/index.json') {
+          return [
+            { id: 'e-plain', type: 'edit', edit_target: 'chulent', status: 'pending', created_at: '2026-12-06T12:00:00Z', text: 'Double servings' },
+            { id: 'e-both', type: 'edit', edit_target: 'chulent', status: 'pending', created_at: '2026-12-06T12:01:00Z', text: 'Merge notes', has_photos: true, photo_count: 2, has_combine_text: true },
+            { id: 'e-attach-only', type: 'edit', edit_target: 'chulent', status: 'pending', created_at: '2026-12-06T12:02:00Z', text: '', has_photos: false, has_combine_text: true }
+          ];
+        }
+        return {};
+      }
+    });
+    vm.runInContext([
+      extract('inboxEntryImages'),
+      extract('formatAiEditAttachmentMarkers'),
+      extract('loadInboxList')
+    ].join('\n'), logEnv52);
+
+    await logEnv52.loadInboxList(false);
+    const logHtml52 = inboxHost52.innerHTML;
+
+    check('Section 52(e) (Recent submissions attachment markers for edit rows): formats photo count/fallback + version attached markers; loadInboxList renders markers next to request text and for attachment-only edits without fetching entry JSON',
+      mBoth52 === '📷 2 photos · 📄 version attached' &&
+      mOne52 === '📷 1 photo' &&
+      mBoolOnly52 === '📷 photos attached' &&
+      mCombine52 === '📄 version attached' &&
+      mNone52 === '' &&
+      logHtml52.includes('"Merge notes"') &&
+      logHtml52.includes('📷 2 photos · 📄 version attached') &&
+      logHtml52.includes('📄 version attached') &&
+      logHtml52.includes('"Double servings"') &&
+      fetchedPaths52.length === 1 && fetchedPaths52[0] === 'data/inbox/index.json');
   }
 
   const failed = results.filter(r => !r.pass);
