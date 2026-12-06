@@ -2460,7 +2460,7 @@
   },
   {
     "id": "inbox-mxce0u1z-syc0",
-    "status": "working",
+    "status": "done",
     "type": "edit",
     "edit_target": "babbish-baked-ziti",
     "created_at": "2026-12-06T22:02:57.434Z",
@@ -2468,6 +2468,7 @@
     "has_photos": true,
     "has_combine_text": true,
     "photo_count": 1,
-    "updated_at": "2026-12-06T22:44:02.581Z"
+    "updated_at": "2026-12-06T22:44:46.922Z",
+    "recipe_id": "babbish-baked-ziti"
   }
 ]
