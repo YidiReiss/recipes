@@ -7407,6 +7407,106 @@ async function renderDelete(app, id) {
   draw();
 }
 
+const AI_EDIT_PHOTO_DEFAULT_HINT = 'Optional — up to 6 photos (handwritten notes, cookbook page, dish…)';
+
+function getAiEditPhotoTarget() {
+  return {
+    getPhotos: () => {
+      if (!Array.isArray(window._aiEditPhotos)) window._aiEditPhotos = [];
+      return window._aiEditPhotos;
+    },
+    hintSel: '#ai-edit-photo-hint',
+    inputSel: '#ai-edit-photo',
+    previewWrapId: 'ai-edit-photo-preview-wrap',
+    defaultHint: AI_EDIT_PHOTO_DEFAULT_HINT,
+    limitToast: 'Maximum 6 photos per edit request.',
+    onMutate: null
+  };
+}
+
+function validateAiEditInput(text, photos, combineText) {
+  const cleanText = typeof text === 'string' ? text.trim() : '';
+  const cleanCombine = typeof combineText === 'string' ? combineText.trim() : '';
+  const photoCount = Array.isArray(photos) ? photos.length : 0;
+  if (!cleanText && !photoCount && !cleanCombine) {
+    return {
+      ok: false,
+      error: 'Describe the changes, attach at least one photo, or paste another version to combine.'
+    };
+  }
+  return { ok: true, error: '' };
+}
+
+function buildAiEditPhotoPaths(entryId, photos) {
+  const list = Array.isArray(photos) ? photos.slice(0, 6) : [];
+  return list.map((p, i) => {
+    const ext = ((p && p.ext) || 'jpg').toLowerCase();
+    return i === 0
+      ? ('data/inbox/' + entryId + '.' + ext)
+      : ('data/inbox/' + entryId + '-p' + (i + 1) + '.' + ext);
+  });
+}
+
+function buildAiEditEntry(entryId, recipeId, text, imagePaths, combineText, createdAt) {
+  const cleanText = typeof text === 'string' ? text.trim() : '';
+  const cleanCombine = typeof combineText === 'string' ? combineText.trim() : '';
+  const imgs = Array.isArray(imagePaths) ? imagePaths.filter(Boolean) : [];
+  return {
+    id: entryId,
+    type: 'edit',
+    edit_target: recipeId,
+    text: cleanText,
+    url: null,
+    image: imgs[0] || null,
+    images: imgs.length ? imgs : null,
+    combine_text: cleanCombine || null,
+    note: null,
+    status: 'pending',
+    created_at: createdAt || new Date().toISOString(),
+    recipe_id: null,
+    fail_reason: null
+  };
+}
+
+function buildAiEditIndexRow(entry) {
+  const imgs = Array.isArray(entry && entry.images) && entry.images.length
+    ? entry.images.filter(Boolean)
+    : (entry && entry.image ? [entry.image] : []);
+  const hasPhotos = imgs.length > 0;
+  const hasCombine = Boolean(entry && entry.combine_text && String(entry.combine_text).trim());
+  const row = {
+    id: entry.id,
+    status: entry.status || 'pending',
+    type: 'edit',
+    edit_target: entry.edit_target,
+    created_at: entry.created_at,
+    text: String(entry.text || '').slice(0, 140),
+    has_photos: hasPhotos,
+    has_combine_text: hasCombine
+  };
+  if (hasPhotos) row.photo_count = imgs.length;
+  return row;
+}
+
+function formatAiEditAttachmentMarkers(row, fullEntry) {
+  const parts = [];
+  const r = row && typeof row === 'object' ? row : {};
+  const f = fullEntry && typeof fullEntry === 'object' ? fullEntry : {};
+  const explicitCount = Number.isInteger(r.photo_count) && r.photo_count > 0 ? r.photo_count : 0;
+  const rowImgs = typeof inboxEntryImages === 'function' ? inboxEntryImages(r) : [];
+  const fullImgs = typeof inboxEntryImages === 'function' ? inboxEntryImages(f) : [];
+  const photoCount = explicitCount || rowImgs.length || fullImgs.length;
+  if (r.has_photos || photoCount > 0) {
+    parts.push(photoCount > 0
+      ? ('📷 ' + photoCount + ' photo' + (photoCount === 1 ? '' : 's'))
+      : '📷 photos attached');
+  }
+  if (r.has_combine_text || (f.combine_text && String(f.combine_text).trim())) {
+    parts.push('📄 version attached');
+  }
+  return parts.join(' · ');
+}
+
 function renderEdit(app, id) {
   const r = byId[id];
   if (!r) {
@@ -7416,6 +7516,7 @@ function renderEdit(app, id) {
   }
   editDraft = normalizeDraft(JSON.parse(JSON.stringify(r))); // working copy
   currentEditSha = null;
+  window._aiEditPhotos = [];
   // Fetch the live SHA for optimistic concurrency (409 on stale save).
   fetch(BRIDGE + '/read?path=' + encodeURIComponent('data/recipes/' + id + '.json'))
     .then(res => res.ok ? res.json() : null)
@@ -7429,7 +7530,21 @@ function renderEdit(app, id) {
       '<label for="ai-edit-request" style="font-weight:600;display:block;margin-bottom:.5rem">🤖 Describe changes in plain words</label>' +
       '<textarea id="ai-edit-request" rows="3" style="width:100%;box-sizing:border-box" ' +
         'placeholder="e.g. Double the servings, make it dairy, and use a better photo"></textarea>' +
-      '<button class="btn" id="ai-edit-submit" type="button" style="margin-top:.5rem">Submit for AI edit</button>' +
+      '<div class="ai-edit-attach-field" style="margin-top:.75rem">' +
+        '<label style="font-weight:600;display:block;margin-bottom:.35rem">Photos (optional)</label>' +
+        '<input type="file" id="ai-edit-photo" accept="image/*" multiple style="display:none">' +
+        '<div style="display:flex;gap:.5rem;flex-wrap:wrap">' +
+          '<button class="btn secondary" id="ai-edit-choose-btn" type="button">🖼️ Choose photo</button>' +
+          '<button class="btn secondary" id="ai-edit-camera-btn" type="button">📷 Take photo</button>' +
+        '</div>' +
+        '<div class="form-hint" id="ai-edit-photo-hint">' + esc(AI_EDIT_PHOTO_DEFAULT_HINT) + '</div>' +
+      '</div>' +
+      '<div class="ai-edit-attach-field" style="margin-top:.75rem">' +
+        '<label for="ai-edit-combine" style="font-weight:600;display:block;margin-bottom:.35rem">Paste another version to combine (optional)</label>' +
+        '<textarea id="ai-edit-combine" rows="4" style="width:100%;box-sizing:border-box" ' +
+          'placeholder="Paste another recipe version, notes, or ingredient list to merge into this recipe"></textarea>' +
+      '</div>' +
+      '<button class="btn" id="ai-edit-submit" type="button" style="margin-top:.75rem">Submit for AI edit</button>' +
       '<div class="form-hint">Takes up to 30 minutes — the checker processes it and updates the recipe. ' +
         'Shows in Recent submissions as an edit request.</div>' +
       '<div id="ai-edit-status" class="form-status"></div>' +
@@ -7442,12 +7557,57 @@ function renderEdit(app, id) {
 async function wireAiEdit(recipeId) {
   const btn = $('#ai-edit-submit');
   if (!btn) return;
+  if (!Array.isArray(window._aiEditPhotos)) window._aiEditPhotos = [];
+  const photoTarget = getAiEditPhotoTarget();
+  const chooseBtn = $('#ai-edit-choose-btn');
+  const camBtn = $('#ai-edit-camera-btn');
+  const photoInput = $('#ai-edit-photo');
+  const photoHint = $('#ai-edit-photo-hint');
+  if (photoInput) {
+    if (chooseBtn) chooseBtn.onclick = () => {
+      photoInput.removeAttribute('capture');
+      photoInput.click();
+    };
+    if (camBtn) camBtn.onclick = () => { openInPageCamera(photoTarget); };
+    photoInput.addEventListener('change', async () => {
+      const files = Array.from(photoInput.files || []);
+      photoInput.value = '';
+      if (!files.length) return;
+      const curPhotos = photoTarget.getPhotos();
+      const remaining = Math.max(0, 6 - curPhotos.length);
+      if (remaining === 0) {
+        if (photoHint) photoHint.textContent = '6 photos ready (limit is 6)';
+        toast(photoTarget.limitToast);
+        return;
+      }
+      const toProcess = files.slice(0, remaining);
+      const overflow = files.length > remaining;
+      for (let i = 0; i < toProcess.length; i++) {
+        if (photoHint) {
+          photoHint.textContent = toProcess.length > 1
+            ? 'Processing photo ' + (i + 1) + ' of ' + toProcess.length + '…'
+            : 'Processing photo…';
+        }
+        await processPhotoFile(toProcess[i], undefined, photoTarget);
+      }
+      if (overflow) {
+        const n = photoTarget.getPhotos().length;
+        if (photoHint) photoHint.textContent = n + ' photo' + (n === 1 ? '' : 's') + ' ready (limit is 6)';
+        toast('Limit is 6 photos — kept the first ' + toProcess.length + '.');
+      }
+    });
+  }
   btn.onclick = async () => {
-    const text = $('#ai-edit-request').value.trim();
+    const reqEl = $('#ai-edit-request');
+    const combineEl = $('#ai-edit-combine');
+    const text = reqEl ? reqEl.value.trim() : '';
+    const combineText = combineEl ? combineEl.value.trim() : '';
+    const photos = Array.isArray(window._aiEditPhotos) ? window._aiEditPhotos.slice(0, 6) : [];
     const st = $('#ai-edit-status');
-    if (!text) {
+    const check = validateAiEditInput(text, photos, combineText);
+    if (!check.ok) {
       st.className = 'form-status error';
-      st.textContent = 'Describe the changes first.';
+      st.textContent = check.error;
       return;
     }
     if (typeof requireAuthForWrite === 'function' && (typeof isSignedInForWrite !== 'function' || !isSignedInForWrite())) {
@@ -7460,34 +7620,33 @@ async function wireAiEdit(recipeId) {
     try {
       await withMultiStepWrite(async () => {
         const entryId = 'inbox-' + Date.now().toString(36) + '-' + Math.random().toString(36).slice(2, 6);
-        const entry = {
-          id: entryId,
-          type: 'edit',
-          edit_target: recipeId,
-          text: text,
-          url: null,
-          image: null,
-          note: null,
-          status: 'pending',
-          created_at: new Date().toISOString(),
-          recipe_id: null,
-          fail_reason: null
-        };
+        const imagePaths = buildAiEditPhotoPaths(entryId, photos);
+        for (let i = 0; i < photos.length; i++) {
+          st.textContent = 'Submitting photo ' + (i + 1) + ' of ' + photos.length + '…';
+          await ghPutB64(imagePaths[i], photos[i].b64,
+            'Edit request photo ' + entryId + (photos.length > 1 ? ' (' + (i + 1) + '/' + photos.length + ')' : ''));
+        }
+        if (photos.length) st.textContent = 'Submitting…';
+        const entry = buildAiEditEntry(entryId, recipeId, text, imagePaths, combineText, new Date().toISOString());
         // Upload via the bridge (same as submissions)
         await ghPut('data/inbox/' + entryId + '.json', JSON.stringify(entry, null, 2),
           'Edit request: ' + recipeId);
-        // Update the inbox index — include the request text inline so the
-        // log can show it without fetching each entry file.
+        // Update the inbox index — include the request text and attachment flags inline
+        // so the log can show them without fetching each entry file.
         const idxRes = await fetch('data/inbox/index.json?v=' + Date.now());
         let idx = idxRes.ok ? await idxRes.json() : [];
-        idx.push({ id: entryId, status: 'pending', type: 'edit', edit_target: recipeId,
-          created_at: entry.created_at, text: text.slice(0, 140) });
+        idx.push(buildAiEditIndexRow(entry));
         await ghPut('data/inbox/index.json', JSON.stringify(idx, null, 2),
           'Edit request index: ' + entryId);
       });
       st.className = 'form-status ok';
       st.textContent = 'Submitted — check Recent submissions for progress (up to 30 min).';
-      $('#ai-edit-request').value = '';
+      if (reqEl) reqEl.value = '';
+      if (combineEl) combineEl.value = '';
+      if (photoInput) photoInput.value = '';
+      window._aiEditPhotos = [];
+      if (photoHint) photoHint.textContent = AI_EDIT_PHOTO_DEFAULT_HINT;
+      updatePhotoPreview(photoTarget);
     } catch (e) {
       st.className = 'form-status error';
       st.textContent = isAuthMidSequenceError(e) ? e.message : ('Could not submit: ' + (e.message || e));
@@ -10885,51 +11044,71 @@ async function resizePhotoFile(file, nameOverride) {
   return { b64, name, ext };
 }
 
-/* Shared photo processing: resize to 2400px JPEG (q=0.85), append to
-   _submitPhotos (capped at 6) + localStorage draft, update hint and preview. */
-async function processPhotoFile(file, nameOverride) {
-  if (!Array.isArray(window._submitPhotos)) window._submitPhotos = [];
-  const photoHint = $('#s-photo-hint');
-  if (window._submitPhotos.length >= 6) {
+/* Resolve target state + DOM selectors for the shared photo picker / camera.
+   When opts is omitted, defaults to the Add screen (_submitPhotos + draft). */
+function resolvePhotoTarget(opts) {
+  if (opts && typeof opts.getPhotos === 'function') return opts;
+  return {
+    getPhotos: () => {
+      if (!Array.isArray(window._submitPhotos)) window._submitPhotos = [];
+      return window._submitPhotos;
+    },
+    hintSel: '#s-photo-hint',
+    inputSel: '#s-photo',
+    previewWrapId: 's-photo-preview-wrap',
+    defaultHint: 'A photo of a written recipe, a dish, a cookbook page…',
+    limitToast: 'Maximum 6 photos per submission.',
+    onMutate: () => { if (typeof saveSubmitDraft === 'function') saveSubmitDraft(); }
+  };
+}
+
+/* Shared photo processing: resize to 2400px JPEG (q=0.85), append to the
+   target photo list (capped at 6), run onMutate (draft save on Add), update hint and preview. */
+async function processPhotoFile(file, nameOverride, opts) {
+  const target = resolvePhotoTarget(opts);
+  const photos = target.getPhotos();
+  const photoHint = $(target.hintSel);
+  if (photos.length >= 6) {
     if (photoHint) photoHint.textContent = '6 photos ready (limit is 6)';
-    toast('Maximum 6 photos per submission.');
-    updatePhotoPreview();
+    toast(target.limitToast || 'Maximum 6 photos per submission.');
+    updatePhotoPreview(opts);
     return;
   }
   const { b64, name, ext } = await resizePhotoFile(file, nameOverride);
   if (!b64) {
     if (photoHint) {
-      const n = window._submitPhotos.length;
+      const n = photos.length;
       photoHint.textContent = n
         ? 'Could not read that photo — ' + n + ' photo' + (n === 1 ? '' : 's') + ' ready'
         : 'Could not read that photo — try again.';
     }
-    updatePhotoPreview();
+    updatePhotoPreview(opts);
     return;
   }
-  window._submitPhotos.push({ b64, name, ext });
-  saveSubmitDraft();
+  photos.push({ b64, name, ext });
+  if (typeof target.onMutate === 'function') target.onMutate();
   if (photoHint) {
-    const n = window._submitPhotos.length;
+    const n = photos.length;
     photoHint.textContent = n + ' photo' + (n === 1 ? '' : 's') + ' ready';
   }
-  updatePhotoPreview();
+  updatePhotoPreview(opts);
 }
 
 /* In-page camera: uses getUserMedia so the tab never leaves the page.
    (The file-input capture approach lets Android kill the tab.) */
 let _camStream = null;
-async function openInPageCamera() {
-  if (!Array.isArray(window._submitPhotos)) window._submitPhotos = [];
-  const photoHint = $('#s-photo-hint');
-  if (window._submitPhotos.length >= 6) {
+async function openInPageCamera(opts) {
+  const target = resolvePhotoTarget(opts);
+  const photos = target.getPhotos();
+  const photoHint = $(target.hintSel);
+  if (photos.length >= 6) {
     if (photoHint) photoHint.textContent = '6 photos ready (limit is 6)';
-    toast('Maximum 6 photos per submission.');
+    toast(target.limitToast || 'Maximum 6 photos per submission.');
     return;
   }
   // Fallback if camera API is unavailable
   if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
-    const pi = $('#s-photo');
+    const pi = $(target.inputSel);
     if (pi) { pi.setAttribute('capture', 'environment'); pi.click(); }
     return;
   }
@@ -10958,7 +11137,7 @@ async function openInPageCamera() {
     if (status) status.textContent = 'Camera unavailable — falling back to file picker.';
     setTimeout(() => {
       closeInPageCamera();
-      const pi = $('#s-photo');
+      const pi = $(target.inputSel);
       if (pi) { pi.removeAttribute('capture'); pi.click(); }
     }, 1200);
     return;
@@ -10973,7 +11152,7 @@ async function openInPageCamera() {
       canvas.getContext('2d').drawImage(video, 0, 0, vw, vh);
       const blob = await new Promise(r => canvas.toBlob(r, 'image/jpeg', 0.92));
       if (!blob) throw new Error('capture failed');
-      await processPhotoFile(blob, 'camera-photo-' + (window._submitPhotos.length + 1) + '.jpg');
+      await processPhotoFile(blob, 'camera-photo-' + (target.getPhotos().length + 1) + '.jpg', opts);
       closeInPageCamera();
     } catch (e) {
       if (status) status.textContent = 'Capture failed — try again.';
@@ -11024,10 +11203,11 @@ function restoreSubmitDraft() {
   }
   updatePhotoPreview();
 }
-function updatePhotoPreview() {
-  const hint = $('#s-photo-hint');
-  const photos = Array.isArray(window._submitPhotos) ? window._submitPhotos : [];
-  let wrap = $('#s-photo-preview-wrap');
+function updatePhotoPreview(opts) {
+  const target = resolvePhotoTarget(opts);
+  const hint = $(target.hintSel);
+  const photos = target.getPhotos();
+  let wrap = $('#' + target.previewWrapId);
   if (!photos.length) {
     if (wrap) {
       wrap.innerHTML = '';
@@ -11037,7 +11217,7 @@ function updatePhotoPreview() {
   }
   if (!wrap && hint && hint.parentElement) {
     wrap = document.createElement('div');
-    wrap.id = 's-photo-preview-wrap';
+    wrap.id = target.previewWrapId;
     wrap.style.cssText = 'display:flex;gap:.75rem;flex-wrap:wrap;margin-top:.5rem';
     hint.parentElement.appendChild(wrap);
   }
@@ -11071,7 +11251,7 @@ function updatePhotoPreview() {
     rmBtn.setAttribute('aria-label', 'Remove photo ' + (idx + 1));
     rmBtn.style.cssText = 'position:absolute;top:-8px;right:-8px;width:24px;height:24px;border-radius:50%;' +
       'background:#a03d1a;color:#fff;border:none;font-size:16px;line-height:1;cursor:pointer';
-    rmBtn.onclick = () => removeSubmitPhotoAt(idx);
+    rmBtn.onclick = () => removePhotoAt(idx, opts);
 
     item.appendChild(img);
     item.appendChild(num);
@@ -11079,21 +11259,25 @@ function updatePhotoPreview() {
     wrap.appendChild(item);
   });
 }
-function removeSubmitPhotoAt(i) {
-  if (!Array.isArray(window._submitPhotos)) window._submitPhotos = [];
-  if (i < 0 || i >= window._submitPhotos.length) return;
-  window._submitPhotos.splice(i, 1);
-  saveSubmitDraft();
-  updatePhotoPreview();
-  const hint = $('#s-photo-hint');
+function removePhotoAt(i, opts) {
+  const target = resolvePhotoTarget(opts);
+  const photos = target.getPhotos();
+  if (i < 0 || i >= photos.length) return;
+  photos.splice(i, 1);
+  if (typeof target.onMutate === 'function') target.onMutate();
+  updatePhotoPreview(opts);
+  const hint = $(target.hintSel);
   if (hint) {
-    const n = window._submitPhotos.length;
+    const n = photos.length;
     hint.textContent = n
       ? n + ' photo' + (n === 1 ? '' : 's') + ' ready'
-      : 'A photo of a written recipe, a dish, a cookbook page…';
+      : target.defaultHint;
   }
-  const photoInput = $('#s-photo');
+  const photoInput = $(target.inputSel);
   if (photoInput) photoInput.value = '';
+}
+function removeSubmitPhotoAt(i) {
+  removePhotoAt(i);
 }
 // Format an ISO timestamp for the log, in the user's local timezone.
 function formatLogTimestamp(iso) {
@@ -11142,7 +11326,7 @@ async function loadInboxList(showAll = !!window._inboxShowAll) {
   // in the index summary; for older entries without it, fetch the full
   // entries — in parallel so "Show all" never freezes the page.
   const editDetails = {};
-  const needsFetch = visible.filter(s => s.type === 'edit' && !s.text);
+  const needsFetch = visible.filter(s => s.type === 'edit' && !s.text && !s.has_photos && !s.has_combine_text);
   if (needsFetch.length) {
     const fetched = await Promise.all(needsFetch.map(async s => {
       try {
@@ -11174,11 +11358,20 @@ async function loadInboxList(showAll = !!window._inboxShowAll) {
       const targetTitle = s.edit_target && recipeMeta(s.edit_target) ? recipeMeta(s.edit_target).title : (s.edit_target || 'recipe');
       const reqText = s.text || full.text || '';
       const preview = reqText.length > 100 ? reqText.slice(0, 97) + '…' : reqText;
+      const attachMarkers = formatAiEditAttachmentMarkers(s, full);
       const editBadge = s.status === 'done' ? '✓ applied' : badge(s.status);
       const editImgs = inboxEntryImages(s).length ? inboxEntryImages(s) : inboxEntryImages(full);
       const editThumbs = editImgs.length ? renderInboxThumbsHTML(s.id, editImgs) : '';
+      let detailLine = '';
+      if (preview && attachMarkers) {
+        detailLine = '<br><span style="color:var(--muted)">"' + esc(preview) + '"</span> <span class="ai-edit-attach-marker" style="color:var(--muted);font-size:0.9em">· ' + esc(attachMarkers) + '</span>';
+      } else if (preview) {
+        detailLine = '<br><span style="color:var(--muted)">"' + esc(preview) + '"</span>';
+      } else if (attachMarkers) {
+        detailLine = '<br><span class="ai-edit-attach-marker" style="color:var(--muted);font-size:0.9em">' + esc(attachMarkers) + '</span>';
+      }
       return '<li><strong>✏️ Edit: ' + esc(targetTitle) + '</strong> — ' + editBadge +
-        (preview ? '<br><span style="color:var(--muted)">"' + esc(preview) + '"</span>' : '') +
+        detailLine +
         (s.status === 'done' && s.edit_target ?
           ' → <a href="#/recipe/' + encodeURIComponent(s.edit_target) + '">view recipe</a>' : '') +
         (s.fail_reason ? ' <span style="color:var(--danger)">' + esc(s.fail_reason) + '</span>' : '') +

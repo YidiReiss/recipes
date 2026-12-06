@@ -520,8 +520,12 @@ You can create a new recipe manually by tapping **+ Add a recipe** on the Home p
 ### Option 1: Describe Changes in Plain Words (AI Edit)
 At the top of the **Edit recipe** page (`#/edit/<id>`) is a shaded box labeled **🤖 Describe changes in plain words**:
 1. Type what you want changed in everyday language (for example: *"Halve the sugar, add 1 tsp vanilla extract, and mark it good for leftovers"*).
-2. Tap **Submit for AI edit**.
-3. Your request goes into the inbox queue (and appears in **Recent submissions** as `✏️ Edit: <Recipe Title>`). Within about 30 minutes, the background checker updates the recipe and regenerates its printable PDF.
+2. Optionally attach source material:
+   - **Photos (optional):** tap **🖼️ Choose photo** or **📷 Take photo** to attach up to 6 photos — for example a photo of a handwritten recipe card, a cookbook page, or the finished dish.
+   - **Paste another version to combine (optional):** paste a different written version of the recipe and the AI will merge it into this one.
+   You must provide at least one of: instructions, a photo, or a pasted version. If you attach a version without instructions, it is combined sensibly — and you are only asked when the two versions genuinely conflict (different quantities, contradictory temperatures or times, anything that would change kosher status). A photo of the finished dish becomes the new banner photo.
+3. Tap **Submit for AI edit**.
+4. Your request goes into the inbox queue (and appears in **Recent submissions** as `✏️ Edit: <Recipe Title>`, with a 📷 marker when photos are attached and a 📄 marker when a version was pasted). Within about 30 minutes, the background checker updates the recipe and regenerates its printable PDF.
 
 <img src="assets/guide/shot-25.jpg" alt="Shot 25 — Top of the Edit recipe page (#/edit/<id>) showing the &quot;🤖 Describe changes in plain words&quot; AI edit box and the top fields of the manual recipe form (Title, Kosher status, Prep, Cook, Servings, Kosher flags, Planning, Categories)" width="373">
 
