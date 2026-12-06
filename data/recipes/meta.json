@@ -1892,9 +1892,9 @@
     "needs_side": false,
     "tags_need_review": true,
     "photo_generated": true,
-    "pdf_stale": false,
-    "search_text": "cottage cheese eggs grated parmesan basil butter flour milk ziti tomato sauce or marinara shredded mozzarella grated parmesan Handwritten recipe. Quantities for the ziti, tomato sauce/marinara, and mozzarella were not specified in the note. Parmesan is bought grated and mozzarella is bought shredded.",
-    "ingredients_text": "cottage cheese eggs grated parmesan basil butter flour milk ziti tomato sauce or marinara shredded mozzarella grated parmesan"
+    "pdf_stale": true,
+    "search_text": "cottage cheese eggs grated parmesan basil butter flour milk ziti marinara sauce shredded mozzarella cubed mozzarella grated parmesan spray oil Handwritten recipe. Marinara is about 48 oz and shredded mozzarella about 16 oz or more; cubed mozzarella (about 1 cup) is optional. Quantity for the ziti was not specified in the note. Parmesan is bought grated and mozzarella is bought shredded.",
+    "ingredients_text": "cottage cheese eggs grated parmesan basil butter flour milk ziti marinara sauce shredded mozzarella cubed mozzarella grated parmesan spray oil"
   },
   {
     "id": "saucy-salmon-bites",
