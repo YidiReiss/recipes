@@ -4387,9 +4387,17 @@
           "have": false,
           "updatedAt": 1796575173763,
           "updatedBy": "smxc2h01ws0shky"
+        },
+        {
+          "id": "mmxc2h5q2",
+          "text": "Basil",
+          "have": false,
+          "updatedAt": 1796575181114,
+          "updatedBy": "smxc2h01ws0shky"
         }
       ],
-      "haveGenerated": []
+      "haveGenerated": [],
+      "optionalPromoted": []
     }
   },
   "recipePrefs": {
