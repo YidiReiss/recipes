@@ -155,7 +155,16 @@
         }
       ],
       "reasoning": "Edit request inbox-mxce0u1z-syc0: attached photo is the same handwritten Baked Ziti note the recipe already came from, confirming its ingredients/method. Per the submitter's combine_text: set marinara sauce to about 48 oz and shredded mozzarella to about 16 oz (or more), add optional cubed mozzarella (about 1 cup) to the mix, mix everything together in a big bowl, transfer to a pan sprayed with spray oil, and top with half the mozzarella and more parmesan. Ziti quantity remains unspecified in th"
+    },
+    {
+      "ts": "2026-12-06T22:46:40.087Z",
+      "actor": "sous-chef",
+      "action": "re-press",
+      "changes": [
+        "PDF regenerated"
+      ],
+      "reasoning": "pdf_stale was true (photo replaced / recipe edited)"
     }
   ],
-  "pdf_stale": true
+  "pdf_stale": false
 }
