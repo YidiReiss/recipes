@@ -4423,6 +4423,10 @@
             "note": ""
           },
           "dinner": {
+            "recipe": null,
+            "custom": null,
+            "skipped": false,
+            "note": "",
             "dishes": [
               {
                 "recipe": "barley-mushroom-soup",
@@ -4432,6 +4436,28 @@
                 "reason": null,
                 "locked": true
               }
+            ]
+          }
+        },
+        {
+          "lunch": {
+            "recipe": null,
+            "custom": null,
+            "skipped": false,
+            "note": "",
+            "dishes": []
+          },
+          "dinner": {
+            "dishes": [
+              {
+                "recipe": "burritos",
+                "leftovers": false,
+                "cookDate": null,
+                "drafted": true,
+                "locked": false,
+                "variant": "beef",
+                "reason": "Ground-beef night · Beef version · Favorite · Not made in 3 wks · Leftovers cover a lunch"
+              }
             ],
             "skipped": false,
             "note": ""
@@ -4439,65 +4465,33 @@
         },
         {
           "lunch": {
-            "dishes": [],
-            "skipped": false,
-            "note": ""
-          },
-          "dinner": {
             "recipe": null,
             "custom": null,
             "skipped": false,
-            "note": ""
-          }
-        },
-        {
-          "lunch": {
-            "dishes": [],
-            "skipped": false,
-            "note": ""
+            "note": "",
+            "dishes": [
+              {
+                "recipe": "burritos",
+                "leftovers": true,
+                "cookDate": null,
+                "drafted": true,
+                "locked": false,
+                "variant": "beef",
+                "reason": "Leftovers from a dinner this week"
+              }
+            ]
           },
           "dinner": {
-            "recipe": null,
-            "custom": null,
-            "skipped": false,
-            "note": ""
-          }
-        },
-        {
-          "lunch": {
-            "dishes": [],
-            "skipped": false,
-            "note": ""
-          },
-          "dinner": {
-            "recipe": null,
-            "custom": null,
-            "skipped": false,
-            "note": ""
-          }
-        },
-        {
-          "lunch": {
-            "dishes": [],
-            "skipped": false,
-            "note": ""
-          },
-          "dinner": {
-            "recipe": null,
-            "custom": null,
-            "skipped": false,
-            "note": ""
-          }
-        },
-        {
-          "lunch": {
-            "dishes": [],
-            "skipped": false,
-            "note": ""
-          },
-          "dinner": {
-            "recipe": null,
-            "custom": null,
+            "dishes": [
+              {
+                "recipe": "christina-contis-pasta-caprese",
+                "leftovers": false,
+                "cookDate": null,
+                "drafted": true,
+                "locked": false,
+                "reason": "Pasta night · Favorite · Not made in 4 wks · Leftovers cover a lunch"
+              }
+            ],
             "skipped": false,
             "note": ""
           }
@@ -4507,11 +4501,107 @@
             "recipe": null,
             "custom": null,
             "skipped": false,
+            "note": "",
+            "dishes": [
+              {
+                "recipe": "christina-contis-pasta-caprese",
+                "leftovers": true,
+                "cookDate": null,
+                "drafted": true,
+                "locked": false,
+                "variant": null,
+                "reason": "Leftovers from a dinner this week"
+              }
+            ]
+          },
+          "dinner": {
+            "dishes": [
+              {
+                "recipe": "chicken-broccoli-and-mushroom-stir-fry",
+                "leftovers": false,
+                "cookDate": null,
+                "drafted": true,
+                "locked": false,
+                "reason": "Chicken night · Favorite · Not made in 3 wks · Leftovers cover a lunch"
+              }
+            ],
+            "skipped": false,
+            "note": ""
+          }
+        },
+        {
+          "lunch": {
+            "recipe": null,
+            "custom": null,
+            "skipped": false,
+            "note": "",
+            "dishes": [
+              {
+                "recipe": "chicken-broccoli-and-mushroom-stir-fry",
+                "leftovers": true,
+                "cookDate": null,
+                "drafted": true,
+                "locked": false,
+                "variant": null,
+                "reason": "Leftovers from a dinner this week"
+              }
+            ]
+          },
+          "dinner": {
+            "dishes": [
+              {
+                "custom": "Pizza",
+                "leftovers": false,
+                "cookDate": null,
+                "locked": true,
+                "drafted": true,
+                "reason": "Standing — Thursday pizza night"
+              }
+            ],
+            "skipped": false,
+            "note": ""
+          }
+        },
+        {
+          "lunch": {
+            "recipe": null,
+            "custom": null,
+            "skipped": false,
+            "note": "",
+            "dishes": []
+          },
+          "dinner": {
+            "dishes": [
+              {
+                "recipe": "chicken-mushroom-marsala",
+                "leftovers": false,
+                "cookDate": null,
+                "drafted": true,
+                "locked": false,
+                "reason": "Shabbat dinner · Favorite · Never made — worth a try"
+              }
+            ],
+            "skipped": false,
+            "note": ""
+          }
+        },
+        {
+          "lunch": {
+            "dishes": [
+              {
+                "recipe": "chulent",
+                "leftovers": false,
+                "cookDate": null,
+                "drafted": true,
+                "locked": false,
+                "reason": "Shabbat lunch · Favorite"
+              }
+            ],
+            "skipped": false,
             "note": ""
           },
           "dinner": {
-            "recipe": null,
-            "custom": null,
+            "dishes": [],
             "skipped": false,
             "note": ""
           }
@@ -4526,24 +4616,6 @@
           "need": 2
         },
         {
-          "day": 2,
-          "kind": "uncovered",
-          "have": 0,
-          "need": 2
-        },
-        {
-          "day": 3,
-          "kind": "uncovered",
-          "have": 0,
-          "need": 2
-        },
-        {
-          "day": 4,
-          "kind": "uncovered",
-          "have": 0,
-          "need": 2
-        },
-        {
           "day": 5,
           "kind": "uncovered",
           "have": 0,
@@ -4552,7 +4624,13 @@
       ],
       "haveGenerated": [],
       "manualItems": [],
-      "optionalPromoted": []
+      "optionalPromoted": [],
+      "draftChips": {
+        "hostingFri": false,
+        "hostingSat": false,
+        "eatOut": [],
+        "useUp": []
+      }
     }
   },
   "recipePrefs": {
@@ -6897,6 +6975,417 @@
         }
       ],
       "lunchWarnings": []
+    },
+    "2026-12-13": {
+      "draftedAt": "2026-12-12T23:13:03.193Z",
+      "firstDraftedAt": "2026-12-12T23:13:03.193Z",
+      "draftCount": 1,
+      "chips": {
+        "hostingFri": false,
+        "hostingSat": false,
+        "eatOut": [],
+        "useUp": []
+      },
+      "days": [
+        {
+          "lunch": {
+            "recipe": null,
+            "custom": null,
+            "skipped": false,
+            "note": ""
+          },
+          "dinner": {
+            "recipe": null,
+            "custom": null,
+            "skipped": false,
+            "note": "",
+            "dishes": [
+              {
+                "recipe": "barley-mushroom-soup",
+                "leftovers": false,
+                "cookDate": null,
+                "drafted": false,
+                "reason": null,
+                "locked": true
+              }
+            ]
+          }
+        },
+        {
+          "lunch": {
+            "recipe": null,
+            "custom": null,
+            "skipped": false,
+            "note": "",
+            "dishes": []
+          },
+          "dinner": {
+            "dishes": [
+              {
+                "recipe": "burritos",
+                "leftovers": false,
+                "cookDate": null,
+                "drafted": true,
+                "locked": false,
+                "variant": "beef",
+                "reason": "Ground-beef night · Beef version · Favorite · Not made in 3 wks · Leftovers cover a lunch"
+              }
+            ],
+            "skipped": false,
+            "note": ""
+          }
+        },
+        {
+          "lunch": {
+            "recipe": null,
+            "custom": null,
+            "skipped": false,
+            "note": "",
+            "dishes": [
+              {
+                "recipe": "burritos",
+                "leftovers": true,
+                "cookDate": null,
+                "drafted": true,
+                "locked": false,
+                "variant": "beef",
+                "reason": "Leftovers from a dinner this week"
+              }
+            ]
+          },
+          "dinner": {
+            "dishes": [
+              {
+                "recipe": "christina-contis-pasta-caprese",
+                "leftovers": false,
+                "cookDate": null,
+                "drafted": true,
+                "locked": false,
+                "reason": "Pasta night · Favorite · Not made in 4 wks · Leftovers cover a lunch"
+              }
+            ],
+            "skipped": false,
+            "note": ""
+          }
+        },
+        {
+          "lunch": {
+            "recipe": null,
+            "custom": null,
+            "skipped": false,
+            "note": "",
+            "dishes": [
+              {
+                "recipe": "christina-contis-pasta-caprese",
+                "leftovers": true,
+                "cookDate": null,
+                "drafted": true,
+                "locked": false,
+                "variant": null,
+                "reason": "Leftovers from a dinner this week"
+              }
+            ]
+          },
+          "dinner": {
+            "dishes": [
+              {
+                "recipe": "chicken-broccoli-and-mushroom-stir-fry",
+                "leftovers": false,
+                "cookDate": null,
+                "drafted": true,
+                "locked": false,
+                "reason": "Chicken night · Favorite · Not made in 3 wks · Leftovers cover a lunch"
+              }
+            ],
+            "skipped": false,
+            "note": ""
+          }
+        },
+        {
+          "lunch": {
+            "recipe": null,
+            "custom": null,
+            "skipped": false,
+            "note": "",
+            "dishes": [
+              {
+                "recipe": "chicken-broccoli-and-mushroom-stir-fry",
+                "leftovers": true,
+                "cookDate": null,
+                "drafted": true,
+                "locked": false,
+                "variant": null,
+                "reason": "Leftovers from a dinner this week"
+              }
+            ]
+          },
+          "dinner": {
+            "dishes": [
+              {
+                "custom": "Pizza",
+                "leftovers": false,
+                "cookDate": null,
+                "locked": true,
+                "drafted": true,
+                "reason": "Standing — Thursday pizza night"
+              }
+            ],
+            "skipped": false,
+            "note": ""
+          }
+        },
+        {
+          "lunch": {
+            "recipe": null,
+            "custom": null,
+            "skipped": false,
+            "note": "",
+            "dishes": []
+          },
+          "dinner": {
+            "dishes": [
+              {
+                "recipe": "chicken-mushroom-marsala",
+                "leftovers": false,
+                "cookDate": null,
+                "drafted": true,
+                "locked": false,
+                "reason": "Shabbat dinner · Favorite · Never made — worth a try"
+              }
+            ],
+            "skipped": false,
+            "note": ""
+          }
+        },
+        {
+          "lunch": {
+            "dishes": [
+              {
+                "recipe": "chulent",
+                "leftovers": false,
+                "cookDate": null,
+                "drafted": true,
+                "locked": false,
+                "reason": "Shabbat lunch · Favorite"
+              }
+            ],
+            "skipped": false,
+            "note": ""
+          },
+          "dinner": {
+            "dishes": [],
+            "skipped": false,
+            "note": ""
+          }
+        }
+      ],
+      "firstDays": [
+        {
+          "lunch": {
+            "recipe": null,
+            "custom": null,
+            "skipped": false,
+            "note": ""
+          },
+          "dinner": {
+            "recipe": null,
+            "custom": null,
+            "skipped": false,
+            "note": "",
+            "dishes": [
+              {
+                "recipe": "barley-mushroom-soup",
+                "leftovers": false,
+                "cookDate": null,
+                "drafted": false,
+                "reason": null,
+                "locked": true
+              }
+            ]
+          }
+        },
+        {
+          "lunch": {
+            "recipe": null,
+            "custom": null,
+            "skipped": false,
+            "note": "",
+            "dishes": []
+          },
+          "dinner": {
+            "dishes": [
+              {
+                "recipe": "burritos",
+                "leftovers": false,
+                "cookDate": null,
+                "drafted": true,
+                "locked": false,
+                "variant": "beef",
+                "reason": "Ground-beef night · Beef version · Favorite · Not made in 3 wks · Leftovers cover a lunch"
+              }
+            ],
+            "skipped": false,
+            "note": ""
+          }
+        },
+        {
+          "lunch": {
+            "recipe": null,
+            "custom": null,
+            "skipped": false,
+            "note": "",
+            "dishes": [
+              {
+                "recipe": "burritos",
+                "leftovers": true,
+                "cookDate": null,
+                "drafted": true,
+                "locked": false,
+                "variant": "beef",
+                "reason": "Leftovers from a dinner this week"
+              }
+            ]
+          },
+          "dinner": {
+            "dishes": [
+              {
+                "recipe": "christina-contis-pasta-caprese",
+                "leftovers": false,
+                "cookDate": null,
+                "drafted": true,
+                "locked": false,
+                "reason": "Pasta night · Favorite · Not made in 4 wks · Leftovers cover a lunch"
+              }
+            ],
+            "skipped": false,
+            "note": ""
+          }
+        },
+        {
+          "lunch": {
+            "recipe": null,
+            "custom": null,
+            "skipped": false,
+            "note": "",
+            "dishes": [
+              {
+                "recipe": "christina-contis-pasta-caprese",
+                "leftovers": true,
+                "cookDate": null,
+                "drafted": true,
+                "locked": false,
+                "variant": null,
+                "reason": "Leftovers from a dinner this week"
+              }
+            ]
+          },
+          "dinner": {
+            "dishes": [
+              {
+                "recipe": "chicken-broccoli-and-mushroom-stir-fry",
+                "leftovers": false,
+                "cookDate": null,
+                "drafted": true,
+                "locked": false,
+                "reason": "Chicken night · Favorite · Not made in 3 wks · Leftovers cover a lunch"
+              }
+            ],
+            "skipped": false,
+            "note": ""
+          }
+        },
+        {
+          "lunch": {
+            "recipe": null,
+            "custom": null,
+            "skipped": false,
+            "note": "",
+            "dishes": [
+              {
+                "recipe": "chicken-broccoli-and-mushroom-stir-fry",
+                "leftovers": true,
+                "cookDate": null,
+                "drafted": true,
+                "locked": false,
+                "variant": null,
+                "reason": "Leftovers from a dinner this week"
+              }
+            ]
+          },
+          "dinner": {
+            "dishes": [
+              {
+                "custom": "Pizza",
+                "leftovers": false,
+                "cookDate": null,
+                "locked": true,
+                "drafted": true,
+                "reason": "Standing — Thursday pizza night"
+              }
+            ],
+            "skipped": false,
+            "note": ""
+          }
+        },
+        {
+          "lunch": {
+            "recipe": null,
+            "custom": null,
+            "skipped": false,
+            "note": "",
+            "dishes": []
+          },
+          "dinner": {
+            "dishes": [
+              {
+                "recipe": "chicken-mushroom-marsala",
+                "leftovers": false,
+                "cookDate": null,
+                "drafted": true,
+                "locked": false,
+                "reason": "Shabbat dinner · Favorite · Never made — worth a try"
+              }
+            ],
+            "skipped": false,
+            "note": ""
+          }
+        },
+        {
+          "lunch": {
+            "dishes": [
+              {
+                "recipe": "chulent",
+                "leftovers": false,
+                "cookDate": null,
+                "drafted": true,
+                "locked": false,
+                "reason": "Shabbat lunch · Favorite"
+              }
+            ],
+            "skipped": false,
+            "note": ""
+          },
+          "dinner": {
+            "dishes": [],
+            "skipped": false,
+            "note": ""
+          }
+        }
+      ],
+      "lunchWarnings": [
+        {
+          "day": 1,
+          "kind": "uncovered",
+          "have": 0,
+          "need": 2
+        },
+        {
+          "day": 5,
+          "kind": "uncovered",
+          "have": 0,
+          "need": 1
+        }
+      ]
     }
   }
 }
