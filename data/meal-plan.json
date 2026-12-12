@@ -4540,7 +4540,42 @@
             "custom": null,
             "skipped": false,
             "note": "",
-            "dishes": []
+            "dishes": [
+              {
+                "recipe": "chulent",
+                "leftovers": true,
+                "cookDate": null,
+                "drafted": true,
+                "locked": false,
+                "variant": null,
+                "reason": "Leftovers from Shabbat"
+              }
+            ]
+          },
+          "dinner": {
+            "recipe": null,
+            "custom": null,
+            "skipped": false,
+            "note": ""
+          }
+        },
+        {
+          "lunch": {
+            "recipe": null,
+            "custom": null,
+            "skipped": false,
+            "note": "",
+            "dishes": [
+              {
+                "recipe": "chulent",
+                "leftovers": true,
+                "cookDate": null,
+                "drafted": true,
+                "locked": false,
+                "variant": null,
+                "reason": "Leftovers from Shabbat"
+              }
+            ]
           },
           "dinner": {
             "recipe": null,
@@ -4556,41 +4591,6 @@
             "skipped": false,
             "note": "",
             "dishes": []
-          },
-          "dinner": {
-            "recipe": null,
-            "custom": null,
-            "skipped": false,
-            "note": "",
-            "dishes": [
-              {
-                "recipe": "christina-contis-pasta-caprese",
-                "leftovers": false,
-                "cookDate": null,
-                "drafted": true,
-                "locked": false,
-                "reason": "Pasta night · Favorite · Not made in 4 wks · Leftovers cover a lunch"
-              }
-            ]
-          }
-        },
-        {
-          "lunch": {
-            "recipe": null,
-            "custom": null,
-            "skipped": false,
-            "note": "",
-            "dishes": [
-              {
-                "recipe": "christina-contis-pasta-caprese",
-                "leftovers": true,
-                "cookDate": null,
-                "drafted": true,
-                "locked": false,
-                "variant": null,
-                "reason": "Leftovers from a dinner this week"
-              }
-            ]
           },
           "dinner": {
             "recipe": null,
@@ -4665,16 +4665,18 @@
           }
         }
       ],
-      "carryInPool": {},
+      "carryInPool": {
+        "chulent|": {
+          "recipe": "chulent",
+          "variant": null,
+          "servings": 4,
+          "cookOffset": -1,
+          "source": "Saturday lunch"
+        }
+      },
       "lunchWarnings": [
         {
-          "day": 1,
-          "kind": "uncovered",
-          "have": 0,
-          "need": 2
-        },
-        {
-          "day": 2,
+          "day": 3,
           "kind": "uncovered",
           "have": 0,
           "need": 2
