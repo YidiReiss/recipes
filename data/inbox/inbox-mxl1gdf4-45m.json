@@ -6,8 +6,8 @@
   "file": null,
   "note": "We use pepper steak and replace oyster sauce with kikkoman sweet soy glaze",
   "text": null,
-  "status": "working",
+  "status": "done",
   "created_at": "2026-12-12T23:21:00.401Z",
-  "recipe_id": null,
+  "recipe_id": "takeout-beef-and-broccoli",
   "fail_reason": null
 }
