@@ -4344,8 +4344,16 @@
             "dishes": []
           },
           "dinner": {
-            "recipe": null,
-            "custom": null,
+            "dishes": [
+              {
+                "custom": "Weill Chanukah Party",
+                "leftovers": false,
+                "cookDate": null,
+                "drafted": false,
+                "reason": null,
+                "locked": true
+              }
+            ],
             "skipped": false,
             "note": ""
           }
@@ -4359,9 +4367,11 @@
             "dishes": []
           },
           "dinner": {
-            "dishes": [],
+            "recipe": null,
+            "custom": null,
             "skipped": true,
-            "note": "Reiss Chanukah party"
+            "note": "Reiss Chanukah party",
+            "dishes": []
           }
         },
         {
