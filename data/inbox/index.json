@@ -2487,12 +2487,13 @@
   },
   {
     "id": "inbox-mxl1mfgb-7j4b",
-    "status": "pending",
+    "status": "working",
     "type": "edit",
     "edit_target": "barley-mushroom-soup",
     "created_at": "2026-12-12T23:25:42.971Z",
     "text": "We use chicken stock instead of water",
     "has_photos": false,
-    "has_combine_text": false
+    "has_combine_text": false,
+    "updated_at": "2026-12-12T23:43:12.721269Z"
   }
 ]
