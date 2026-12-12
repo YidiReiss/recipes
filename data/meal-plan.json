@@ -4481,6 +4481,10 @@
         },
         {
           "lunch": {
+            "recipe": null,
+            "custom": null,
+            "skipped": false,
+            "note": "",
             "dishes": [
               {
                 "recipe": "christina-contis-pasta-caprese",
@@ -4491,25 +4495,13 @@
                 "variant": null,
                 "reason": "Leftovers from a dinner this week"
               }
-            ],
-            "skipped": false,
-            "note": ""
+            ]
           },
           "dinner": {
             "recipe": null,
             "custom": null,
             "skipped": false,
-            "note": "",
-            "dishes": [
-              {
-                "recipe": "chicken-broccoli-and-mushroom-stir-fry",
-                "leftovers": false,
-                "cookDate": null,
-                "drafted": true,
-                "locked": false,
-                "reason": "Chicken night · Favorite · Not made in 3 wks · Leftovers cover a lunch"
-              }
-            ]
+            "note": ""
           }
         },
         {
@@ -4518,17 +4510,7 @@
             "custom": null,
             "skipped": false,
             "note": "",
-            "dishes": [
-              {
-                "recipe": "chicken-broccoli-and-mushroom-stir-fry",
-                "leftovers": true,
-                "cookDate": null,
-                "drafted": true,
-                "locked": false,
-                "variant": null,
-                "reason": "Leftovers from a dinner this week"
-              }
-            ]
+            "dishes": []
           },
           "dinner": {
             "recipe": null,
@@ -4608,6 +4590,12 @@
         },
         {
           "day": 2,
+          "kind": "uncovered",
+          "have": 0,
+          "need": 2
+        },
+        {
+          "day": 4,
           "kind": "uncovered",
           "have": 0,
           "need": 2
