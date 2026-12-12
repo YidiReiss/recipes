@@ -4297,6 +4297,10 @@
         },
         {
           "lunch": {
+            "recipe": null,
+            "custom": null,
+            "skipped": false,
+            "note": "",
             "dishes": [
               {
                 "recipe": "makie-fray-grilled-chicken",
@@ -4307,9 +4311,7 @@
                 "variant": null,
                 "reason": "Leftovers from Shabbat"
               }
-            ],
-            "skipped": false,
-            "note": ""
+            ]
           },
           "dinner": {
             "recipe": null,
@@ -4320,9 +4322,11 @@
         },
         {
           "lunch": {
-            "dishes": [],
+            "recipe": null,
+            "custom": null,
             "skipped": false,
-            "note": ""
+            "note": "",
+            "dishes": []
           },
           "dinner": {
             "recipe": null,
@@ -4333,9 +4337,11 @@
         },
         {
           "lunch": {
-            "dishes": [],
+            "recipe": null,
+            "custom": null,
             "skipped": false,
-            "note": ""
+            "note": "",
+            "dishes": []
           },
           "dinner": {
             "recipe": null,
@@ -4346,9 +4352,11 @@
         },
         {
           "lunch": {
-            "dishes": [],
+            "recipe": null,
+            "custom": null,
             "skipped": false,
-            "note": ""
+            "note": "",
+            "dishes": []
           },
           "dinner": {
             "recipe": null,
@@ -4359,9 +4367,11 @@
         },
         {
           "lunch": {
-            "dishes": [],
+            "recipe": null,
+            "custom": null,
             "skipped": false,
-            "note": ""
+            "note": "",
+            "dishes": []
           },
           "dinner": {
             "recipe": null,
@@ -4372,6 +4382,10 @@
         },
         {
           "lunch": {
+            "recipe": null,
+            "custom": null,
+            "skipped": false,
+            "note": "",
             "dishes": [
               {
                 "recipe": "chulent",
@@ -4380,10 +4394,16 @@
                 "drafted": false,
                 "reason": null,
                 "locked": true
+              },
+              {
+                "recipe": "kani-salad",
+                "leftovers": false,
+                "cookDate": null,
+                "drafted": false,
+                "reason": null,
+                "locked": true
               }
-            ],
-            "skipped": false,
-            "note": ""
+            ]
           },
           "dinner": {
             "recipe": null,
