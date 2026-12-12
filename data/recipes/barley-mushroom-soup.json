@@ -53,7 +53,7 @@
         {
           "qty": "8",
           "unit": "cup",
-          "item": "water"
+          "item": "chicken stock"
         },
         {
           "qty": "2/3",
@@ -97,16 +97,16 @@
     "Sauté the onion and bay leaf in the margarine until tender. Add the chicken legs and sear a bit with the vegetables.",
     "Add the mushrooms and sauté until the onions are golden.",
     "Push the vegetables aside and stir in the flour until smooth.",
-    "Gradually stir in the water. Add the remaining ingredients (barley, celery, carrots, salt, pepper).",
+    "Gradually stir in the chicken stock. Add the remaining ingredients (barley, celery, carrots, salt, pepper).",
     "Bring to a boil and simmer for 1 1/2 to 2 hours."
   ],
   "tips": [
     {
       "title": "Hearty meat variation",
-      "text": "For a hearty meat soup, add 1 1/2 portions of flanken with the water and cook as above. (With flanken this becomes a meat soup.)"
+      "text": "For a hearty meat soup, add 1 1/2 portions of flanken with the chicken stock and cook as above. (With flanken this becomes a meat soup.)"
     }
   ],
-  "notes": "By Meichal Weingarten, cookbook page photo. Family note: the carrot was handwritten as 2 (applied). Family update: the flanken variation is replaced by chicken legs (separated into leg and thigh, skin removed, seared with the vegetables) - mandatory, not optional - so the soup is now a meat soup as written. A couple of other handwritten notes on the page were too hard to read and were not applied. Banner is AI-generated (the submitted photo is of a cookbook page) and flagged for replacement with a real photo.",
+  "notes": "By Meichal Weingarten, cookbook page photo. Family note: the carrot was handwritten as 2 (applied). Family update: the flanken variation is replaced by chicken legs (separated into leg and thigh, skin removed, seared with the vegetables) - mandatory, not optional - so the soup is now a meat soup as written. A couple of other handwritten notes on the page were too hard to read and were not applied. Banner is AI-generated (the submitted photo is of a cookbook page) and flagged for replacement with a real photo. Family update: chicken stock instead of water.",
   "source": "Meichal Weingarten cookbook (photo submission, family batch)",
   "pairings": [],
   "tags_need_review": true,
@@ -209,7 +209,40 @@
         "PDF regenerated"
       ],
       "reasoning": "pdf_stale was true (photo replaced / recipe edited)"
+    },
+    {
+      "ts": "2026-12-12T23:47:30.449Z",
+      "actor": "sous-chef",
+      "action": "edit",
+      "changes": [
+        {
+          "field": "ingredients",
+          "from": "1 items ([section: 12 items])",
+          "to": "1 items ([section: 12 items])"
+        },
+        {
+          "field": "instructions",
+          "from": "5 items (Sauté the onion and bay leaf in the marg; Add the mushrooms and sauté until the on; Push the vegetables aside and stir in th; …)",
+          "to": "5 items (Sauté the onion and bay leaf in the marg; Add the mushrooms and sauté until the on; Push the vegetables aside and stir in th; …)"
+        },
+        {
+          "field": "tips",
+          "from": "1 items ({\"title\":\"Hearty meat variation\",\"text\":)",
+          "to": "1 items ({\"title\":\"Hearty meat variation\",\"text\":)"
+        },
+        {
+          "field": "notes",
+          "from": "By Meichal Weingarten, cookbook page photo. Family note: the carrot was handwritten as 2 (applied). Family update: the flanken variation is replaced by chicken legs (separated into leg and thigh, skin removed, seared with the vegetables) - mandatory, not optional - so the soup is now a meat soup as written. A couple of other handwritten notes on the page were too hard to read and were not applied. Banner is AI-generated (the submitted photo is of a cookbook page) and flagged for replacement with a real photo.",
+          "to": "By Meichal Weingarten, cookbook page photo. Family note: the carrot was handwritten as 2 (applied). Family update: the flanken variation is replaced by chicken legs (separated into leg and thigh, skin removed, seared with the vegetables) - mandatory, not optional - so the soup is now a meat soup as written. A couple of other handwritten notes on the page were too hard to read and were not applied. Banner is AI-generated (the submitted photo is of a cookbook page) and flagged for replacement with a real photo. Family update: chicken stock instead of water."
+        },
+        {
+          "field": "pdf_stale",
+          "from": false,
+          "to": true
+        }
+      ],
+      "reasoning": "Edit request inbox-mxl1mfgb-7j4b: we use chicken stock instead of water. 8 cup water -> 8 cup chicken stock; instruction and tip updated to match."
     }
   ],
-  "pdf_stale": false
+  "pdf_stale": true
 }
