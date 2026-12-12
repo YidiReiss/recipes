@@ -242,7 +242,16 @@
         }
       ],
       "reasoning": "Edit request inbox-mxl1mfgb-7j4b: we use chicken stock instead of water. 8 cup water -> 8 cup chicken stock; instruction and tip updated to match."
+    },
+    {
+      "ts": "2026-12-12T23:49:28.564Z",
+      "actor": "sous-chef",
+      "action": "re-press",
+      "changes": [
+        "PDF regenerated"
+      ],
+      "reasoning": "pdf_stale was true (photo replaced / recipe edited)"
     }
   ],
-  "pdf_stale": true
+  "pdf_stale": false
 }
