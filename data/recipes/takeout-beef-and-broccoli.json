@@ -1,0 +1,179 @@
+{
+  "id": "takeout-beef-and-broccoli",
+  "title": "Takeout Beef & Broccoli (Brian Lagerstrom)",
+  "kosher_status": "meat",
+  "kosher_for_passover": false,
+  "categories": [
+    "main",
+    "beef"
+  ],
+  "tags": [
+    "quick",
+    "weeknight"
+  ],
+  "prep_minutes": 20,
+  "cook_minutes": 10,
+  "servings": "4",
+  "leftover_friendly": false,
+  "leftover_note": "",
+  "needs_side": true,
+  "banner_image": "assets/images/takeout-beef-and-broccoli.jpg",
+  "photo_generated": false,
+  "ingredients": [
+    {
+      "section": "Beef and marinade",
+      "items": [
+        {
+          "qty": "1",
+          "unit": "lb",
+          "item": "pepper steak",
+          "prep": "sliced thinly on a bias"
+        },
+        {
+          "qty": "1",
+          "unit": "tsp",
+          "item": "soy sauce"
+        },
+        {
+          "qty": "1",
+          "unit": "tsp",
+          "item": "shao-hsing Chinese cooking wine (sub dry sherry or white wine)"
+        },
+        {
+          "qty": "2 1/4",
+          "unit": "tsp",
+          "item": "sesame oil"
+        },
+        {
+          "qty": "1/2",
+          "unit": "tsp",
+          "item": "sugar"
+        },
+        {
+          "qty": "3/4",
+          "unit": "tsp",
+          "item": "cornstarch"
+        },
+        {
+          "qty": "1/2",
+          "unit": "tsp",
+          "item": "baking soda"
+        }
+      ]
+    },
+    {
+      "section": "Stir fry",
+      "items": [
+        {
+          "qty": "12",
+          "unit": "oz",
+          "item": "broccolini or broccoli",
+          "prep": "cut into small pieces"
+        },
+        {
+          "qty": "1/4",
+          "unit": "",
+          "item": "large white onion",
+          "prep": "sliced"
+        },
+        {
+          "qty": "3-5",
+          "unit": "cloves",
+          "item": "garlic",
+          "prep": "grated"
+        },
+        {
+          "qty": "1-1 1/2",
+          "unit": "tbsp",
+          "item": "fresh ginger",
+          "prep": "grated"
+        },
+        {
+          "qty": "",
+          "unit": "",
+          "item": "high-smoke-point oil (canola, peanut, etc.)",
+          "prep": "for stir-frying"
+        }
+      ]
+    },
+    {
+      "section": "Stir fry sauce",
+      "items": [
+        {
+          "qty": "2 1/2",
+          "unit": "tsp",
+          "item": "sugar"
+        },
+        {
+          "qty": "1 3/4",
+          "unit": "tbsp",
+          "item": "soy sauce"
+        },
+        {
+          "qty": "2 1/2",
+          "unit": "tbsp",
+          "item": "Kikkoman sweet soy glaze",
+          "prep": "replaces the oyster sauce in the original"
+        },
+        {
+          "qty": "1 3/4",
+          "unit": "tbsp",
+          "item": "shao-hsing Chinese cooking wine (sub dry sherry or white wine)"
+        }
+      ]
+    },
+    {
+      "section": "Cornstarch slurry",
+      "items": [
+        {
+          "qty": "1",
+          "unit": "tsp",
+          "item": "cornstarch"
+        },
+        {
+          "qty": "2",
+          "unit": "tbsp",
+          "item": "water"
+        }
+      ]
+    }
+  ],
+  "instructions": [
+    "Slice the pepper steak thinly on a bias into pieces about 1 x 1/8 x 2 inches (if it comes in larger pieces, first cut with the grain into 2 1/2-inch-wide strips, turn each strip 90 degrees, then slice thinly on a bias). Place the meat in a colander and rinse well with water, then drain.",
+    "Place the rinsed, drained meat in a bowl and add the soy sauce, shao-hsing cooking wine, sesame oil, sugar, cornstarch, and baking soda for the marinade. Mix well to coat.",
+    "Whisk together the stir fry sauce: the sugar, soy sauce, Kikkoman sweet soy glaze, and shao-hsing cooking wine. In a separate small bowl, stir the slurry's cornstarch into the water.",
+    "Place a seasoned carbon steel wok over high heat and preheat to at least 550\u00b0F (the video's wok was over 600\u00b0F). If you don't have a wok, use a large cast iron or 12-14 inch nonstick pan at a lower temperature (450\u00b0F).",
+    "Add a squeeze of the high-smoke-point oil around the outside of the wok. Add half of the marinated beef and stir and toss to coat with the oil, moving it around and tossing often, for about 60-90 seconds, until browned and cooked about 80-90% through. Transfer the beef to a bowl, add another squeeze of oil, and cook the second half of the beef the same way for 60-90 seconds. Transfer to the bowl with the cooked beef.",
+    "Return the wok to high heat. Add a splash of water and wipe it out with a wet towel held with tongs to remove any stuck-on beef bits. Add a squirt of oil, then half of the broccolini or broccoli and half of the sliced onion. Stir and toss for 60-90 seconds, until charred around the edges and tender but still snappy. Transfer to the bowl with the cooked beef. Return the wok to high heat, add a squeeze of oil and the rest of the broccolini or broccoli and onion, and cook for 60-90 seconds. Add the grated garlic and grated ginger, moving and stirring constantly, then add back the stir-fried beef and vegetables.",
+    "Toss to combine for about 15-20 seconds. Add the stir fry sauce around the inside edges of the wok and add 2-3 spoonfuls of the cornstarch slurry. Toss and stir together to combine. Serve with rice."
+  ],
+  "tips": [
+    {
+      "title": "Cook in batches",
+      "text": "Cooking the beef and vegetables in two batches each keeps the wok hot enough to brown and char instead of steam."
+    },
+    {
+      "title": "No wok?",
+      "text": "Use a large cast iron or 12-14 inch nonstick pan at a lower temperature (450\u00b0F)."
+    }
+  ],
+  "notes": "Family version: pepper steak instead of the original flank steak or sirloin, and Kikkoman sweet soy glaze replacing the original 2 1/2 tbsp oyster sauce. Banner photo cropped from the video thumbnail.",
+  "source": "Brian Lagerstrom, YouTube: https://youtu.be/NxXXSgwdLmU",
+  "pairings": [],
+  "tags_need_review": false,
+  "needs_kosher_review": false,
+  "kosher_review_notes": "",
+  "pdf": "pdfs/takeout-beef-and-broccoli.pdf",
+  "pdf_stale": false,
+  "history": [
+    {
+      "ts": "2026-12-12T23:46:17.361040Z",
+      "actor": "sous-chef",
+      "action": "intake",
+      "changes": [
+        "Created recipe"
+      ],
+      "reasoning": "Intake from Brian Lagerstrom YouTube video description (full recipe in description). Family note applied: pepper steak instead of flank steak/sirloin; Kikkoman sweet soy glaze replaces oyster sauce at the same 2 1/2 tbsp. Servings 4 as stated (makes 4 portions). Prep estimate 20: 15-min floor covers slicing steak, cutting broccolini, slicing onion, grating garlic/ginger; +1 each for handling/measuring soy sauce, cooking wine, sesame oil, sugar, cornstarch, baking soda, and mixing sauce and slurry, rounded to 20. Cook estimate 10: wok preheat plus two 60-90s beef batches, two 60-90s vegetable batches, and final toss. Banner cropped from the video thumbnail to remove the text overlay."
+    }
+  ]
+}
