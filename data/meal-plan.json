@@ -4297,8 +4297,17 @@
         },
         {
           "lunch": {
-            "recipe": null,
-            "custom": null,
+            "dishes": [
+              {
+                "recipe": "makie-fray-grilled-chicken",
+                "leftovers": true,
+                "cookDate": null,
+                "drafted": true,
+                "locked": false,
+                "variant": null,
+                "reason": "Leftovers from Shabbat"
+              }
+            ],
             "skipped": false,
             "note": ""
           },
@@ -4311,8 +4320,7 @@
         },
         {
           "lunch": {
-            "recipe": null,
-            "custom": null,
+            "dishes": [],
             "skipped": false,
             "note": ""
           },
@@ -4325,8 +4333,7 @@
         },
         {
           "lunch": {
-            "recipe": null,
-            "custom": null,
+            "dishes": [],
             "skipped": false,
             "note": ""
           },
@@ -4339,8 +4346,7 @@
         },
         {
           "lunch": {
-            "recipe": null,
-            "custom": null,
+            "dishes": [],
             "skipped": false,
             "note": ""
           },
@@ -4353,8 +4359,7 @@
         },
         {
           "lunch": {
-            "recipe": null,
-            "custom": null,
+            "dishes": [],
             "skipped": false,
             "note": ""
           },
@@ -4367,8 +4372,16 @@
         },
         {
           "lunch": {
-            "recipe": null,
-            "custom": null,
+            "dishes": [
+              {
+                "recipe": "chulent",
+                "leftovers": false,
+                "cookDate": "2026-12-11",
+                "drafted": false,
+                "reason": null,
+                "locked": true
+              }
+            ],
             "skipped": false,
             "note": ""
           },
@@ -4411,7 +4424,42 @@
         }
       ],
       "haveGenerated": [],
-      "optionalPromoted": []
+      "optionalPromoted": [],
+      "carryInPool": {
+        "makie-fray-grilled-chicken|": {
+          "recipe": "makie-fray-grilled-chicken",
+          "variant": null,
+          "servings": 2,
+          "cookOffset": -2,
+          "source": "Friday dinner"
+        }
+      },
+      "lunchWarnings": [
+        {
+          "day": 2,
+          "kind": "uncovered",
+          "have": 0,
+          "need": 2
+        },
+        {
+          "day": 3,
+          "kind": "uncovered",
+          "have": 0,
+          "need": 2
+        },
+        {
+          "day": 4,
+          "kind": "uncovered",
+          "have": 0,
+          "need": 2
+        },
+        {
+          "day": 5,
+          "kind": "uncovered",
+          "have": 0,
+          "need": 1
+        }
+      ]
     },
     "2026-12-13": {
       "days": [
