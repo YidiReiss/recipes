@@ -457,15 +457,16 @@ The site now keeps track of what you already have at home, so the shopping list 
 
 ## 7. Submitting Recipes and the Recent Submissions Log
 
-To add a recipe without typing out every ingredient and step yourself, tap **+ Add a recipe** on the Home page (`#/`) or on the **Recipes** page (`#/recipes`). This opens the unified **Add a recipe** screen (`#/submit`) with **✨ Auto-Import (Link / Photo / Text)** selected by default (you can switch to **✍️ Manual Form (Type Ingredients)** at any time using the toggle at the top of the screen without losing anything you've typed).
+To add a recipe without typing out every ingredient and step yourself, tap **+ Add a recipe** on the Home page (`#/`) or on the **Recipes** page (`#/recipes`). This opens the unified **Add a recipe** screen (`#/submit`) with **✨ Auto-Import (Link / Photo / Video / Text)** selected by default (you can switch to **✍️ Manual Form (Type Ingredients)** at any time using the toggle at the top of the screen without losing anything you've typed).
 
 <img src="assets/guide/shot-21.jpg" alt="Shot 21 — Submit a recipe page (#/submit) showing the Link input, Choose photo / Take photo buttons, Choose PDF button, Note input, Paste recipe text box, Submit / Cancel buttons, and the Recent submissions section header (the submit form is taller than one phone frame — the Link input is cut at the top and the form continues below the frame)" width="373">
 
-### Submitting a Link, Photo, PDF, or Pasted Text
+### Submitting a Link, Photo, Video, PDF, or Pasted Text
 You can fill in any one of the fields below—or combine them (for example, a recipe link plus a note, or several photos of a handwritten recipe card):
 1. **Link (optional):** Paste a web address (`https://…`) for a recipe page, blog post, or video (including YouTube videos).
-2. **Photos (optional — up to 6 photos):**
-   - Tap **🖼️ Choose photo** to select up to 6 photos from your phone or computer gallery.
+2. **Photos or video (optional — up to 6 photos and/or 1 video):**
+   - Tap **🖼️ Choose photo or video** to select up to 6 photos and/or 1 downloaded recipe video (for example a TikTok or Instagram reel, up to **50 MB**) from your phone or computer gallery. You can pick photos and a video together in one selection, or submit a video by itself. If you pick more than one video, the site keeps the first and lets you know; a video over 50 MB is rejected right away with its size shown.
+   - For a video, the checker reads key frames and transcribes the spoken narration, so ingredients, amounts, and steps are captured together. Once processing finishes, the video file is deleted from the repository to keep it small (the submission stays in **Recent submissions** with a 🎬 marker).
    - Or tap **📷 Take photo** to open the built-in camera view directly inside the page (`Capture` / `Cancel`). Using the built-in camera keeps your browser tab open so Android never loses your page.
    - Each attached photo appears as a numbered thumbnail (`1` through `6`) with a red **×** button in its corner to remove it if needed.
    - **Multi-page recipes & photo batches:**
@@ -477,7 +478,7 @@ You can fill in any one of the fields below—or combine them (for example, a re
 3. **PDF recipe (optional):** Tap **📄 Choose PDF** to attach a PDF file of a recipe.
 4. **Note (optional):** Add any helpful context—such as whose recipe it is, what occasion it's for, or which dish to pull from a multi-recipe page.
 5. **Or paste the recipe (optional):** Paste raw, unformatted recipe text (title, ingredients, steps, or a message copied from a chat) straight into the text box.
-6. **Automatic Draft Protection:** As soon as you type or attach photos, your draft is saved in your browser's local storage so it is restored automatically if your tab reloads. (Tap **Cancel** if you want to discard your draft and return home.)
+6. **Automatic Draft Protection:** As soon as you type or attach photos, your draft is saved in your browser's local storage so it is restored automatically if your tab reloads. Videos are too large for browser storage and are not saved in the draft — if you reload, your photos return without the video. (Tap **Cancel** if you want to discard your draft and return home.)
 7. Tap **Submit**. You will see `Submitted — it should appear in the collection within about 30 minutes.`
 
 ### Understanding the Recent Submissions Log
@@ -521,11 +522,11 @@ You can create a new recipe manually by tapping **+ Add a recipe** on the Home p
 At the top of the **Edit recipe** page (`#/edit/<id>`) is a shaded box labeled **🤖 Describe changes in plain words**:
 1. Type what you want changed in everyday language (for example: *"Halve the sugar, add 1 tsp vanilla extract, and mark it good for leftovers"*).
 2. Optionally attach source material:
-   - **Photos (optional):** tap **🖼️ Choose photo** or **📷 Take photo** to attach up to 6 photos — for example a photo of a handwritten recipe card, a cookbook page, or the finished dish.
+   - **Photos or video (optional):** tap **🖼️ Choose photo or video** or **📷 Take photo** to attach up to 6 photos and/or 1 downloaded recipe video (up to **50 MB**) — for example a photo of a handwritten recipe card, a cookbook page, the finished dish, or a TikTok of another version. A video's narration is transcribed and merged into the recipe; the video file is deleted from the repository after processing.
    - **Paste another version to combine (optional):** paste a different written version of the recipe and the AI will merge it into this one.
-   You must provide at least one of: instructions, a photo, or a pasted version. If you attach a version without instructions, it is combined sensibly — and you are only asked when the two versions genuinely conflict (different quantities, contradictory temperatures or times, anything that would change kosher status). A photo of the finished dish becomes the new banner photo.
+   You must provide at least one of: instructions, a photo, a video, or a pasted version. If you attach a version without instructions, it is combined sensibly — and you are only asked when the two versions genuinely conflict (different quantities, contradictory temperatures or times, anything that would change kosher status). A photo of the finished dish becomes the new banner photo.
 3. Tap **Submit for AI edit**.
-4. Your request goes into the inbox queue (and appears in **Recent submissions** as `✏️ Edit: <Recipe Title>`, with a 📷 marker when photos are attached and a 📄 marker when a version was pasted). Within about 30 minutes, the background checker updates the recipe and regenerates its printable PDF.
+4. Your request goes into the inbox queue (and appears in **Recent submissions** as `✏️ Edit: <Recipe Title>`, with a 📷 marker when photos are attached, a 🎬 marker when a video was attached, and a 📄 marker when a version was pasted). Within about 30 minutes, the background checker updates the recipe and regenerates its printable PDF.
 
 <img src="assets/guide/shot-25.jpg" alt="Shot 25 — Top of the Edit recipe page (#/edit/<id>) showing the &quot;🤖 Describe changes in plain words&quot; AI edit box and the top fields of the manual recipe form (Title, Kosher status, Prep, Cook, Servings, Kosher flags, Planning, Categories)" width="373">
 

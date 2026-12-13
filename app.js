@@ -7407,7 +7407,147 @@ async function renderDelete(app, id) {
   draw();
 }
 
-const AI_EDIT_PHOTO_DEFAULT_HINT = 'Optional — up to 6 photos (handwritten notes, cookbook page, dish…)';
+const VIDEO_MAX_BYTES = 50 * 1024 * 1024;
+const SUBMIT_MEDIA_DEFAULT_HINT = 'A photo of a written recipe, a dish, a cookbook page, or a downloaded recipe video (TikTok etc.).';
+const AI_EDIT_PHOTO_DEFAULT_HINT = 'Optional — up to 6 photos or 1 video (max 50 MB): handwritten notes, cookbook page, dish, or recipe video.';
+
+function isVideoFile(file) {
+  if (!file) return false;
+  const mt = String(file.type || '').toLowerCase();
+  if (mt.startsWith('video/')) return true;
+  const name = String(file.name || '').toLowerCase();
+  return /\.(mp4|mov|m4v|webm|avi|mkv|3gp|ogv)$/.test(name);
+}
+
+function sanitizeVideoExt(file) {
+  const known = {
+    mp4: 'mp4', mov: 'mov', m4v: 'm4v', webm: 'webm', avi: 'avi',
+    mkv: 'mkv', '3gp': '3gp', ogv: 'ogv', mpeg: 'mpeg', mpg: 'mpg',
+    mts: 'mts', m2ts: 'm2ts', ts: 'ts', flv: 'flv', wmv: 'wmv'
+  };
+  const name = String((file && file.name) || '');
+  const m = name.match(/\.([a-z0-9]{1,8})$/i);
+  if (m) {
+    const ext = m[1].toLowerCase().replace(/[^a-z0-9]/g, '');
+    if (known[ext]) return known[ext];
+  }
+  const mt = String((file && file.type) || '').toLowerCase();
+  if (mt.includes('quicktime')) return 'mov';
+  if (mt.includes('webm')) return 'webm';
+  if (mt.includes('matroska')) return 'mkv';
+  if (mt.includes('msvideo') || mt.includes('avi')) return 'avi';
+  if (mt.includes('3gpp')) return '3gp';
+  if (mt.includes('ogg')) return 'ogv';
+  if (mt.includes('m4v')) return 'm4v';
+  if (mt.includes('mp4')) return 'mp4';
+  const sub = mt.startsWith('video/')
+    ? mt.slice(6).split(';')[0].replace(/^x-/, '').replace(/[^a-z0-9]/g, '').slice(0, 8)
+    : '';
+  return sub || 'mp4';
+}
+
+function formatFileSizeMB(bytes) {
+  const n = Number(bytes);
+  if (!Number.isFinite(n) || n < 0) return '0.0 MB';
+  return (n / (1024 * 1024)).toFixed(1) + ' MB';
+}
+
+function formatVideoDuration(seconds) {
+  const s = Number(seconds);
+  if (!Number.isFinite(s) || s <= 0) return '';
+  const total = Math.round(s);
+  const hrs = Math.floor(total / 3600);
+  const mins = Math.floor((total % 3600) / 60);
+  const secs = total % 60;
+  const pad = n => (n < 10 ? '0' + n : String(n));
+  return hrs > 0 ? (hrs + ':' + pad(mins) + ':' + pad(secs)) : (mins + ':' + pad(secs));
+}
+
+function validateVideoFile(file) {
+  if (!file) return { ok: false, error: 'No video selected.' };
+  if (typeof file.size === 'number' && file.size <= 0) {
+    return { ok: false, error: 'That video looks empty — try selecting it again.' };
+  }
+  if (typeof file.size === 'number' && file.size > VIDEO_MAX_BYTES) {
+    return {
+      ok: false,
+      error: 'Video is ' + formatFileSizeMB(file.size) + ' — maximum size is 50 MB.'
+    };
+  }
+  return { ok: true, error: '' };
+}
+
+function sortPickedMediaFiles(files) {
+  const list = Array.from(files || []).filter(Boolean);
+  const images = [];
+  const videos = [];
+  for (const f of list) {
+    if (isVideoFile(f)) videos.push(f);
+    else images.push(f);
+  }
+  return { images, videos };
+}
+
+function buildInboxVideoPath(entryId, file) {
+  return 'data/inbox/' + entryId + '.' + sanitizeVideoExt(file);
+}
+
+function formatMediaReadyHint(photoCount, videoObj, defaultHint) {
+  const n = Number(photoCount) || 0;
+  const hasVid = Boolean(videoObj);
+  const parts = [];
+  if (n > 0) parts.push(n + ' photo' + (n === 1 ? '' : 's'));
+  if (hasVid) {
+    const sz = videoObj && typeof videoObj.size === 'number' && videoObj.size > 0
+      ? (' (' + formatFileSizeMB(videoObj.size) + ')')
+      : '';
+    parts.push('1 video' + sz);
+  }
+  if (!parts.length) return defaultHint || '';
+  return parts.join(' + ') + ' ready';
+}
+
+function validateAddSubmissionInput(url, photos, video, pdfFile, text) {
+  const hasUrl = Boolean(typeof url === 'string' && url.trim());
+  const hasPhotos = Array.isArray(photos) && photos.length > 0;
+  const hasVideo = Boolean(video && (video.file || video.size > 0 || video.name));
+  const hasPdf = Boolean(pdfFile);
+  const hasText = Boolean(typeof text === 'string' && text.trim());
+  if (!hasUrl && !hasPhotos && !hasVideo && !hasPdf && !hasText) {
+    return {
+      ok: false,
+      error: 'Add a link, a photo, a video, a PDF, recipe text, or a combination.'
+    };
+  }
+  return { ok: true, error: '' };
+}
+
+function buildAddSubmissionEntry(id, url, imagePaths, videoPath, pdfPath, note, text, createdAt) {
+  const imgs = Array.isArray(imagePaths) ? imagePaths.filter(Boolean) : [];
+  const cleanUrl = typeof url === 'string' ? url.trim() : '';
+  const cleanNote = typeof note === 'string' ? note.trim() : '';
+  const cleanText = typeof text === 'string' ? text.trim() : '';
+  return {
+    id,
+    url: cleanUrl || null,
+    image: imgs[0] || null,
+    images: imgs.length ? imgs : null,
+    video: videoPath || null,
+    file: pdfPath || null,
+    note: cleanNote || null,
+    text: cleanText || null,
+    status: 'pending',
+    created_at: createdAt || new Date().toISOString(),
+    recipe_id: null,
+    fail_reason: null
+  };
+}
+
+function buildAddSubmissionIndexRow(entry) {
+  const row = Object.assign({}, entry);
+  if (entry && entry.video) row.has_video = true;
+  return row;
+}
 
 function getAiEditPhotoTarget() {
   return {
@@ -7415,6 +7555,8 @@ function getAiEditPhotoTarget() {
       if (!Array.isArray(window._aiEditPhotos)) window._aiEditPhotos = [];
       return window._aiEditPhotos;
     },
+    getVideo: () => window._aiEditVideo || null,
+    setVideo: v => { window._aiEditVideo = v || null; },
     hintSel: '#ai-edit-photo-hint',
     inputSel: '#ai-edit-photo',
     previewWrapId: 'ai-edit-photo-preview-wrap',
@@ -7424,14 +7566,15 @@ function getAiEditPhotoTarget() {
   };
 }
 
-function validateAiEditInput(text, photos, combineText) {
+function validateAiEditInput(text, photos, combineText, video) {
   const cleanText = typeof text === 'string' ? text.trim() : '';
   const cleanCombine = typeof combineText === 'string' ? combineText.trim() : '';
   const photoCount = Array.isArray(photos) ? photos.length : 0;
-  if (!cleanText && !photoCount && !cleanCombine) {
+  const hasVideo = Boolean(video && (video.file || video.size > 0 || video.name));
+  if (!cleanText && !photoCount && !hasVideo && !cleanCombine) {
     return {
       ok: false,
-      error: 'Describe the changes, attach at least one photo, or paste another version to combine.'
+      error: 'Describe the changes, attach a photo or video, or paste another version to combine.'
     };
   }
   return { ok: true, error: '' };
@@ -7447,7 +7590,7 @@ function buildAiEditPhotoPaths(entryId, photos) {
   });
 }
 
-function buildAiEditEntry(entryId, recipeId, text, imagePaths, combineText, createdAt) {
+function buildAiEditEntry(entryId, recipeId, text, imagePaths, combineText, createdAt, videoPath) {
   const cleanText = typeof text === 'string' ? text.trim() : '';
   const cleanCombine = typeof combineText === 'string' ? combineText.trim() : '';
   const imgs = Array.isArray(imagePaths) ? imagePaths.filter(Boolean) : [];
@@ -7459,6 +7602,7 @@ function buildAiEditEntry(entryId, recipeId, text, imagePaths, combineText, crea
     url: null,
     image: imgs[0] || null,
     images: imgs.length ? imgs : null,
+    video: videoPath || null,
     combine_text: cleanCombine || null,
     note: null,
     status: 'pending',
@@ -7473,6 +7617,7 @@ function buildAiEditIndexRow(entry) {
     ? entry.images.filter(Boolean)
     : (entry && entry.image ? [entry.image] : []);
   const hasPhotos = imgs.length > 0;
+  const hasVideo = Boolean(entry && entry.video);
   const hasCombine = Boolean(entry && entry.combine_text && String(entry.combine_text).trim());
   const row = {
     id: entry.id,
@@ -7482,6 +7627,7 @@ function buildAiEditIndexRow(entry) {
     created_at: entry.created_at,
     text: String(entry.text || '').slice(0, 140),
     has_photos: hasPhotos,
+    has_video: hasVideo,
     has_combine_text: hasCombine
   };
   if (hasPhotos) row.photo_count = imgs.length;
@@ -7501,6 +7647,9 @@ function formatAiEditAttachmentMarkers(row, fullEntry) {
       ? ('📷 ' + photoCount + ' photo' + (photoCount === 1 ? '' : 's'))
       : '📷 photos attached');
   }
+  if (r.has_video || r.video || f.video) {
+    parts.push('🎬 video');
+  }
   if (r.has_combine_text || (f.combine_text && String(f.combine_text).trim())) {
     parts.push('📄 version attached');
   }
@@ -7517,6 +7666,8 @@ function renderEdit(app, id) {
   editDraft = normalizeDraft(JSON.parse(JSON.stringify(r))); // working copy
   currentEditSha = null;
   window._aiEditPhotos = [];
+  if (typeof revokeVideoObjectUrl === 'function') revokeVideoObjectUrl(window._aiEditVideo);
+  window._aiEditVideo = null;
   // Fetch the live SHA for optimistic concurrency (409 on stale save).
   fetch(BRIDGE + '/read?path=' + encodeURIComponent('data/recipes/' + id + '.json'))
     .then(res => res.ok ? res.json() : null)
@@ -7531,10 +7682,10 @@ function renderEdit(app, id) {
       '<textarea id="ai-edit-request" rows="3" style="width:100%;box-sizing:border-box" ' +
         'placeholder="e.g. Double the servings, make it dairy, and use a better photo"></textarea>' +
       '<div class="ai-edit-attach-field" style="margin-top:.75rem">' +
-        '<label style="font-weight:600;display:block;margin-bottom:.35rem">Photos (optional)</label>' +
-        '<input type="file" id="ai-edit-photo" accept="image/*" multiple style="display:none">' +
+        '<label style="font-weight:600;display:block;margin-bottom:.35rem">Photos or video (optional)</label>' +
+        '<input type="file" id="ai-edit-photo" accept="image/*,video/*" multiple style="display:none">' +
         '<div style="display:flex;gap:.5rem;flex-wrap:wrap">' +
-          '<button class="btn secondary" id="ai-edit-choose-btn" type="button">🖼️ Choose photo</button>' +
+          '<button class="btn secondary" id="ai-edit-choose-btn" type="button">🖼️ Choose photo or video</button>' +
           '<button class="btn secondary" id="ai-edit-camera-btn" type="button">📷 Take photo</button>' +
         '</div>' +
         '<div class="form-hint" id="ai-edit-photo-hint">' + esc(AI_EDIT_PHOTO_DEFAULT_HINT) + '</div>' +
@@ -7558,6 +7709,7 @@ async function wireAiEdit(recipeId) {
   const btn = $('#ai-edit-submit');
   if (!btn) return;
   if (!Array.isArray(window._aiEditPhotos)) window._aiEditPhotos = [];
+  if (typeof window._aiEditVideo === 'undefined') window._aiEditVideo = null;
   const photoTarget = getAiEditPhotoTarget();
   const chooseBtn = $('#ai-edit-choose-btn');
   const camBtn = $('#ai-edit-camera-btn');
@@ -7573,27 +7725,15 @@ async function wireAiEdit(recipeId) {
       const files = Array.from(photoInput.files || []);
       photoInput.value = '';
       if (!files.length) return;
-      const curPhotos = photoTarget.getPhotos();
-      const remaining = Math.max(0, 6 - curPhotos.length);
-      if (remaining === 0) {
-        if (photoHint) photoHint.textContent = '6 photos ready (limit is 6)';
-        toast(photoTarget.limitToast);
-        return;
-      }
-      const toProcess = files.slice(0, remaining);
-      const overflow = files.length > remaining;
-      for (let i = 0; i < toProcess.length; i++) {
-        if (photoHint) {
-          photoHint.textContent = toProcess.length > 1
-            ? 'Processing photo ' + (i + 1) + ' of ' + toProcess.length + '…'
-            : 'Processing photo…';
+      if (typeof handleMediaFilesSelected === 'function') {
+        await handleMediaFilesSelected(files, photoTarget);
+      } else {
+        const curPhotos = photoTarget.getPhotos();
+        const remaining = Math.max(0, 6 - curPhotos.length);
+        const toProcess = files.slice(0, remaining);
+        for (let i = 0; i < toProcess.length; i++) {
+          await processPhotoFile(toProcess[i], undefined, photoTarget);
         }
-        await processPhotoFile(toProcess[i], undefined, photoTarget);
-      }
-      if (overflow) {
-        const n = photoTarget.getPhotos().length;
-        if (photoHint) photoHint.textContent = n + ' photo' + (n === 1 ? '' : 's') + ' ready (limit is 6)';
-        toast('Limit is 6 photos — kept the first ' + toProcess.length + '.');
       }
     });
   }
@@ -7603,8 +7743,9 @@ async function wireAiEdit(recipeId) {
     const text = reqEl ? reqEl.value.trim() : '';
     const combineText = combineEl ? combineEl.value.trim() : '';
     const photos = Array.isArray(window._aiEditPhotos) ? window._aiEditPhotos.slice(0, 6) : [];
+    const video = window._aiEditVideo || null;
     const st = $('#ai-edit-status');
-    const check = validateAiEditInput(text, photos, combineText);
+    const check = validateAiEditInput(text, photos, combineText, video);
     if (!check.ok) {
       st.className = 'form-status error';
       st.textContent = check.error;
@@ -7626,8 +7767,17 @@ async function wireAiEdit(recipeId) {
           await ghPutB64(imagePaths[i], photos[i].b64,
             'Edit request photo ' + entryId + (photos.length > 1 ? ' (' + (i + 1) + '/' + photos.length + ')' : ''));
         }
-        if (photos.length) st.textContent = 'Submitting…';
-        const entry = buildAiEditEntry(entryId, recipeId, text, imagePaths, combineText, new Date().toISOString());
+        let videoPath = null;
+        if (video && video.file) {
+          st.textContent = 'Submitting video…';
+          if (!video.file.size) throw new Error('That video didn\u2019t come through — try selecting it again.');
+          const videoB64 = String(await readAsDataURL(video.file)).split(',')[1];
+          if (!videoB64) throw new Error('Could not read that video — try selecting it again.');
+          videoPath = buildInboxVideoPath(entryId, video.file);
+          await ghPutB64(videoPath, videoB64, 'Edit request video ' + entryId);
+        }
+        if (photos.length || videoPath) st.textContent = 'Submitting…';
+        const entry = buildAiEditEntry(entryId, recipeId, text, imagePaths, combineText, new Date().toISOString(), videoPath);
         // Upload via the bridge (same as submissions)
         await ghPut('data/inbox/' + entryId + '.json', JSON.stringify(entry, null, 2),
           'Edit request: ' + recipeId);
@@ -7645,6 +7795,8 @@ async function wireAiEdit(recipeId) {
       if (combineEl) combineEl.value = '';
       if (photoInput) photoInput.value = '';
       window._aiEditPhotos = [];
+      if (typeof clearTargetVideo === 'function') clearTargetVideo(photoTarget);
+      else window._aiEditVideo = null;
       if (photoHint) photoHint.textContent = AI_EDIT_PHOTO_DEFAULT_HINT;
       updatePhotoPreview(photoTarget);
     } catch (e) {
@@ -10838,6 +10990,8 @@ function loadSubmitDraft() {
 function clearSubmitDraft() {
   try { localStorage.removeItem(SUBMIT_DRAFT_KEY); } catch (e) {}
   window._submitPhotos = [];
+  if (typeof clearTargetVideo === 'function') clearTargetVideo();
+  else window._submitVideo = null;
 }
 function setAddRecipeMode(mode) {
   const isImport = mode !== 'manual';
@@ -10873,31 +11027,35 @@ function renderAddRecipeScreen(app, initialMode) {
   const isImport = initialMode !== 'manual';
   editDraft = blankRecipe();
   if (!Array.isArray(window._submitPhotos)) window._submitPhotos = [];
+  if (typeof window._submitVideo === 'undefined') window._submitVideo = null;
+  const mediaHint = typeof SUBMIT_MEDIA_DEFAULT_HINT === 'string'
+    ? SUBMIT_MEDIA_DEFAULT_HINT
+    : 'A photo of a written recipe, a dish, a cookbook page, or a downloaded recipe video (TikTok etc.).';
   document.title = 'Add a recipe — Reiss Family Recipes';
   app.innerHTML =
     '<a class="back-link no-print" href="#/recipes">← All recipes</a>' +
     '<h1 class="recipe-title">Add a recipe <span id="add-help-wrap">' + helpLinkHTML(isImport ? 'submitting' : 'editing', true) + '</span></h1>' +
     '<div class="add-mode-toggle no-print" role="tablist" aria-label="Add recipe mode">' +
       '<button type="button" class="btn' + (isImport ? '' : ' secondary') + ' add-mode-btn' + (isImport ? ' active' : '') + '" id="add-mode-import" data-add-mode="import" aria-pressed="' + (isImport ? 'true' : 'false') + '">' +
-        '✨ Auto-Import <span class="add-mode-sub">(Link / Photo / Text)</span>' +
+        '✨ Auto-Import <span class="add-mode-sub">(Link / Photo / Video / Text)</span>' +
       '</button>' +
       '<button type="button" class="btn' + (!isImport ? '' : ' secondary') + ' add-mode-btn' + (!isImport ? ' active' : '') + '" id="add-mode-manual" data-add-mode="manual" aria-pressed="' + (!isImport ? 'true' : 'false') + '">' +
         '✍️ Manual Form <span class="add-mode-sub">(Type Ingredients)</span>' +
       '</button>' +
     '</div>' +
     '<div id="add-pane-import" data-add-pane="import"' + (isImport ? '' : ' hidden style="display:none"') + '>' +
-      '<p class="no-print" style="max-width:34rem">Paste a link, attach a photo of a recipe, upload a PDF, or a combination. ' +
+      '<p class="no-print" style="max-width:34rem">Paste a link, attach a photo or video of a recipe, upload a PDF, or a combination. ' +
       'It goes into the inbox, and within about 30 minutes it shows up in the collection as a finished recipe with its PDF. ' +
       'If something can\u2019t be figured out, it\u2019ll be marked below so you know.</p>' +
       '<form class="edit-form no-print" id="submit-form" onsubmit="return false">' +
         '<div class="field"><label for="s-url">Link (optional)</label>' +
           '<input type="url" id="s-url" placeholder="https://… recipe page, video, post"></div>' +
-        '<div class="field"><label>Photos (optional)</label>' +
-          '<input type="file" id="s-photo" accept="image/*" multiple style="display:none">' +
+        '<div class="field"><label>Photos or video (optional)</label>' +
+          '<input type="file" id="s-photo" accept="image/*,video/*" multiple style="display:none">' +
           '<div style="display:flex;gap:.5rem;flex-wrap:wrap">' +
-            '<button class="btn secondary" id="s-choose-btn" type="button">🖼️ Choose photo</button>' +
+            '<button class="btn secondary" id="s-choose-btn" type="button">🖼️ Choose photo or video</button>' +
             '<button class="btn secondary" id="s-camera-btn" type="button">📷 Take photo</button></div>' +
-          '<div class="form-hint" id="s-photo-hint">A photo of a written recipe, a dish, a cookbook page…</div></div>' +
+          '<div class="form-hint" id="s-photo-hint">' + esc(mediaHint) + '</div></div>' +
         '<div class="field"><label>PDF recipe (optional)</label>' +
           '<input type="file" id="s-pdf" accept=".pdf,application/pdf" style="display:none">' +
           '<div style="display:flex;gap:.5rem;flex-wrap:wrap">' +
@@ -10933,11 +11091,10 @@ function renderAddRecipeScreen(app, initialMode) {
   if (sendBtn) sendBtn.onclick = sendSubmission;
   const cancelBtn = $('#submit-cancel');
   if (cancelBtn) cancelBtn.addEventListener('click', () => { clearSubmitDraft(); });
-  // Single photo input (with multiple); buttons trigger gallery/files or in-page camera.
+  // Single photo/video input (with multiple); buttons trigger gallery/files or in-page camera.
   const chooseBtn = $('#s-choose-btn');
   const camBtn = $('#s-camera-btn');
   const photoInput = $('#s-photo');
-  const photoHint = $('#s-photo-hint');
   if (photoInput) {
     if (chooseBtn) chooseBtn.onclick = () => {
       photoInput.removeAttribute('capture');
@@ -10950,28 +11107,7 @@ function renderAddRecipeScreen(app, initialMode) {
       const files = Array.from(photoInput.files || []);
       photoInput.value = '';
       if (!files.length) return;
-      if (!Array.isArray(window._submitPhotos)) window._submitPhotos = [];
-      const remaining = Math.max(0, 6 - window._submitPhotos.length);
-      if (remaining === 0) {
-        if (photoHint) photoHint.textContent = '6 photos ready (limit is 6)';
-        toast('Maximum 6 photos per submission.');
-        return;
-      }
-      const toProcess = files.slice(0, remaining);
-      const overflow = files.length > remaining;
-      for (let i = 0; i < toProcess.length; i++) {
-        if (photoHint) {
-          photoHint.textContent = toProcess.length > 1
-            ? 'Processing photo ' + (i + 1) + ' of ' + toProcess.length + '…'
-            : 'Processing photo…';
-        }
-        await processPhotoFile(toProcess[i]);
-      }
-      if (overflow) {
-        const n = window._submitPhotos.length;
-        if (photoHint) photoHint.textContent = n + ' photo' + (n === 1 ? '' : 's') + ' ready (limit is 6)';
-        toast('Limit is 6 photos — kept the first ' + toProcess.length + '.');
-      }
+      await handleMediaFilesSelected(files);
     });
   }
   // PDF upload: simple file picker, no processing needed client-side.
@@ -11044,8 +11180,8 @@ async function resizePhotoFile(file, nameOverride) {
   return { b64, name, ext };
 }
 
-/* Resolve target state + DOM selectors for the shared photo picker / camera.
-   When opts is omitted, defaults to the Add screen (_submitPhotos + draft). */
+/* Resolve target state + DOM selectors for the shared photo/video picker & camera.
+   When opts is omitted, defaults to the Add screen (_submitPhotos / _submitVideo + draft). */
 function resolvePhotoTarget(opts) {
   if (opts && typeof opts.getPhotos === 'function') return opts;
   return {
@@ -11053,13 +11189,179 @@ function resolvePhotoTarget(opts) {
       if (!Array.isArray(window._submitPhotos)) window._submitPhotos = [];
       return window._submitPhotos;
     },
+    getVideo: () => window._submitVideo || null,
+    setVideo: v => { window._submitVideo = v || null; },
     hintSel: '#s-photo-hint',
     inputSel: '#s-photo',
     previewWrapId: 's-photo-preview-wrap',
-    defaultHint: 'A photo of a written recipe, a dish, a cookbook page…',
+    defaultHint: typeof SUBMIT_MEDIA_DEFAULT_HINT === 'string'
+      ? SUBMIT_MEDIA_DEFAULT_HINT
+      : 'A photo of a written recipe, a dish, a cookbook page, or a downloaded recipe video (TikTok etc.).',
     limitToast: 'Maximum 6 photos per submission.',
     onMutate: () => { if (typeof saveSubmitDraft === 'function') saveSubmitDraft(); }
   };
+}
+
+function revokeVideoObjectUrl(videoObj) {
+  if (videoObj && videoObj.objectUrl && typeof URL !== 'undefined' && typeof URL.revokeObjectURL === 'function') {
+    try { URL.revokeObjectURL(videoObj.objectUrl); } catch (e) {}
+  }
+}
+
+function clearTargetVideo(opts) {
+  const target = resolvePhotoTarget(opts);
+  const cur = typeof target.getVideo === 'function' ? target.getVideo() : null;
+  revokeVideoObjectUrl(cur);
+  if (typeof target.setVideo === 'function') target.setVideo(null);
+}
+
+/* Best-effort poster frame & duration extraction for a selected video File.
+   Creates a muted <video preload="metadata"> seeked to ~0.5s and draws a small
+   JPEG poster to canvas. Fails gracefully in headless/Node environments. */
+function extractVideoPreviewMeta(file, objectUrl, onMeta) {
+  if (!file || !objectUrl || typeof document === 'undefined' || typeof document.createElement !== 'function') return;
+  let v;
+  try {
+    v = document.createElement('video');
+  } catch (e) { return; }
+  if (!v || typeof v.addEventListener !== 'function') return;
+  v.muted = true;
+  v.playsInline = true;
+  v.preload = 'metadata';
+  let finished = false;
+  const finish = () => {
+    if (finished) return;
+    finished = true;
+    try { v.removeAttribute('src'); if (typeof v.load === 'function') v.load(); } catch (e) {}
+  };
+  v.addEventListener('loadedmetadata', () => {
+    const dur = Number.isFinite(v.duration) && v.duration > 0 ? v.duration : null;
+    if (dur !== null && typeof onMeta === 'function') onMeta({ durationSec: dur });
+    try {
+      v.currentTime = dur !== null ? Math.min(0.5, Math.max(0, dur / 2)) : 0.5;
+    } catch (e) {
+      finish();
+    }
+  });
+  v.addEventListener('seeked', () => {
+    let posterDataUrl = null;
+    try {
+      const vw = v.videoWidth || 0;
+      const vh = v.videoHeight || 0;
+      if (vw > 0 && vh > 0) {
+        const scale = Math.min(1, 320 / Math.max(vw, vh));
+        const canvas = document.createElement('canvas');
+        canvas.width = Math.max(1, Math.round(vw * scale));
+        canvas.height = Math.max(1, Math.round(vh * scale));
+        const ctx = canvas.getContext && canvas.getContext('2d');
+        if (ctx && typeof ctx.drawImage === 'function') {
+          ctx.drawImage(v, 0, 0, canvas.width, canvas.height);
+          if (typeof canvas.toDataURL === 'function') {
+            posterDataUrl = canvas.toDataURL('image/jpeg', 0.75);
+          }
+        }
+      }
+    } catch (e) { posterDataUrl = null; }
+    if (typeof onMeta === 'function') {
+      const dur = Number.isFinite(v.duration) && v.duration > 0 ? v.duration : null;
+      onMeta({ posterDataUrl, durationSec: dur });
+    }
+    finish();
+  });
+  v.addEventListener('error', finish);
+  v.src = objectUrl;
+}
+
+function attachVideoFile(file, opts) {
+  const target = resolvePhotoTarget(opts);
+  const check = validateVideoFile(file);
+  if (!check.ok) return { ok: false, error: check.error };
+  let objectUrl = null;
+  if (typeof URL !== 'undefined' && typeof URL.createObjectURL === 'function') {
+    try { objectUrl = URL.createObjectURL(file); } catch (e) { objectUrl = null; }
+  }
+  const videoObj = {
+    file,
+    name: (file && file.name) || ('video.' + sanitizeVideoExt(file)),
+    ext: sanitizeVideoExt(file),
+    size: Number(file && file.size) || 0,
+    objectUrl,
+    posterDataUrl: null,
+    durationSec: null
+  };
+  if (typeof target.setVideo === 'function') target.setVideo(videoObj);
+  updatePhotoPreview(opts);
+  extractVideoPreviewMeta(file, objectUrl, meta => {
+    if (typeof target.getVideo !== 'function' || target.getVideo() !== videoObj) return;
+    if (meta && meta.durationSec != null) videoObj.durationSec = meta.durationSec;
+    if (meta && meta.posterDataUrl) videoObj.posterDataUrl = meta.posterDataUrl;
+    updatePhotoPreview(opts);
+  });
+  return { ok: true, video: videoObj };
+}
+
+/* Shared handler for the unified photo/video picker on Add and AI edit:
+   sorts picked files into images (max 6, existing resize/draft pipeline) and
+   videos (at most 1 raw File, 50 MB cap, never stashed in draft). */
+async function handleMediaFilesSelected(files, opts) {
+  const target = resolvePhotoTarget(opts);
+  const photoHint = $(target.hintSel);
+  const { images, videos } = sortPickedMediaFiles(files);
+  const notices = [];
+
+  if (videos.length > 0) {
+    const existingVideo = typeof target.getVideo === 'function' ? target.getVideo() : null;
+    if (existingVideo) {
+      notices.push('Only one video can be attached — remove the current video first.');
+    } else {
+      const firstCheck = validateVideoFile(videos[0]);
+      if (!firstCheck.ok) {
+        notices.push(firstCheck.error);
+      } else {
+        attachVideoFile(videos[0], opts);
+        if (videos.length > 1) {
+          notices.push('Only one video can be attached — kept the first video.');
+        }
+      }
+    }
+  }
+
+  if (images.length > 0) {
+    const curPhotos = target.getPhotos();
+    const remaining = Math.max(0, 6 - curPhotos.length);
+    if (remaining === 0) {
+      notices.push(target.limitToast || 'Maximum 6 photos per submission.');
+    } else {
+      const toProcess = images.slice(0, remaining);
+      const overflow = images.length > remaining;
+      for (let i = 0; i < toProcess.length; i++) {
+        if (photoHint) {
+          photoHint.textContent = toProcess.length > 1
+            ? 'Processing photo ' + (i + 1) + ' of ' + toProcess.length + '…'
+            : 'Processing photo…';
+        }
+        await processPhotoFile(toProcess[i], undefined, opts);
+      }
+      if (overflow) {
+        notices.push('Limit is 6 photos — kept the first ' + toProcess.length + '.');
+      }
+    }
+  }
+
+  const finalPhotos = target.getPhotos();
+  const finalVideo = typeof target.getVideo === 'function' ? target.getVideo() : null;
+  const readyText = formatMediaReadyHint(finalPhotos.length, finalVideo, target.defaultHint);
+  if (notices.length) {
+    const msg = notices.join(' ');
+    if (typeof toast === 'function') toast(msg);
+    if (photoHint) {
+      photoHint.textContent = (finalPhotos.length || finalVideo) ? (readyText + ' · ' + msg) : msg;
+    }
+  } else if (photoHint) {
+    photoHint.textContent = readyText;
+  }
+  updatePhotoPreview(opts);
+  return { imagesCount: images.length, videosCount: videos.length, notices };
 }
 
 /* Shared photo processing: resize to 2400px JPEG (q=0.85), append to the
@@ -11067,6 +11369,7 @@ function resolvePhotoTarget(opts) {
 async function processPhotoFile(file, nameOverride, opts) {
   const target = resolvePhotoTarget(opts);
   const photos = target.getPhotos();
+  const curVideo = typeof target.getVideo === 'function' ? target.getVideo() : null;
   const photoHint = $(target.hintSel);
   if (photos.length >= 6) {
     if (photoHint) photoHint.textContent = '6 photos ready (limit is 6)';
@@ -11078,8 +11381,10 @@ async function processPhotoFile(file, nameOverride, opts) {
   if (!b64) {
     if (photoHint) {
       const n = photos.length;
-      photoHint.textContent = n
-        ? 'Could not read that photo — ' + n + ' photo' + (n === 1 ? '' : 's') + ' ready'
+      photoHint.textContent = (n || curVideo)
+        ? 'Could not read that photo — ' + (typeof formatMediaReadyHint === 'function'
+          ? formatMediaReadyHint(n, curVideo, target.defaultHint)
+          : (n + ' photo' + (n === 1 ? '' : 's') + ' ready'))
         : 'Could not read that photo — try again.';
     }
     updatePhotoPreview(opts);
@@ -11088,8 +11393,9 @@ async function processPhotoFile(file, nameOverride, opts) {
   photos.push({ b64, name, ext });
   if (typeof target.onMutate === 'function') target.onMutate();
   if (photoHint) {
-    const n = photos.length;
-    photoHint.textContent = n + ' photo' + (n === 1 ? '' : 's') + ' ready';
+    photoHint.textContent = typeof formatMediaReadyHint === 'function'
+      ? formatMediaReadyHint(photos.length, curVideo, target.defaultHint)
+      : (photos.length + ' photo' + (photos.length === 1 ? '' : 's') + ' ready');
   }
   updatePhotoPreview(opts);
 }
@@ -11207,8 +11513,9 @@ function updatePhotoPreview(opts) {
   const target = resolvePhotoTarget(opts);
   const hint = $(target.hintSel);
   const photos = target.getPhotos();
+  const video = typeof target.getVideo === 'function' ? target.getVideo() : null;
   let wrap = $('#' + target.previewWrapId);
-  if (!photos.length) {
+  if (!photos.length && !video) {
     if (wrap) {
       wrap.innerHTML = '';
       wrap.style.display = 'none';
@@ -11258,6 +11565,75 @@ function updatePhotoPreview(opts) {
     item.appendChild(rmBtn);
     wrap.appendChild(item);
   });
+  if (video) {
+    const item = document.createElement('div');
+    item.className = 's-photo-thumb s-video-thumb';
+    item.style.cssText = 'position:relative;display:inline-block';
+
+    if (video.posterDataUrl) {
+      const img = document.createElement('img');
+      img.src = video.posterDataUrl;
+      img.alt = 'Video preview';
+      img.className = 's-video-thumb-media';
+      img.style.cssText = 'width:96px;height:96px;object-fit:cover;border-radius:8px;display:block;border:1px solid #e0d5c1;background:#1e1915';
+      item.appendChild(img);
+    } else if (video.objectUrl) {
+      const vid = document.createElement('video');
+      vid.src = video.objectUrl;
+      vid.muted = true;
+      vid.playsInline = true;
+      vid.preload = 'metadata';
+      vid.className = 's-video-thumb-media';
+      vid.style.cssText = 'width:96px;height:96px;object-fit:cover;border-radius:8px;display:block;border:1px solid #e0d5c1;background:#1e1915';
+      item.appendChild(vid);
+    } else {
+      const fallback = document.createElement('div');
+      fallback.className = 's-video-thumb-fallback';
+      fallback.textContent = '🎬';
+      fallback.style.cssText = 'width:96px;height:96px;border-radius:8px;display:flex;align-items:center;justify-content:center;' +
+        'border:1px solid #e0d5c1;background:#2c241d;color:#fff;font-size:28px';
+      item.appendChild(fallback);
+    }
+
+    const playBadge = document.createElement('span');
+    playBadge.className = 's-video-play-badge';
+    playBadge.textContent = '▶';
+    playBadge.setAttribute('aria-hidden', 'true');
+    item.appendChild(playBadge);
+
+    const durLabel = typeof formatVideoDuration === 'function' ? formatVideoDuration(video.durationSec) : '';
+    if (durLabel) {
+      const durBadge = document.createElement('span');
+      durBadge.className = 's-video-duration';
+      durBadge.textContent = durLabel;
+      item.appendChild(durBadge);
+    }
+
+    const rmBtn = document.createElement('button');
+    rmBtn.type = 'button';
+    rmBtn.textContent = '×';
+    rmBtn.setAttribute('aria-label', 'Remove video');
+    rmBtn.style.cssText = 'position:absolute;top:-8px;right:-8px;width:24px;height:24px;border-radius:50%;' +
+      'background:#a03d1a;color:#fff;border:none;font-size:16px;line-height:1;cursor:pointer';
+    rmBtn.onclick = () => removeVideo(opts);
+
+    item.appendChild(rmBtn);
+    wrap.appendChild(item);
+  }
+}
+function removeVideo(opts) {
+  const target = resolvePhotoTarget(opts);
+  clearTargetVideo(opts);
+  updatePhotoPreview(opts);
+  const hint = $(target.hintSel);
+  if (hint) {
+    const photos = target.getPhotos();
+    hint.textContent = typeof formatMediaReadyHint === 'function'
+      ? formatMediaReadyHint(photos.length, null, target.defaultHint)
+      : (photos.length ? (photos.length + ' photo' + (photos.length === 1 ? '' : 's') + ' ready') : target.defaultHint);
+  }
+  const photoInput = $(target.inputSel);
+  if (photoInput) photoInput.value = '';
 }
 function removePhotoAt(i, opts) {
   const target = resolvePhotoTarget(opts);
@@ -11268,10 +11644,10 @@ function removePhotoAt(i, opts) {
   updatePhotoPreview(opts);
   const hint = $(target.hintSel);
   if (hint) {
-    const n = photos.length;
-    hint.textContent = n
-      ? n + ' photo' + (n === 1 ? '' : 's') + ' ready'
-      : target.defaultHint;
+    const curVideo = typeof target.getVideo === 'function' ? target.getVideo() : null;
+    hint.textContent = typeof formatMediaReadyHint === 'function'
+      ? formatMediaReadyHint(photos.length, curVideo, target.defaultHint)
+      : (photos.length ? (photos.length + ' photo' + (photos.length === 1 ? '' : 's') + ' ready') : target.defaultHint);
   }
   const photoInput = $(target.inputSel);
   if (photoInput) photoInput.value = '';
@@ -11326,7 +11702,7 @@ async function loadInboxList(showAll = !!window._inboxShowAll) {
   // in the index summary; for older entries without it, fetch the full
   // entries — in parallel so "Show all" never freezes the page.
   const editDetails = {};
-  const needsFetch = visible.filter(s => s.type === 'edit' && !s.text && !s.has_photos && !s.has_combine_text);
+  const needsFetch = visible.filter(s => s.type === 'edit' && !s.text && !s.has_photos && !s.has_combine_text && !s.has_video && !s.video);
   if (needsFetch.length) {
     const fetched = await Promise.all(needsFetch.map(async s => {
       try {
@@ -11409,7 +11785,7 @@ async function loadInboxList(showAll = !!window._inboxShowAll) {
     } else if (s.recipe_id) {
       titlePart = ' → <a href="#/recipe/' + encodeURIComponent(s.recipe_id) + '">view recipe</a>';
     }
-    // Show what was submitted — list each non-photo piece (link, text, note)
+    // Show what was submitted — list each non-photo piece (link, video, text, note)
     // and render clickable thumbnails in place of the old "📷 filename / N photos" text.
     const parts = [];
     if (s.url) {
@@ -11417,6 +11793,7 @@ async function loadInboxList(showAll = !!window._inboxShowAll) {
       parts.push('🔗 <a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(shortUrl) + '</a>');
     }
     const imgs = inboxEntryImages(s);
+    if (s.has_video || s.video) parts.push('🎬 video');
     if (s.text) {
       const preview = s.text.length > 80 ? s.text.slice(0, 77) + '…' : s.text;
       parts.push('📝 <span title="' + esc(s.text.slice(0, 500)) + '">' + esc(preview) + '</span>');
@@ -12097,10 +12474,12 @@ async function sendSubmission() {
   const note = $('#s-note').value.trim();
   const text = ($('#s-text') || {}).value.trim();
   const photos = Array.isArray(window._submitPhotos) ? window._submitPhotos.slice(0, 6) : [];
-  const pdfFile = (($('#s-pdf').files || [])[0] || null);
-  if (!url && !photos.length && !text && !pdfFile) {
+  const video = window._submitVideo || null;
+  const pdfFile = ((($('#s-pdf') || {}).files || [])[0] || null);
+  const check = validateAddSubmissionInput(url, photos, video, pdfFile, text);
+  if (!check.ok) {
     st.className = 'form-status error';
-    st.textContent = 'Add a link, a photo, a PDF, recipe text, or a combination.';
+    st.textContent = check.error;
     return;
   }
   if (typeof requireAuthForWrite === 'function' && (typeof isSignedInForWrite !== 'function' || !isSignedInForWrite())) {
@@ -12124,6 +12503,16 @@ async function sendSubmission() {
           'Inbox photo ' + id + (photos.length > 1 ? ' (' + (i + 1) + '/' + photos.length + ')' : ''));
         imagePaths.push(pPath);
       }
+      // Video upload: raw File base64, uploaded before entry JSON (same pattern as PDF).
+      let videoPath = null;
+      if (video && video.file) {
+        st.textContent = 'Submitting video…';
+        if (!video.file.size) throw new Error('That video didn\u2019t come through — try selecting it again.');
+        const videoB64 = String(await readAsDataURL(video.file)).split(',')[1];
+        if (!videoB64) throw new Error('Could not read that video — try selecting it again.');
+        videoPath = buildInboxVideoPath(id, video.file);
+        await ghPutB64(videoPath, videoB64, 'Inbox video ' + id);
+      }
       // PDF upload: store as-is (no resizing), checker extracts text + renders pages.
       let pdfPath = null;
       if (pdfFile) {
@@ -12134,24 +12523,12 @@ async function sendSubmission() {
         pdfPath = 'data/inbox/' + id + '.pdf';
         await ghPutB64(pdfPath, pdfB64, 'Inbox PDF ' + id);
       }
-      if (photos.length) st.textContent = 'Submitting…';
-      const entry = {
-        id,
-        url: url || null,
-        image: imagePaths[0] || null,
-        images: imagePaths.length ? imagePaths : null,
-        file: pdfPath,
-        note: note || null,
-        text: text || null,
-        status: 'pending',
-        created_at: new Date().toISOString(),
-        recipe_id: null,
-        fail_reason: null
-      };
+      if (photos.length || videoPath) st.textContent = 'Submitting…';
+      const entry = buildAddSubmissionEntry(id, url, imagePaths, videoPath, pdfPath, note, text, new Date().toISOString());
       await ghPut('data/inbox/' + id + '.json', JSON.stringify(entry, null, 2), 'Inbox submission ' + id);
       let idx = [];
       try { idx = JSON.parse((await ghGet('data/inbox/index.json')).text); } catch (e) { idx = []; }
-      idx.push(entry);
+      idx.push(buildAddSubmissionIndexRow(entry));
       await ghPut('data/inbox/index.json', JSON.stringify(idx, null, 2), 'Inbox index ' + id);
     };
     await (typeof withMultiStepWrite === 'function' ? withMultiStepWrite(runSub) : runSub());
@@ -12163,7 +12540,12 @@ async function sendSubmission() {
     const pdfIn = $('#s-pdf'); if (pdfIn) pdfIn.value = '';
     const pdfH = $('#s-pdf-hint'); if (pdfH) pdfH.textContent = 'A PDF of a recipe — text and layout are both used.';
     const st2 = $('#s-text'); if (st2) st2.value = '';
-    const ph = $('#s-photo-hint'); if (ph) ph.textContent = 'A photo of a written recipe, a dish, a cookbook page…';
+    const ph = $('#s-photo-hint');
+    if (ph) {
+      ph.textContent = typeof SUBMIT_MEDIA_DEFAULT_HINT === 'string'
+        ? SUBMIT_MEDIA_DEFAULT_HINT
+        : 'A photo of a written recipe, a dish, a cookbook page, or a downloaded recipe video (TikTok etc.).';
+    }
     clearSubmitDraft();
     updatePhotoPreview();
     if (sendBtn) sendBtn.disabled = false;
@@ -17383,5 +17765,6 @@ function wirePantryEvents(app, rerender) {
 
 /* ---------------- Go ---------------- */
 document.addEventListener('DOMContentLoaded', boot);
+
 
 
