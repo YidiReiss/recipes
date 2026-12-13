@@ -3119,5 +3119,32 @@
     "pdf_stale": false,
     "search_text": "pepper steak soy sauce shao-hsing Chinese cooking wine (sub dry sherry or white wine) sesame oil sugar cornstarch baking soda broccolini or broccoli large white onion garlic fresh ginger high-smoke-point oil (canola, peanut, etc.) sugar soy sauce Kikkoman sweet soy glaze shao-hsing Chinese cooking wine (sub dry sherry or white wine) cornstarch water Family version: pepper steak instead of the original flank steak or sirloin, and Kikkoman sweet soy glaze replacing the original 2 1/2 tbsp oyster sauce. Banner photo cropped from the video thumbnail.",
     "ingredients_text": "pepper steak soy sauce shao-hsing Chinese cooking wine (sub dry sherry or white wine) sesame oil sugar cornstarch baking soda broccolini or broccoli large white onion garlic fresh ginger high-smoke-point oil (canola, peanut, etc.) sugar soy sauce Kikkoman sweet soy glaze shao-hsing Chinese cooking wine (sub dry sherry or white wine) cornstarch water"
+  },
+  {
+    "id": "cacio-e-pepe-beans",
+    "title": "Cacio e Pepe Beans",
+    "banner_image": "assets/images/cacio-e-pepe-beans.jpg",
+    "kosher_status": "dairy",
+    "kosher_for_passover": false,
+    "categories": [
+      "main"
+    ],
+    "tags": [
+      "vegetarian",
+      "quick",
+      "weeknight",
+      "comfort",
+      "one-pot"
+    ],
+    "prep_minutes": 20,
+    "cook_minutes": 10,
+    "servings": "2",
+    "leftover_friendly": true,
+    "needs_side": false,
+    "tags_need_review": false,
+    "photo_generated": false,
+    "pdf_stale": false,
+    "search_text": "butter black pepper garlic white beans vegetable broth parmesan lemon kosher salt fresh parsley chili flakes Amounts are estimated: the video named the ingredients and method but gave no quantities. Per Yidi's direction, this assumes one can of white beans and vegetable broth, with the remaining amounts (butter, black pepper, garlic, broth, parmesan, lemon, and salt) estimated sensibly for one can of beans. Parsley and chili flakes are included as an optional garnish, as shown in the video.",
+    "ingredients_text": "butter black pepper garlic white beans vegetable broth parmesan lemon kosher salt fresh parsley chili flakes"
   }
 ]
