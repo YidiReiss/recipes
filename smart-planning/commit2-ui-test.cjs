@@ -108,7 +108,8 @@ globalThis._pantryInFlight = null;
 globalThis._pantryFetched = false;
 globalThis._savePantryChain = Promise.resolve();
 globalThis._savePantryInFlight = 0;
- ['RAW_MEAT_POULTRY_FISH_RE', 'COOKED_DELI_CANNED_RE', 'PANTRY_NON_FOOD_RE'].forEach(n => geval(extractDeclSemi(n)));
+ ['RAW_MEAT_POULTRY_FISH_RE', 'COOKED_DELI_CANNED_RE', 'PANTRY_NON_FOOD_RE',
+  'VIDEO_MAX_BYTES', 'SUBMIT_MEDIA_DEFAULT_HINT', 'AI_EDIT_PHOTO_DEFAULT_HINT'].forEach(n => geval(extractDeclSemi(n)));
 ['PANTRY_GENERIC_MATCH_WORDS'].forEach(n => geval(extractDecl(n)));
 globalThis._pantryEditingLotKey = null;
 globalThis._pantryEditingTotalKey = null;
@@ -189,7 +190,13 @@ extract('parseQty', true).forEach(src => geval(src));
  'savePantryLocal', 'loadPantryLocal', 'setPantryCache', 'resetPantrySession',
  'bridgeReadPantry', 'fetchBridgePantryStock', 'ensurePantryLoaded', 'savePantry',
  'setPantryManualStock', 'removePantryEntry', 'overridePantryLotStillGood', 'switchPantryLotStorage',
- 'buildPantryFlagDialogState', 'applyPantryFlagDialogConfirm', 'fmtPantryDate', 'fmtPantryNum', 'fmtPantryQty', 'fmtPantryUsableAndPurchase', 'flashPantryLotSaved', 'scrollToPantryCard', 'pantryViewHTML', 'renderPantry', 'wirePantryEvents'
+ 'buildPantryFlagDialogState', 'applyPantryFlagDialogConfirm', 'fmtPantryDate', 'fmtPantryNum', 'fmtPantryQty', 'fmtPantryUsableAndPurchase', 'flashPantryLotSaved', 'scrollToPantryCard', 'pantryViewHTML', 'renderPantry', 'wirePantryEvents',
+ /* Video upload (v20261212a) */
+ 'isVideoFile', 'sanitizeVideoExt', 'formatFileSizeMB', 'formatVideoDuration',
+ 'validateVideoFile', 'sortPickedMediaFiles', 'buildInboxVideoPath',
+ 'formatMediaReadyHint', 'validateAddSubmissionInput', 'buildAddSubmissionEntry',
+ 'buildAddSubmissionIndexRow', 'revokeVideoObjectUrl', 'clearTargetVideo',
+ 'extractVideoPreviewMeta', 'attachVideoFile', 'handleMediaFilesSelected', 'removeVideo'
 ].forEach(n => geval(extract(n) + '\n;globalThis.' + n + ' = ' + n + ';'));
 /* speakTimerAlarm closes over the module-level _alarmWatchdogId (Fix 1):
    load both in ONE eval unit so the binding survives (a bare `let` in its
@@ -5742,7 +5749,7 @@ async function main() {
       footerHtml43.includes('id="nav-guide"') &&
       footerHtml43.includes('href="#/guide"') &&
       SRC.includes('href="#/receipts" id="shop-history-link"') &&
-      /v=20261206[a-z]/.test(indexHtml43));
+      /v=20261212[a-z]/.test(indexHtml43));
 
     // 43(b) fmtPantryQty with digit-starting units ("3 pk", "6 oz")
     check('Section 43(b) (fmtPantryQty digit-starting units): fmtPantryQty(1, "3 pk") === "1 × 3 pk", fmtPantryQty(2, "6 oz") === "2 × 6 oz", fmtPantryQty(1.5, "lb") === "1½ lb"',
@@ -6267,7 +6274,7 @@ async function main() {
     const unsortedIdx44 = htmlDept44.indexOf('data-pantry-dept="Unsorted"');
     const expiredSectionPart44 = htmlDept44.split('pantry-expired-section')[1] || '';
     const indexHtml44 = fs.readFileSync(path.join(SITE_DIR, 'index.html'), 'utf8');
-    check('Section 44(h) (In Stock grouped by store department + cache-buster): In Stock renders Fresh Produce before Dairy before Unsorted with item counts, Expired section stays flat without department headers, and index.html uses ?v=20261206a',
+    check('Section 44(h) (In Stock grouped by store department + cache-buster): In Stock renders Fresh Produce before Dairy before Unsorted with item counts, Expired section stays flat without department headers, and index.html uses ?v=20261212a',
       prodIdx44 > -1 &&
       dairyIdx44 > prodIdx44 &&
       unsortedIdx44 > dairyIdx44 &&
@@ -6275,8 +6282,8 @@ async function main() {
       htmlDept44.includes('<span class="pantry-dept-name">Dairy</span> <span class="pantry-dept-count">(1)</span>') &&
       htmlDept44.includes('<span class="pantry-dept-name">Unsorted</span> <span class="pantry-dept-count">(1)</span>') &&
       !expiredSectionPart44.includes('data-pantry-dept=') &&
-      indexHtml44.includes('styles.css?v=20261206a') &&
-      indexHtml44.includes('app.js?v=20261206a'));
+      indexHtml44.includes('styles.css?v=20261212a') &&
+      indexHtml44.includes('app.js?v=20261212a'));
 
     // Section 45 — v20261120c Pantry "Finished" button (behavior updated in
     // v20261120e, Section 47): button shows only while stock remains;
@@ -6633,8 +6640,8 @@ async function main() {
     const shellCacheMatch = swSrc49.match(/var\s+SHELL_CACHE\s*=\s*"reiss-recipes-shell-v([0-9a-z]+)"/);
     const dataCacheMatch = swSrc49.match(/var\s+DATA_CACHE\s*=\s*"(reiss-recipes-data-v\d+)"/);
     const verLabel49 = cssVerMatch ? cssVerMatch[1] : null;
-    check('Section 50(b) (index.html PWA tags & version-label parity): index.html has manifest, theme-color #b4552d, apple-touch-icon, Apple web-app tags, #b4552d SVG favicon, silent SW registration with updateViaCache:"none", no controllerchange reload, and matching v20261206a across index.html & sw.js',
-      verLabel49 === '20261206a' &&
+    check('Section 50(b) (index.html PWA tags & version-label parity): index.html has manifest, theme-color #b4552d, apple-touch-icon, Apple web-app tags, #b4552d SVG favicon, silent SW registration with updateViaCache:"none", no controllerchange reload, and matching v20261212a across index.html & sw.js',
+      verLabel49 === '20261212a' &&
       jsVerMatch && jsVerMatch[1] === verLabel49 &&
       shellCacheMatch && shellCacheMatch[1] === verLabel49 &&
       dataCacheMatch && dataCacheMatch[1] === 'reiss-recipes-data-v1' &&
@@ -6772,7 +6779,7 @@ async function main() {
     await sw49.dispatchLifecycle('install');
     await sw49.dispatchLifecycle('activate');
     const shellUrls49 = Array.from(sw49.sandbox.SHELL || []);
-    const shellStore49 = sw49.stores.get('reiss-recipes-shell-v20261206a');
+    const shellStore49 = sw49.stores.get('reiss-recipes-shell-v20261212a');
     const flags49 = sw49.getLifecycleFlags();
     check('Section 50(c) (SW lifecycle & two-cache separation): SHELL URLs strictly relative (no leading /), install precaches all 8 shell entries + calls skipWaiting, activate deletes old shell cache while keeping SHELL_CACHE and DATA_CACHE + calls clients.claim',
       shellUrls49.length === 8 &&
@@ -6875,9 +6882,9 @@ async function main() {
     const phOff49 = await sw49.dispatchFetch({ url: 'https://recipe-bridge.leibreiss.workers.dev/price-history' });
     const psOff49 = await sw49.dispatchFetch({ url: 'https://recipe-bridge.leibreiss.workers.dev/pantry-stock' });
     const img3Off49 = await sw49.dispatchFetch({ url: 'https://yidireiss.github.io/recipes/assets/images/chulent.jpg' });
-    const appExact49 = await sw49.dispatchFetch({ url: 'https://yidireiss.github.io/recipes/app.js?v=20261206a' });
+    const appExact49 = await sw49.dispatchFetch({ url: 'https://yidireiss.github.io/recipes/app.js?v=20261212a' });
     const appWrongVer49 = await sw49.dispatchFetch({ url: 'https://yidireiss.github.io/recipes/app.js?v=99999999z' });
-    check('Section 50(f) (allow-listed bridge GETs, static SWR & exact versioned shell match): /price-history and /pantry-stock cache cors 200 and serve offline; static images use SWR into DATA_CACHE; app.js?v=20261206a matches SHELL_CACHE strictly by version query',
+    check('Section 50(f) (allow-listed bridge GETs, static SWR & exact versioned shell match): /price-history and /pantry-stock cache cors 200 and serve offline; static images use SWR into DATA_CACHE; app.js?v=20261212a matches SHELL_CACHE strictly by version query',
       phOn49.intercepted && phOn49.response.status === 200 &&
       psOn49.intercepted && psOn49.response.status === 200 &&
       img1On49.intercepted && (await img1On49.response.text()) === 'jpg-v1' &&
@@ -7491,7 +7498,17 @@ async function main() {
       fetch: async () => ({ ok: true, json: async () => [] })
     });
     vm.runInContext([
+      extractDeclSemi('VIDEO_MAX_BYTES'),
+      extractDeclSemi('SUBMIT_MEDIA_DEFAULT_HINT'),
       extractDeclSemi('AI_EDIT_PHOTO_DEFAULT_HINT'),
+      extract('isVideoFile'),
+      extract('sanitizeVideoExt'),
+      extract('formatFileSizeMB'),
+      extract('formatVideoDuration'),
+      extract('validateVideoFile'),
+      extract('sortPickedMediaFiles'),
+      extract('buildInboxVideoPath'),
+      extract('formatMediaReadyHint'),
       extract('inboxEntryImages'),
       extract('getAiEditPhotoTarget'),
       extract('validateAiEditInput'),
@@ -7499,8 +7516,14 @@ async function main() {
       extract('buildAiEditEntry'),
       extract('buildAiEditIndexRow'),
       extract('resolvePhotoTarget'),
+      extract('revokeVideoObjectUrl'),
+      extract('clearTargetVideo'),
+      extract('extractVideoPreviewMeta'),
+      extract('attachVideoFile'),
+      extract('handleMediaFilesSelected'),
       extract('processPhotoFile'),
       extract('updatePhotoPreview'),
+      extract('removeVideo'),
       extract('removePhotoAt'),
       extract('removeSubmitPhotoAt'),
       extract('wireAiEdit')
@@ -7627,11 +7650,422 @@ async function main() {
       fetchedPaths52.length === 1 && fetchedPaths52[0] === 'data/inbox/index.json');
   }
 
+  // Section 53 — v20261212a Video upload (Add screen + AI edit box, one picker)
+  {
+    const vm = require('vm');
+    const makeEl53 = (id, tag) => {
+      const listeners = {};
+      const attrs = {};
+      let _innerHTML = '';
+      return {
+        id: id || '',
+        tagName: tag || 'DIV',
+        value: '',
+        textContent: '',
+        get innerHTML() { return _innerHTML; },
+        set innerHTML(v) { _innerHTML = String(v); if (_innerHTML === '') this.children = []; },
+        className: '',
+        disabled: false,
+        files: [],
+        style: { cssText: '', display: '' },
+        children: [],
+        parentElement: null,
+        onclick: null,
+        clickCalled: false,
+        click() { this.clickCalled = true; },
+        setAttribute(k, v) { attrs[k] = String(v); },
+        getAttribute(k) { return attrs[k]; },
+        removeAttribute(k) { delete attrs[k]; },
+        appendChild(ch) { this.children.push(ch); ch.parentElement = this; return ch; },
+        addEventListener(ev, fn) { (listeners[ev] = listeners[ev] || []).push(fn); },
+        async trigger(ev, payload) {
+          for (const fn of (listeners[ev] || [])) await fn(payload || {});
+        }
+      };
+    };
+
+    // 53(a): Unified picker HTML on both Add screen and AI edit box
+    const renderAddSrc53 = extract('renderAddRecipeScreen');
+    const renderEditSrc53 = extract('renderEdit');
+    check('Section 53(a) (Unified photo/video picker markup on Add & AI edit): both screens use accept="image/*,video/*" multiple and "Choose photo or video" button, keep Take photo camera and PDF separate, and mention video in hints',
+      renderAddSrc53.includes('id="s-photo" accept="image/*,video/*" multiple') &&
+      renderAddSrc53.includes('id="s-choose-btn" type="button">🖼️ Choose photo or video</button>') &&
+      renderAddSrc53.includes('id="s-camera-btn" type="button">📷 Take photo</button>') &&
+      renderAddSrc53.includes('id="s-pdf" accept=".pdf,application/pdf"') &&
+      renderEditSrc53.includes('id="ai-edit-photo" accept="image/*,video/*" multiple') &&
+      renderEditSrc53.includes('id="ai-edit-choose-btn" type="button">🖼️ Choose photo or video</button>') &&
+      renderEditSrc53.includes('id="ai-edit-camera-btn" type="button">📷 Take photo</button>') &&
+      /video/i.test(SUBMIT_MEDIA_DEFAULT_HINT) &&
+      /video/i.test(AI_EDIT_PHOTO_DEFAULT_HINT) &&
+      CSS.includes('.s-video-play-badge') &&
+      CSS.includes('.s-video-duration'));
+
+    // 53(b): Type sorting, extension sanitization, duration formatting, and 50 MB size cap
+    const sorted53 = sortPickedMediaFiles([
+      { name: 'dish.jpg', type: 'image/jpeg', size: 1024 },
+      { name: 'tiktok.MOV', type: 'video/quicktime', size: 8 * 1024 * 1024 },
+      { name: 'card.png', type: 'image/png', size: 2048 },
+      { name: 'clip.mp4', type: '', size: 4 * 1024 * 1024 }
+    ]);
+    const capOk53 = validateVideoFile({ name: 'exact.mp4', type: 'video/mp4', size: 50 * 1024 * 1024 });
+    const capOver53 = validateVideoFile({ name: 'huge.mov', type: 'video/quicktime', size: Math.round(62.4 * 1024 * 1024) });
+    const capEmpty53 = validateVideoFile({ name: 'zero.mp4', type: 'video/mp4', size: 0 });
+    check('Section 53(b) (Type sorting, ext sanitization, duration format & 50 MB cap): sorts images vs videos by MIME or ext; sanitizes video ext with mp4 default; formats duration; rejects >50 MB naming both limit and file size',
+      sorted53.images.length === 2 &&
+      sorted53.videos.length === 2 &&
+      sorted53.videos[0].name === 'tiktok.MOV' &&
+      sorted53.videos[1].name === 'clip.mp4' &&
+      sanitizeVideoExt({ name: 'Recipe.MOV', type: 'video/quicktime' }) === 'mov' &&
+      sanitizeVideoExt({ name: 'clip.WEBM', type: '' }) === 'webm' &&
+      sanitizeVideoExt({ name: 'weird..file!', type: 'video/quicktime' }) === 'mov' &&
+      sanitizeVideoExt({ name: 'noext', type: '' }) === 'mp4' &&
+      buildInboxVideoPath('inbox-v1', { name: 'TikTok_1.MP4', type: 'video/mp4' }) === 'data/inbox/inbox-v1.mp4' &&
+      formatVideoDuration(42) === '0:42' &&
+      formatVideoDuration(125) === '2:05' &&
+      formatVideoDuration(3665) === '1:01:05' &&
+      formatVideoDuration(0) === '' &&
+      capOk53.ok === true &&
+      capEmpty53.ok === false &&
+      capOver53.ok === false &&
+      capOver53.error.includes('50 MB') &&
+      capOver53.error.includes('62.4 MB'));
+
+    // 53(c), 53(d), 53(e): One-video rule, 50 MB rejection leaves nothing attached, mixed selection, preview tile + remove, draft exclusion, and Add vs Edit state scoping
+    const domMap53 = {};
+    const reg53 = (id, tag) => { const el = makeEl53(id, tag); domMap53['#' + id] = el; return el; };
+    const addField53 = makeEl53('add-field', 'DIV');
+    const addHint53 = reg53('s-photo-hint', 'DIV');
+    const addInput53 = reg53('s-photo', 'INPUT');
+    addField53.appendChild(addHint53);
+    const addUrl53 = reg53('s-url', 'INPUT');
+    const addNote53 = reg53('s-note', 'INPUT');
+    const addText53 = reg53('s-text', 'TEXTAREA');
+    const addPdf53 = reg53('s-pdf', 'INPUT');
+    const addPdfHint53 = reg53('s-pdf-hint', 'DIV');
+    const addStatus53 = reg53('submit-status', 'DIV');
+    const addSendBtn53 = reg53('submit-send', 'BUTTON');
+
+    const editField53 = makeEl53('edit-field', 'DIV');
+    const editHint53 = reg53('ai-edit-photo-hint', 'DIV');
+    const editInput53 = reg53('ai-edit-photo', 'INPUT');
+    editField53.appendChild(editHint53);
+    const editChoose53 = reg53('ai-edit-choose-btn', 'BUTTON');
+    const editCam53 = reg53('ai-edit-camera-btn', 'BUTTON');
+    const editReq53 = reg53('ai-edit-request', 'TEXTAREA');
+    const editCombine53 = reg53('ai-edit-combine', 'TEXTAREA');
+    const editStatus53 = reg53('ai-edit-status', 'DIV');
+    const editSubmitBtn53 = reg53('ai-edit-submit', 'BUTTON');
+
+    const toasts53 = [];
+    const revokedUrls53 = [];
+    let urlSeq53 = 0;
+    const storage53 = {};
+    const b64Uploads53 = [];
+    const jsonUploads53 = [];
+    const statusLog53 = [];
+    let inboxReloads53 = 0;
+
+    // Track status text updates to verify "Submitting video…"
+    let _addStText = '';
+    Object.defineProperty(addStatus53, 'textContent', {
+      get() { return _addStText; },
+      set(v) { _addStText = String(v); statusLog53.push('add:' + _addStText); }
+    });
+    let _editStText = '';
+    Object.defineProperty(editStatus53, 'textContent', {
+      get() { return _editStText; },
+      set(v) { _editStText = String(v); statusLog53.push('edit:' + _editStText); }
+    });
+
+    const env53 = vm.createContext({
+      window: { _submitPhotos: [], _submitVideo: null, _aiEditPhotos: [], _aiEditVideo: null },
+      localStorage: {
+        getItem: k => (k in storage53 ? storage53[k] : null),
+        setItem: (k, v) => { storage53[k] = String(v); },
+        removeItem: k => { delete storage53[k]; }
+      },
+      URL: {
+        createObjectURL: () => 'blob:mock-' + (++urlSeq53),
+        revokeObjectURL: u => { revokedUrls53.push(u); }
+      },
+      document: {
+        createElement: tag => {
+          const el = makeEl53('', tag.toUpperCase());
+          let _id = '';
+          Object.defineProperty(el, 'id', {
+            get() { return _id; },
+            set(v) { _id = v; if (v) domMap53['#' + v] = el; }
+          });
+          return el;
+        }
+      },
+      $: sel => domMap53[sel] || null,
+      toast: msg => toasts53.push(msg),
+      resizePhotoFile: async (file, nameOverride) => ({
+        b64: 'IMG_' + (nameOverride || file.name),
+        name: nameOverride || file.name,
+        ext: file.ext || 'jpg'
+      }),
+      readAsDataURL: async file => 'data:' + (file.type || 'video/mp4') + ';base64,' + (file._b64 || 'VklERU9fQjY0'),
+      isSignedInForWrite: () => true,
+      requireAuthForWrite: async () => {},
+      isAuthCancelledError: () => false,
+      isAuthMidSequenceError: () => false,
+      withMultiStepWrite: async fn => fn(),
+      ghPutB64: async (p, b64, msg) => { b64Uploads53.push({ path: p, b64, msg }); return { ok: true }; },
+      ghPut: async (p, content, msg) => { jsonUploads53.push({ path: p, content, msg }); return { ok: true }; },
+      ghGet: async () => ({ text: '[]' }),
+      fetch: async () => ({ ok: true, json: async () => [] }),
+      loadInboxList: () => { inboxReloads53++; }
+    });
+
+    vm.runInContext([
+      extractDeclSemi('SUBMIT_DRAFT_KEY'),
+      extractDeclSemi('VIDEO_MAX_BYTES'),
+      extractDeclSemi('SUBMIT_MEDIA_DEFAULT_HINT'),
+      extractDeclSemi('AI_EDIT_PHOTO_DEFAULT_HINT'),
+      extract('isVideoFile'),
+      extract('sanitizeVideoExt'),
+      extract('formatFileSizeMB'),
+      extract('formatVideoDuration'),
+      extract('validateVideoFile'),
+      extract('sortPickedMediaFiles'),
+      extract('buildInboxVideoPath'),
+      extract('formatMediaReadyHint'),
+      extract('validateAddSubmissionInput'),
+      extract('buildAddSubmissionEntry'),
+      extract('buildAddSubmissionIndexRow'),
+      extract('inboxEntryImages'),
+      extract('getAiEditPhotoTarget'),
+      extract('validateAiEditInput'),
+      extract('buildAiEditPhotoPaths'),
+      extract('buildAiEditEntry'),
+      extract('buildAiEditIndexRow'),
+      extract('saveSubmitDraft'),
+      extract('loadSubmitDraft'),
+      extract('clearSubmitDraft'),
+      extract('restoreSubmitDraft'),
+      extract('resolvePhotoTarget'),
+      extract('revokeVideoObjectUrl'),
+      extract('clearTargetVideo'),
+      extract('extractVideoPreviewMeta'),
+      extract('attachVideoFile'),
+      extract('handleMediaFilesSelected'),
+      extract('processPhotoFile'),
+      extract('updatePhotoPreview'),
+      extract('removeVideo'),
+      extract('removePhotoAt'),
+      extract('sendSubmission'),
+      extract('wireAiEdit')
+    ].join('\n'), env53);
+
+    // 53(c): Over-cap video rejected immediately with nothing attached
+    const bigVid53 = { name: 'giant.mp4', type: 'video/mp4', size: Math.round(55.5 * 1024 * 1024) };
+    await env53.handleMediaFilesSelected([bigVid53]);
+    const overRejected53 = env53.window._submitVideo === null &&
+      toasts53.some(t => t.includes('50 MB') && t.includes('55.5 MB')) &&
+      addHint53.textContent.includes('50 MB');
+
+    // Mixed pick: 2 images + 2 valid videos at once -> keeps 2 images + 1st video, warns about 2nd video
+    toasts53.length = 0;
+    const vidA53 = { name: 'first.mov', type: 'video/quicktime', size: 12 * 1024 * 1024, _b64: 'VklEX0E=' };
+    const vidB53 = { name: 'second.mp4', type: 'video/mp4', size: 8 * 1024 * 1024, _b64: 'VklEX0I=' };
+    await env53.handleMediaFilesSelected([
+      { name: 'p1.jpg', type: 'image/jpeg', size: 5000 },
+      vidA53,
+      { name: 'p2.png', type: 'image/png', size: 6000, ext: 'png' },
+      vidB53
+    ]);
+    const mixedFirstKept53 = env53.window._submitPhotos.length === 2 &&
+      env53.window._submitVideo && env53.window._submitVideo.file === vidA53 &&
+      toasts53.some(t => /only one video/i.test(t));
+
+    // Picking another video while one is already attached -> keeps existing, warns plainly
+    toasts53.length = 0;
+    await env53.handleMediaFilesSelected([vidB53]);
+    const secondWhileAttached53 = env53.window._submitVideo &&
+      env53.window._submitVideo.file === vidA53 &&
+      toasts53.some(t => /only one video/i.test(t));
+
+    check('Section 53(c) (One-video rule, 50 MB cap rejection & mixed media sorting): over-cap rejected immediately with nothing attached; picking 2 videos keeps the first and warns; picking a 2nd while 1 attached keeps existing and warns; mixed selection routes images to photo pipeline',
+      overRejected53 && mixedFirstKept53 && secondWhileAttached53);
+
+    // 53(d): Video preview tile (play badge, duration, remove x) + Add draft omits video
+    env53.window._submitVideo.posterDataUrl = 'data:image/jpeg;base64,POSTER';
+    env53.window._submitVideo.durationSec = 75;
+    env53.updatePhotoPreview();
+    const addWrap53 = domMap53['#s-photo-preview-wrap'];
+    const videoTile53 = addWrap53 && addWrap53.children.find(c => (c.className || '').includes('s-video-thumb'));
+    const hasPoster53 = Boolean(videoTile53 && videoTile53.children.some(c => c.tagName === 'IMG' && c.src === 'data:image/jpeg;base64,POSTER'));
+    const hasPlayBadge53 = Boolean(videoTile53 && videoTile53.children.some(c => c.className === 's-video-play-badge' && c.textContent === '▶'));
+    const hasDurBadge53 = Boolean(videoTile53 && videoTile53.children.some(c => c.className === 's-video-duration' && c.textContent === '1:15'));
+    const rmVideoBtn53 = videoTile53 && videoTile53.children.find(c => c.tagName === 'BUTTON' && c.getAttribute('aria-label') === 'Remove video');
+
+    // Verify localStorage draft omits video and restoreSubmitDraft restores photos only
+    env53.saveSubmitDraft();
+    const rawDraft53 = storage53[env53.SUBMIT_DRAFT_KEY] || '';
+    const parsedDraft53 = rawDraft53 ? JSON.parse(rawDraft53) : null;
+    const draftExcludesVideo53 = Boolean(parsedDraft53) &&
+      Array.isArray(parsedDraft53.photos) && parsedDraft53.photos.length === 2 &&
+      !('video' in parsedDraft53) && !rawDraft53.includes('first.mov');
+
+    // Click remove video button on tile -> clears _submitVideo and revokes objectUrl, photos stay
+    const prevUrl53 = env53.window._submitVideo.objectUrl;
+    if (rmVideoBtn53 && rmVideoBtn53.onclick) rmVideoBtn53.onclick();
+    const afterRemoveVideo53 = env53.window._submitVideo === null &&
+      revokedUrls53.includes(prevUrl53) &&
+      env53.window._submitPhotos.length === 2 &&
+      addHint53.textContent === '2 photos ready';
+
+    // Simulate reload + restoreSubmitDraft -> photos return, no video claimed
+    env53.window._submitPhotos = [];
+    env53.window._submitVideo = null;
+    env53.restoreSubmitDraft();
+    const restoredPhotosOnly53 = env53.window._submitPhotos.length === 2 &&
+      env53.window._submitVideo === null &&
+      addHint53.textContent === '2 photos ready (restored)';
+
+    check('Section 53(d) (Video preview tile & draft exclusion): renders video tile in same preview row with poster, play badge, duration, and remove button; remove clears video & revokes URL; localStorage draft never stores video and restore brings back photos only',
+      hasPoster53 && hasPlayBadge53 && hasDurBadge53 && Boolean(rmVideoBtn53) &&
+      draftExcludesVideo53 && afterRemoveVideo53 && restoredPhotosOnly53);
+
+    // 53(e): State scoping between Add (_submitVideo) and AI edit (_aiEditVideo)
+    env53.clearSubmitDraft();
+    const editTarget53 = env53.getAiEditPhotoTarget();
+    const addVid53 = { name: 'add-recipe.mp4', type: 'video/mp4', size: 6 * 1024 * 1024, _b64: 'QUREVVZJRQ==' };
+    const editVid53 = { name: 'edit-recipe.webm', type: 'video/webm', size: 4 * 1024 * 1024, _b64: 'RURJVFZJRA==' };
+    await env53.handleMediaFilesSelected([addVid53]);
+    await env53.handleMediaFilesSelected([editVid53], editTarget53);
+    const scopedBoth53 = env53.window._submitVideo && env53.window._submitVideo.file === addVid53 &&
+      env53.window._aiEditVideo && env53.window._aiEditVideo.file === editVid53;
+    env53.removeVideo(editTarget53);
+    const scopedAfterEditRemove53 = env53.window._aiEditVideo === null &&
+      env53.window._submitVideo && env53.window._submitVideo.file === addVid53;
+
+    check('Section 53(e) (State scoping between Add and AI edit): _submitVideo and _aiEditVideo stay isolated; attaching or removing on AI edit never touches Add video; renderEdit resets _aiEditVideo',
+      scopedBoth53 && scopedAfterEditRemove53 &&
+      renderEditSrc53.includes('window._aiEditVideo = null'));
+
+    // 53(f): Video-alone validation + full submission flow on BOTH Add and AI edit
+    const vAddEmpty53 = validateAddSubmissionInput('', [], null, null, '');
+    const vAddVidOnly53 = validateAddSubmissionInput('', [], env53.window._submitVideo, null, '');
+    const vEditEmpty53 = env53.validateAiEditInput('', [], '', null);
+    const vEditVidOnly53 = env53.validateAiEditInput('', [], '', { file: editVid53, name: editVid53.name, size: editVid53.size });
+
+    // Video-alone Add submission (no url/photos/pdf/text)
+    addUrl53.value = '';
+    addNote53.value = '';
+    addText53.value = '';
+    addPdf53.files = [];
+    env53.window._submitPhotos = [];
+    b64Uploads53.length = 0;
+    jsonUploads53.length = 0;
+    statusLog53.length = 0;
+    await env53.sendSubmission();
+
+    const addEntryPut53 = jsonUploads53.find(u => /^data\/inbox\/inbox-.*\.json$/.test(u.path));
+    const addIdxPut53 = jsonUploads53.find(u => u.path === 'data/inbox/index.json');
+    const addEntry53 = addEntryPut53 ? JSON.parse(addEntryPut53.content) : null;
+    const addIdx53 = addIdxPut53 ? JSON.parse(addIdxPut53.content) : null;
+    const addRow53 = Array.isArray(addIdx53) ? addIdx53[0] : null;
+    const addFlowOk53 = b64Uploads53.length === 1 &&
+      addEntry53 &&
+      b64Uploads53[0].path === 'data/inbox/' + addEntry53.id + '.mp4' &&
+      b64Uploads53[0].b64 === 'QUREVVZJRQ==' &&
+      addEntry53.video === 'data/inbox/' + addEntry53.id + '.mp4' &&
+      addEntry53.url === null && addEntry53.image === null && addEntry53.file === null && addEntry53.text === null &&
+      addRow53 && addRow53.video === addEntry53.video && addRow53.has_video === true &&
+      statusLog53.includes('add:Submitting video…') &&
+      env53.window._submitVideo === null &&
+      addInput53.value === '' &&
+      addStatus53.className === 'form-status ok';
+
+    // Video-alone AI edit submission (no instruction text, no photos, no combine text)
+    b64Uploads53.length = 0;
+    jsonUploads53.length = 0;
+    statusLog53.length = 0;
+    await env53.wireAiEdit('chulent');
+    await env53.handleMediaFilesSelected([editVid53], editTarget53);
+    editReq53.value = '';
+    editCombine53.value = '';
+    await editSubmitBtn53.onclick();
+
+    const editEntryPut53 = jsonUploads53.find(u => /^data\/inbox\/inbox-.*\.json$/.test(u.path));
+    const editIdxPut53 = jsonUploads53.find(u => u.path === 'data/inbox/index.json');
+    const editEntry53 = editEntryPut53 ? JSON.parse(editEntryPut53.content) : null;
+    const editIdx53 = editIdxPut53 ? JSON.parse(editIdxPut53.content) : null;
+    const editRow53 = Array.isArray(editIdx53) ? editIdx53[0] : null;
+    const editFlowOk53 = b64Uploads53.length === 1 &&
+      editEntry53 &&
+      b64Uploads53[0].path === 'data/inbox/' + editEntry53.id + '.webm' &&
+      b64Uploads53[0].b64 === 'RURJVFZJRA==' &&
+      editEntry53.type === 'edit' &&
+      editEntry53.edit_target === 'chulent' &&
+      editEntry53.text === '' &&
+      editEntry53.video === 'data/inbox/' + editEntry53.id + '.webm' &&
+      editRow53 && editRow53.has_video === true && editRow53.has_photos === false && editRow53.has_combine_text === false &&
+      statusLog53.includes('edit:Submitting video…') &&
+      env53.window._aiEditVideo === null &&
+      editInput53.value === '' &&
+      editHint53.textContent === env53.AI_EDIT_PHOTO_DEFAULT_HINT &&
+      editStatus53.className === 'form-status ok';
+
+    check('Section 53(f) (Video-alone validation & upload flows on Add + AI edit): video alone is valid on both screens; uploads raw base64 via ghPutB64 before entry JSON with "Submitting video…"; sets video on entry and has_video:true on index row; clears state/input on success',
+      vAddEmpty53.ok === false && vAddVidOnly53.ok === true &&
+      vEditEmpty53.ok === false && vEditVidOnly53.ok === true &&
+      addFlowOk53 && editFlowOk53);
+
+    // 53(g): Recent submissions 🎬 marker rendering on BOTH Add rows and AI edit rows
+    const inboxHost53 = makeEl53('inbox-list', 'DIV');
+    const fetchedPaths53 = [];
+    const logEnv53 = vm.createContext({
+      window: { _inboxShowAll: false, _inboxRefreshTimer: 1, _inboxRowsById: {} },
+      document: { getElementById: id => (id === 'inbox-list' ? inboxHost53 : null) },
+      $: sel => (sel === '#inbox-list' ? inboxHost53 : null),
+      esc: globalThis.esc,
+      recipeMeta: id => (id === 'chulent' ? { title: 'Shabbos Chulent' } : null),
+      formatLogTimestamp: () => 'Dec 12, 5:00 PM',
+      isInboxRespondActive: () => false,
+      renderInboxThumbsHTML: () => '',
+      formatNeedsList: () => '',
+      fetchLiveInboxJson: async p => {
+        fetchedPaths53.push(p);
+        if (p === 'data/inbox/index.json') {
+          return [
+            { id: 'add-vid-only', status: 'pending', created_at: '2026-12-12T17:00:00Z', url: null, image: null, images: null, video: 'data/inbox/add-vid-only.mp4', has_video: true, note: null, text: null },
+            { id: 'edit-vid-only', type: 'edit', edit_target: 'chulent', status: 'pending', created_at: '2026-12-12T17:01:00Z', text: '', has_photos: false, has_video: true, has_combine_text: false },
+            { id: 'edit-all-three', type: 'edit', edit_target: 'chulent', status: 'pending', created_at: '2026-12-12T17:02:00Z', text: 'Merge clip', has_photos: true, photo_count: 1, has_video: true, has_combine_text: true }
+          ];
+        }
+        return {};
+      }
+    });
+    vm.runInContext([
+      extract('inboxEntryImages'),
+      extract('formatAiEditAttachmentMarkers'),
+      extract('loadInboxList')
+    ].join('\n'), logEnv53);
+
+    await logEnv53.loadInboxList(false);
+    const logHtml53 = inboxHost53.innerHTML;
+    const markerAll53 = logEnv53.formatAiEditAttachmentMarkers({ has_photos: true, photo_count: 1, has_video: true, has_combine_text: true });
+    const markerVidOnly53 = logEnv53.formatAiEditAttachmentMarkers({ has_video: true });
+
+    check('Section 53(g) (Recent submissions 🎬 marker on Add & AI edit rows): renders 🎬 video next to 📷/📄 markers on AI edit rows and on video-only Add rows without showing "empty submission" or triggering extra entry fetches',
+      markerAll53 === '📷 1 photo · 🎬 video · 📄 version attached' &&
+      markerVidOnly53 === '🎬 video' &&
+      logHtml53.includes('🎬 video') &&
+      logHtml53.includes('📷 1 photo · 🎬 video · 📄 version attached') &&
+      !logHtml53.includes('empty submission') &&
+      fetchedPaths53.length === 1 && fetchedPaths53[0] === 'data/inbox/index.json');
+  }
+
   const failed = results.filter(r => !r.pass);
   console.log('\n==== ' + (results.length - failed.length) + '/' + results.length + ' assertions passed ====');
   if (failed.length) process.exitCode = 1;
 }
 
 main().catch(e => { console.error('ERROR', e); process.exitCode = 1; });
+
 
 
