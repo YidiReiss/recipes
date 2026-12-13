@@ -3,15 +3,15 @@
   "url": null,
   "image": null,
   "images": null,
-  "video": "data/inbox/inbox-mxl8ya1t-4qz.mp4",
+  "video": null,
   "file": null,
-  "note": "Answer from Anonymous (Dec 12, 2026): Yidi's answer (Dec 12): Assume one can of white beans and vegetable broth, and calculate/estimate the rest of the ingredients sensibly for one can of beans (butter, black pepper, garlic, broth amount, parmesan, lemon, salt). Mark the amounts as estimated in the recipe notes. Include the parsley and chili flakes as optional garnish. Dairy.",
+  "note": "Answer from Anonymous (Dec 12, 2026): Yidi's answer (Dec 12): Assume one can of white beans and vegetable broth, and calculate/estimate the rest of the ingredients sensibly for one can of beans (butter, black pepper, garlic, broth amount, parmesan, lemon, salt). Mark the amounts as estimated in the recipe notes. Include the parsley and chili flakes as optional garnish. Dairy. Video file deleted after processing.",
   "text": null,
   "status": "done",
   "created_at": "2026-12-13T02:50:57.089Z",
   "recipe_id": "cacio-e-pepe-beans",
   "fail_reason": null,
   "has_video": true,
-  "updated_at": "2026-12-13T03:33:11.994329Z",
+  "updated_at": "2026-12-13T03:33:25.804331Z",
   "needs": null
 }
