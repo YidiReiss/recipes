@@ -1,0 +1,121 @@
+{
+  "id": "cacio-e-pepe-beans",
+  "title": "Cacio e Pepe Beans",
+  "kosher_status": "dairy",
+  "kosher_for_passover": false,
+  "categories": [
+    "main"
+  ],
+  "tags": [
+    "vegetarian",
+    "quick",
+    "weeknight",
+    "comfort",
+    "one-pot"
+  ],
+  "prep_minutes": 20,
+  "cook_minutes": 10,
+  "servings": "2",
+  "leftover_friendly": true,
+  "leftover_note": "",
+  "needs_side": false,
+  "banner_image": "assets/images/cacio-e-pepe-beans.jpg",
+  "photo_generated": false,
+  "ingredients": [
+    {
+      "section": "",
+      "items": [
+        {
+          "qty": "2",
+          "unit": "tbsp",
+          "item": "butter"
+        },
+        {
+          "qty": "1",
+          "unit": "tsp",
+          "item": "black pepper",
+          "prep": "freshly ground"
+        },
+        {
+          "qty": "3",
+          "unit": "cloves",
+          "item": "garlic",
+          "prep": "minced"
+        },
+        {
+          "qty": "1",
+          "unit": "can",
+          "item": "white beans",
+          "prep": "drained and rinsed"
+        },
+        {
+          "qty": "1/2",
+          "unit": "cup",
+          "item": "vegetable broth"
+        },
+        {
+          "qty": "1/2",
+          "unit": "cup",
+          "item": "parmesan",
+          "prep": "finely grated"
+        },
+        {
+          "qty": "1/2",
+          "unit": null,
+          "item": "lemon",
+          "prep": "juiced"
+        },
+        {
+          "qty": "1/2",
+          "unit": "tsp",
+          "item": "kosher salt"
+        },
+        {
+          "qty": "1",
+          "unit": "tbsp",
+          "item": "fresh parsley",
+          "prep": "chopped",
+          "optional": true
+        },
+        {
+          "qty": "1/4",
+          "unit": "tsp",
+          "item": "chili flakes",
+          "optional": true
+        }
+      ]
+    }
+  ],
+  "instructions": [
+    "Melt the butter in a skillet over medium heat. Add the black pepper and garlic and cook, stirring, until fragrant, about 1-2 minutes.",
+    "Add the white beans, vegetable broth, and parmesan. Partially mash some of the beans with a spoon or masher.",
+    "Bring everything to a simmer and cook, stirring, until creamy and slightly thickened, about 5 minutes. Add a splash more vegetable broth if it gets too thick.",
+    "Finish with the lemon juice and kosher salt. Taste and adjust the salt.",
+    "Serve topped with the fresh parsley and chili flakes, if using."
+  ],
+  "tips": [
+    {
+      "title": "Serving",
+      "text": "The video serves the beans spooned over toast."
+    }
+  ],
+  "notes": "Amounts are estimated: the video named the ingredients and method but gave no quantities. Per Yidi's direction, this assumes one can of white beans and vegetable broth, with the remaining amounts (butter, black pepper, garlic, broth, parmesan, lemon, and salt) estimated sensibly for one can of beans. Parsley and chili flakes are included as an optional garnish, as shown in the video.",
+  "source": "@avocado_skillet on TikTok (uploaded video)",
+  "pairings": [],
+  "tags_need_review": false,
+  "needs_kosher_review": false,
+  "kosher_review_notes": "",
+  "pdf": "pdfs/cacio-e-pepe-beans.pdf",
+  "pdf_stale": false,
+  "history": [
+    {
+      "ts": "2026-12-13T03:32:56.514Z",
+      "actor": "sous-chef",
+      "action": "intake",
+      "changes": [
+        "Created recipe"
+      ],
+      "reasoning": "Intake from uploaded TikTok video (@avocado_skillet): frames + local whisper transcript agree on ingredients/method (black pepper and garlic cooked in butter; white beans, broth, parmesan added and partially mashed; simmer; finish with lemon and salt) but the video gives no quantities. Yidi directed: assume one can of white beans and vegetable broth, estimate the rest sensibly for one can, mark amounts estimated in notes, parsley and chili flakes as optional garnish, dairy. Estimated amounts for"
+    }
+  ]
+}
