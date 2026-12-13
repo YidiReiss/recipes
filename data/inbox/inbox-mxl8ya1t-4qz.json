@@ -5,14 +5,13 @@
   "images": null,
   "video": "data/inbox/inbox-mxl8ya1t-4qz.mp4",
   "file": null,
-  "note": null,
+  "note": "Answer from Anonymous (Dec 12, 2026): Yidi's answer (Dec 12): Assume one can of white beans and vegetable broth, and calculate/estimate the rest of the ingredients sensibly for one can of beans (butter, black pepper, garlic, broth amount, parmesan, lemon, salt). Mark the amounts as estimated in the recipe notes. Include the parsley and chili flakes as optional garnish. Dairy.",
   "text": null,
-  "status": "needs_input",
+  "status": "pending",
   "created_at": "2026-12-13T02:50:57.089Z",
   "recipe_id": null,
-  "fail_reason": "Video is \"Cacio e Pepe Beans\" (@avocado_skillet): cook black pepper and garlic in butter, add white beans, broth and parmesan, partially mash, simmer, finish with lemon and salt. But neither the narration nor any on-screen text gives amounts \u2014 how much butter, black pepper, garlic, white beans (cans/weight, drained?), broth, parmesan, lemon and salt? Also what kind of broth (vegetable/chicken/other \u2014 it matters with the butter and parmesan), and are the parsley/chili flakes seen on the finished dish part of the recipe? Please send the amounts (e.g. from the post caption) and I will finish adding it.",
+  "fail_reason": null,
+  "has_video": true,
   "updated_at": "2026-12-13T03:00:51.113455Z",
-  "needs": [
-    "ingredients"
-  ]
+  "needs": null
 }
