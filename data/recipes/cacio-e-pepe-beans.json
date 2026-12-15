@@ -106,7 +106,7 @@
   "needs_kosher_review": false,
   "kosher_review_notes": "",
   "pdf": "pdfs/cacio-e-pepe-beans.pdf",
-  "pdf_stale": true,
+  "pdf_stale": false,
   "history": [
     {
       "ts": "2026-12-13T03:32:56.514Z",
@@ -143,6 +143,15 @@
         "No field changes detected"
       ],
       "reasoning": null
+    },
+    {
+      "ts": "2026-12-15T01:06:58.041Z",
+      "actor": "sous-chef",
+      "action": "re-press",
+      "changes": [
+        "PDF regenerated"
+      ],
+      "reasoning": "pdf_stale was true (photo replaced / recipe edited)"
     }
   ]
 }
