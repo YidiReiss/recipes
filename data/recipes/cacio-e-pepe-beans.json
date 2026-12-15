@@ -26,7 +26,7 @@
       "section": "",
       "items": [
         {
-          "qty": "2",
+          "qty": "1",
           "unit": "tbsp",
           "item": "butter"
         },
@@ -106,7 +106,7 @@
   "needs_kosher_review": false,
   "kosher_review_notes": "",
   "pdf": "pdfs/cacio-e-pepe-beans.pdf",
-  "pdf_stale": false,
+  "pdf_stale": true,
   "history": [
     {
       "ts": "2026-12-13T03:32:56.514Z",
@@ -116,6 +116,24 @@
         "Created recipe"
       ],
       "reasoning": "Intake from uploaded TikTok video (@avocado_skillet): frames + local whisper transcript agree on ingredients/method (black pepper and garlic cooked in butter; white beans, broth, parmesan added and partially mashed; simmer; finish with lemon and salt) but the video gives no quantities. Yidi directed: assume one can of white beans and vegetable broth, estimate the rest sensibly for one can, mark amounts estimated in notes, parsley and chili flakes as optional garnish, dairy. Estimated amounts for"
+    },
+    {
+      "ts": "2026-12-15T00:58:40.967Z",
+      "actor": "site-editor (Yidi)",
+      "action": "edit",
+      "changes": [
+        {
+          "field": "ingredients",
+          "from": "1 items ([section: 10 items])",
+          "to": "1 items ([section: 10 items])"
+        },
+        {
+          "field": "pdf_stale",
+          "from": false,
+          "to": true
+        }
+      ],
+      "reasoning": null
     }
   ]
 }
