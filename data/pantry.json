@@ -43,7 +43,7 @@
         "category": "deli meat",
         "packSize": "6 oz",
         "expiresAt": "2026-11-29",
-        "status": "good"
+        "status": "expired"
       }
     ],
     "consumedReceiptLots": [],
@@ -68,7 +68,7 @@
         "category": "deli meat",
         "packSize": "12 oz",
         "expiresAt": "2026-11-29",
-        "status": "good"
+        "status": "expired"
       }
     ],
     "consumedReceiptLots": [],
@@ -349,7 +349,7 @@
         "boughtName": "Potato Yukon Gold Large - Loose",
         "category": "potatoes",
         "expiresAt": "2026-11-29",
-        "status": "good"
+        "status": "expired"
       }
     ],
     "consumedReceiptLots": [],
@@ -434,7 +434,7 @@
         "boughtName": "Onion Shallots",
         "category": "shallots",
         "expiresAt": "2026-12-15",
-        "status": "good"
+        "status": "expired"
       }
     ],
     "consumedReceiptLots": [],
@@ -466,7 +466,7 @@
         "boughtName": "Onion Red",
         "category": "onions",
         "expiresAt": "2026-12-15",
-        "status": "good"
+        "status": "expired"
       },
       {
         "lotId": "rcpt-2026-09-29-ac6vob10z3",
@@ -514,7 +514,7 @@
         "boughtName": "Apple Granny Smith Large",
         "category": "apples",
         "expiresAt": "2026-12-06",
-        "status": "good"
+        "status": "expired"
       }
     ],
     "consumedReceiptLots": [],
@@ -756,7 +756,7 @@
         "category": "coconut milk",
         "packSize": "14 oz",
         "expiresAt": "2026-11-29",
-        "status": "good"
+        "status": "expired"
       }
     ],
     "consumedReceiptLots": [
@@ -911,7 +911,7 @@
         "category": "milk",
         "packSize": "1/2 gal",
         "expiresAt": "2026-11-29",
-        "status": "good"
+        "status": "expired"
       }
     ],
     "consumedReceiptLots": [],
@@ -970,7 +970,7 @@
         "category": "cheese",
         "packSize": "9 oz",
         "expiresAt": "2026-12-15",
-        "status": "good"
+        "status": "expired"
       }
     ],
     "consumedReceiptLots": [],
@@ -1772,7 +1772,7 @@
         "category": "onions",
         "openedAt": "2026-11-26",
         "expiresAt": "2026-12-03",
-        "status": "good"
+        "status": "expired"
       },
       {
         "lotId": "rcpt-2026-09-29-5w7dwrnfke",
@@ -2012,7 +2012,7 @@
         "category": "string cheese",
         "packSize": "24 oz",
         "expiresAt": "2026-12-01",
-        "status": "good"
+        "status": "expired"
       }
     ],
     "consumedReceiptLots": [],
@@ -2412,14 +2412,22 @@
     "lots": [
       {
         "lotId": "rcpt-2026-09-29-ppkv481e0n",
-        "qty": 1,
+        "qty": 0,
         "unit": "32 oz",
         "addedAt": "2026-09-29",
         "receiptDate": "2026-09-29",
         "storage": "pantry",
         "source": "receipt",
         "unconfirmed": false,
-        "history": [],
+        "history": [
+          {
+            "at": "2026-12-18",
+            "delta": -1,
+            "qtyAfter": 0,
+            "kind": "cooked",
+            "dish": "Cacio e Pepe Beans"
+          }
+        ],
         "boughtName": "Broth Vegetable",
         "category": "vegetable broth",
         "packSize": "32 oz",
@@ -2427,8 +2435,10 @@
         "status": "good"
       }
     ],
-    "consumedReceiptLots": [],
-    "updatedAt": 1795128687715
+    "consumedReceiptLots": [
+      "rcpt-2026-09-29-ppkv481e0n"
+    ],
+    "updatedAt": 1797594739887
   },
   "tabatchnick broth chicken": {
     "base": "tabatchnick broth chicken",
