@@ -4553,6 +4553,10 @@
             ]
           },
           "dinner": {
+            "recipe": null,
+            "custom": null,
+            "skipped": false,
+            "note": "",
             "dishes": [
               {
                 "recipe": "cacio-e-pepe-beans",
@@ -4560,11 +4564,38 @@
                 "cookDate": null,
                 "drafted": false,
                 "reason": null,
-                "locked": true
+                "locked": true,
+                "cookedAt": 1797594739878,
+                "pantryDeductions": [
+                  {
+                    "baseKey": "tabatchnick broth vegetable",
+                    "lotId": "rcpt-2026-09-29-ppkv481e0n",
+                    "deductedQty": 1,
+                    "rawConvertedQty": 0.13,
+                    "ceilingDeductedQty": 1,
+                    "exactFractionUsed": true,
+                    "unit": "32 oz",
+                    "dishTitle": "Cacio e Pepe Beans",
+                    "prevLot": {
+                      "lotId": "rcpt-2026-09-29-ppkv481e0n",
+                      "qty": 1,
+                      "unit": "32 oz",
+                      "addedAt": "2026-09-29",
+                      "receiptDate": "2026-09-29",
+                      "storage": "pantry",
+                      "source": "receipt",
+                      "unconfirmed": false,
+                      "history": [],
+                      "boughtName": "Broth Vegetable",
+                      "category": "vegetable broth",
+                      "packSize": "32 oz",
+                      "expiresAt": "2027-09-29",
+                      "status": "good"
+                    }
+                  }
+                ]
               }
-            ],
-            "skipped": false,
-            "note": ""
+            ]
           }
         },
         {
