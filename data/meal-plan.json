@@ -4692,7 +4692,15 @@
           "need": 1
         }
       ],
-      "haveGenerated": [],
+      "haveGenerated": [
+        {
+          "key": "chicken stock|cup",
+          "session": "smxsxhk5lf3ctjo",
+          "at": 1797594726729,
+          "qty": 8,
+          "unit": "cup"
+        }
+      ],
       "manualItems": [],
       "optionalPromoted": [],
       "draftChips": {
