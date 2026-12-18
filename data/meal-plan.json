@@ -4658,7 +4658,9 @@
                 "cookDate": null,
                 "locked": true,
                 "drafted": true,
-                "reason": "Standing — Thursday pizza night"
+                "reason": "Standing — Thursday pizza night",
+                "cookedAt": 1797594746521,
+                "pantryDeductions": []
               }
             ]
           }
