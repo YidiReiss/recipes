@@ -1,0 +1,104 @@
+{
+  "week": "2026-12-13",
+  "checked_at": "2026-12-18T12:18:57Z",
+  "store": "Aron's Kissena Farms",
+  "source": "online-store",
+  "source_url": "https://www.aronskissenafarms.com/order-online/",
+  "items": {
+    "all purpose flour": {
+      "price_cents": 399,
+      "basis": "pack",
+      "raw_name": "Unbleached All Purpose Flour",
+      "in_stock": true,
+      "pack_size": "5 lb"
+    },
+    "bay leaf": {
+      "price_cents": 619,
+      "basis": "pack",
+      "raw_name": "Bay Leaves",
+      "in_stock": true,
+      "pack_size": "1.41 Oz"
+    },
+    "black-bean": {
+      "price_cents": 229,
+      "basis": "pack",
+      "raw_name": "Black Beans",
+      "in_stock": true,
+      "pack_size": "15 Oz"
+    },
+    "butter": {
+      "price_cents": 329,
+      "basis": "pack",
+      "raw_name": "Gluten Free Unsalted Butter Sticks",
+      "in_stock": true,
+      "pack_size": "8 Oz"
+    },
+    "celery": {
+      "price_cents": 250,
+      "basis": "each",
+      "raw_name": "Celery",
+      "in_stock": true
+    },
+    "chili flake": {
+      "price_cents": 619,
+      "basis": "pack",
+      "raw_name": "Crushed Chili Flakes",
+      "in_stock": true,
+      "pack_size": "2.8 Oz"
+    },
+    "kosher salt": {
+      "price_cents": 399,
+      "basis": "pack",
+      "raw_name": "Kosher Salt Value Size",
+      "in_stock": true,
+      "pack_size": "4 lb"
+    },
+    "lemon": {
+      "price_cents": 50,
+      "basis": "each",
+      "raw_name": "Small Lemon",
+      "in_stock": true
+    },
+    "mushrooms sliced white": {
+      "price_cents": 399,
+      "basis": "pack",
+      "raw_name": "Sliced Mushrooms",
+      "in_stock": true,
+      "pack_size": "8 oz"
+    },
+    "parmesan": {
+      "price_cents": 799,
+      "basis": "pack",
+      "raw_name": "Cheese Parmesan",
+      "in_stock": true,
+      "pack_size": "8 Oz"
+    },
+    "parsley italian": {
+      "price_cents": 150,
+      "basis": "each",
+      "raw_name": "Parsley",
+      "in_stock": true
+    },
+    "pearl barley": {
+      "price_cents": 80,
+      "basis": "pack",
+      "raw_name": "Pearl Barley Orge Perlee",
+      "in_stock": true,
+      "pack_size": "16 Oz"
+    },
+    "tabatchnick broth chicken": {
+      "price_cents": 333,
+      "basis": "pack",
+      "raw_name": "Tabatchnick Chicken Broth",
+      "in_stock": true,
+      "pack_size": "32 fl oz"
+    },
+    "tabatchnick broth vegetable": {
+      "price_cents": 333,
+      "basis": "pack",
+      "raw_name": "Tabatchnick Garden Vegetable Soup",
+      "in_stock": true,
+      "pack_size": "32 fl oz"
+    }
+  }
+}
