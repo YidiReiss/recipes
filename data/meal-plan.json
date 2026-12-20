@@ -5344,6 +5344,20 @@
           "at": 1797797779182,
           "qty": 1,
           "unit": "28-ounce can"
+        },
+        {
+          "key": "mozzarella|16-ounce package",
+          "session": "smxw9gjj14ayucf",
+          "at": 1797798035900,
+          "qty": 1,
+          "unit": "16-ounce package"
+        },
+        {
+          "key": "egg|",
+          "session": "smxw9gjj14ayucf",
+          "at": 1797798037334,
+          "qty": 8,
+          "unit": ""
         }
       ],
       "draftChips": {
