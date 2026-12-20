@@ -4843,12 +4843,12 @@
             "note": "",
             "dishes": [
               {
-                "recipe": "penne-alla-vodka",
+                "recipe": "baked-feta-pasta",
                 "leftovers": false,
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Favorite · Not made in 3 wks · Leftovers cover a lunch"
+                "reason": "Rated fine · Not made in 6 wks · Leftovers cover a lunch"
               }
             ]
           }
@@ -4861,7 +4861,7 @@
             "note": "",
             "dishes": [
               {
-                "recipe": "penne-alla-vodka",
+                "recipe": "baked-feta-pasta",
                 "leftovers": true,
                 "cookDate": null,
                 "drafted": true,
@@ -4931,7 +4931,7 @@
             "note": "",
             "dishes": [
               {
-                "recipe": "penne-alla-vodka",
+                "recipe": "baked-feta-pasta",
                 "leftovers": true,
                 "cookDate": null,
                 "drafted": true,
