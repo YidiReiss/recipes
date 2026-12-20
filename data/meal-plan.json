@@ -5130,6 +5130,13 @@
           "at": 1797793577900,
           "qty": 0.25,
           "unit": "cup"
+        },
+        {
+          "key": "cumin seed|tsp",
+          "session": "smxw7ovrm1pk2rd",
+          "at": 1797793587194,
+          "qty": 0.25,
+          "unit": "tsp"
         }
       ],
       "draftChips": {
