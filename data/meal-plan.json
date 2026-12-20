@@ -4843,12 +4843,12 @@
             "note": "",
             "dishes": [
               {
-                "recipe": "christina-contis-pasta-caprese",
+                "recipe": "penne-alla-vodka",
                 "leftovers": false,
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Pasta night · Favorite · Not made in 5 wks · Leftovers cover a lunch"
+                "reason": "Favorite · Not made in 3 wks · Leftovers cover a lunch"
               }
             ]
           }
@@ -4859,7 +4859,17 @@
             "custom": null,
             "skipped": false,
             "note": "",
-            "dishes": []
+            "dishes": [
+              {
+                "recipe": "penne-alla-vodka",
+                "leftovers": true,
+                "cookDate": null,
+                "drafted": true,
+                "locked": false,
+                "variant": null,
+                "reason": "Leftovers from a dinner this week"
+              }
+            ]
           },
           "dinner": {
             "recipe": null,
@@ -4884,7 +4894,17 @@
             "custom": null,
             "skipped": false,
             "note": "",
-            "dishes": []
+            "dishes": [
+              {
+                "recipe": "christina-contis-pasta-caprese",
+                "leftovers": true,
+                "cookDate": null,
+                "drafted": true,
+                "locked": false,
+                "variant": null,
+                "reason": "Leftovers from a dinner this week"
+              }
+            ]
           },
           "dinner": {
             "recipe": null,
@@ -4911,7 +4931,7 @@
             "note": "",
             "dishes": [
               {
-                "recipe": "christina-contis-pasta-caprese",
+                "recipe": "penne-alla-vodka",
                 "leftovers": true,
                 "cookDate": null,
                 "drafted": true,
@@ -4946,7 +4966,7 @@
             "note": "",
             "dishes": [
               {
-                "recipe": "christina-contis-pasta-caprese",
+                "recipe": "salmon-loaf-en-croute-with-cucumber-dill-sauce",
                 "leftovers": true,
                 "cookDate": null,
                 "drafted": true,
@@ -5002,20 +5022,7 @@
       },
       "optionalPromoted": [],
       "carryInPool": {},
-      "lunchWarnings": [
-        {
-          "day": 2,
-          "kind": "uncovered",
-          "have": 0,
-          "need": 2
-        },
-        {
-          "day": 3,
-          "kind": "uncovered",
-          "have": 0,
-          "need": 2
-        }
-      ]
+      "lunchWarnings": []
     }
   },
   "recipePrefs": {
