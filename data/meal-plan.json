@@ -5151,6 +5151,18 @@
           "at": 1797793596763,
           "qty": 2,
           "unit": "sticks"
+        },
+        {
+          "key": "vanilla extract|tsp",
+          "session": "smxw7ovrm1pk2rd",
+          "at": 1797793599401,
+          "qty": 2,
+          "unit": "tsp"
+        },
+        {
+          "key": "crushed dried red pepper|",
+          "session": "smxw7ovrm1pk2rd",
+          "at": 1797793602523
         }
       ],
       "draftChips": {
