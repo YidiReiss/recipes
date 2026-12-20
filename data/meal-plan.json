@@ -4980,17 +4980,7 @@
             "recipe": null,
             "custom": null,
             "skipped": false,
-            "note": "",
-            "dishes": [
-              {
-                "recipe": "chicken-mushroom-marsala",
-                "leftovers": false,
-                "cookDate": null,
-                "drafted": true,
-                "locked": false,
-                "reason": "Shabbat dinner · Favorite · Never made — worth a try"
-              }
-            ]
+            "note": ""
           }
         },
         {
