@@ -5039,9 +5039,14 @@
         {
           "id": "mmxw7yuus",
           "text": "Soy Sauce",
-          "have": false,
-          "updatedAt": 1797793728436,
-          "updatedBy": "smxw7ovrm1pk2rd"
+          "have": true,
+          "updatedAt": 1797797301594,
+          "updatedBy": "smxw9gjj14ayucf",
+          "haveSession": "smxw9gjj14ayucf",
+          "haveAt": 1797797301594,
+          "haveSessions": [
+            "smxw9gjj14ayucf"
+          ]
         },
         {
           "id": "mmxw7z56o",
@@ -5304,6 +5309,20 @@
           "at": 1797796646443,
           "qty": 10,
           "unit": ""
+        },
+        {
+          "key": "white rice|cup",
+          "session": "smxw9gjj14ayucf",
+          "at": 1797797298004,
+          "qty": 1,
+          "unit": "cup"
+        },
+        {
+          "key": "hot sauce|tbsp",
+          "session": "smxw9gjj14ayucf",
+          "at": 1797797299978,
+          "qty": 1,
+          "unit": "tbsp"
         }
       ],
       "draftChips": {
