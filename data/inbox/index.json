@@ -2559,10 +2559,11 @@
     "file": null,
     "note": "Potato Latkes",
     "text": "Ingredients\n​9–10 Idaho potatoes (~4.5–5 lbs total), peeled — 50% coarsely shredded, 50% finely grated (raw)\n​1.5 onions, grated or finely shredded\n​3 large eggs, beaten (plus 1 extra egg on standby)\n​1.5 teaspoons baking powder\n​Salt: 3 teaspoons Diamond Crystal kosher or 2 teaspoons Morton kosher or 1.5 teaspoons fine table salt\n​1.5 teaspoons freshly cracked black pepper\n​1 teaspoon garlic powder\n​Refined avocado oil (pale yellow, high smoke point) or canola oil, for frying\n​1 peeled 2-inch chunk of raw carrot (optional, as a visual heat gauge)\n​Instructions\n​1. Prep the potatoes and onions: Split the peeled Idaho potatoes in half—coarsely shred 50% for lacy, crispy edges and finely grate the other 50% for a cohesive interior base. Grate or shred the 1.5 onions. Keep everything raw; do not parcook.\n​2. Squeeze and recover the starch: Working in batches, wrap the potatoes and onions in cheesecloth and wring out as much liquid as possible into a bowl. Let the liquid sit undisturbed for 5 minutes, then carefully pour off the dark water on top. Scrape the white potato starch paste settled at the bottom back into your dry potato mixture.\n​3. Season and bind: Add the baking powder, salt, black pepper, garlic powder, and 3 beaten eggs to the potatoes and starch. Mix thoroughly.\n​4. Do the hand-press test: Press a small handful into a loose, shaggy patty. If it holds together long enough to hit the pan, stick with 3 eggs. If the shreds stay dry and crumble apart, beat in the 4th egg.\n​5. Heat the oil and run a test latke: Heat refined avocado oil in a heavy skillet to 350°F–375°F (about ¼ to ½ inch deep). Fry one small test latke until deep golden brown on both sides, taste it, and adjust the salt before frying the rest.\n​6. Fry in batches: Drop loosely packed mounds into the hot oil and flatten slightly with a spatula. Fry undisturbed until deeply golden and crisp on the bottom, then flip and cook through. Transfer to a wire rack or paper-towel-lined plate.\n​7. Maintain the oil: Skim out floating potato crumbs with a fine-mesh strainer between every batch. If using the peeled carrot chunk as a heat gauge, pull it out as soon as it turns dark brown. Halfway through the batch, wipe out the pan and pour in fresh oil if the sediment starts scorching.",
-    "status": "pending",
+    "status": "working",
     "created_at": "2026-12-20T18:07:18.218Z",
     "recipe_id": null,
-    "fail_reason": null
+    "fail_reason": null,
+    "updated_at": "2026-12-20T18:49:56.792043Z"
   },
   {
     "id": "inbox-mxw5s808-4i6",
@@ -2575,9 +2576,10 @@
     "file": null,
     "note": null,
     "text": null,
-    "status": "pending",
+    "status": "working",
     "created_at": "2026-12-20T18:07:41.612Z",
     "recipe_id": null,
-    "fail_reason": null
+    "fail_reason": null,
+    "updated_at": "2026-12-20T18:49:56.792043Z"
   }
 ]
