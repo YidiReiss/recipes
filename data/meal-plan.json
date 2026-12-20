@@ -5062,8 +5062,9 @@
           "id": "mmxw8pyky",
           "text": "Burritos",
           "have": false,
-          "updatedAt": 1797794992978,
-          "updatedBy": "smxw7ovrm1pk2rd"
+          "updatedAt": 1797796233181,
+          "updatedBy": "smxw9gjj14ayucf",
+          "deleted": true
         }
       ],
       "haveGenerated": [
