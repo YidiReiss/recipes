@@ -4859,17 +4859,7 @@
             "custom": null,
             "skipped": false,
             "note": "",
-            "dishes": [
-              {
-                "recipe": "christina-contis-pasta-caprese",
-                "leftovers": true,
-                "cookDate": null,
-                "drafted": true,
-                "locked": false,
-                "variant": null,
-                "reason": "Leftovers from a dinner this week"
-              }
-            ]
+            "dishes": []
           },
           "dinner": {
             "recipe": null,
@@ -4878,12 +4868,12 @@
             "note": "",
             "dishes": [
               {
-                "recipe": "dairy-free-chicken-fettuccine-alfredo",
+                "recipe": "christina-contis-pasta-caprese",
                 "leftovers": false,
                 "cookDate": null,
-                "drafted": true,
-                "locked": false,
-                "reason": "Favorite · Not made in 4 wks · Leftovers cover a lunch"
+                "drafted": false,
+                "reason": null,
+                "locked": true
               }
             ]
           }
@@ -4894,17 +4884,7 @@
             "custom": null,
             "skipped": false,
             "note": "",
-            "dishes": [
-              {
-                "recipe": "dairy-free-chicken-fettuccine-alfredo",
-                "leftovers": true,
-                "cookDate": null,
-                "drafted": true,
-                "locked": false,
-                "variant": null,
-                "reason": "Leftovers from a dinner this week"
-              }
-            ]
+            "dishes": []
           },
           "dinner": {
             "recipe": null,
@@ -4931,7 +4911,7 @@
             "note": "",
             "dishes": [
               {
-                "recipe": "salmon-loaf-en-croute-with-cucumber-dill-sauce",
+                "recipe": "christina-contis-pasta-caprese",
                 "leftovers": true,
                 "cookDate": null,
                 "drafted": true,
@@ -4964,7 +4944,17 @@
             "custom": null,
             "skipped": false,
             "note": "",
-            "dishes": []
+            "dishes": [
+              {
+                "recipe": "christina-contis-pasta-caprese",
+                "leftovers": true,
+                "cookDate": null,
+                "drafted": true,
+                "locked": false,
+                "variant": null,
+                "reason": "Leftovers from a dinner this week"
+              }
+            ]
           },
           "dinner": {
             "recipe": null,
@@ -5014,10 +5004,16 @@
       "carryInPool": {},
       "lunchWarnings": [
         {
-          "day": 5,
+          "day": 2,
           "kind": "uncovered",
           "have": 0,
-          "need": 1
+          "need": 2
+        },
+        {
+          "day": 3,
+          "kind": "uncovered",
+          "have": 0,
+          "need": 2
         }
       ]
     }
