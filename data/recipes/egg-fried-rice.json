@@ -1,0 +1,115 @@
+{
+  "id": "egg-fried-rice",
+  "title": "Egg Fried Rice",
+  "kosher_status": "pareve",
+  "kosher_for_passover": false,
+  "categories": [
+    "side"
+  ],
+  "tags": [
+    "shabbat",
+    "vegetarian",
+    "eggs",
+    "make-ahead"
+  ],
+  "prep_minutes": 15,
+  "cook_minutes": 25,
+  "servings": 8,
+  "leftover_friendly": true,
+  "leftover_note": "",
+  "banner_image": "assets/images/egg-fried-rice.jpg",
+  "photo_generated": true,
+  "ingredients": [
+    {
+      "section": "",
+      "items": [
+        {
+          "qty": "3",
+          "unit": "cup",
+          "item": "rice",
+          "prep": "dry measure; cook ahead, day-old rice is better"
+        },
+        {
+          "qty": "4",
+          "unit": null,
+          "item": "eggs"
+        },
+        {
+          "qty": "3",
+          "unit": null,
+          "item": "carrots",
+          "prep": "diced"
+        },
+        {
+          "qty": "1/2",
+          "unit": null,
+          "item": "onion",
+          "prep": "diced"
+        },
+        {
+          "qty": "3",
+          "unit": "tbsp",
+          "item": "avocado oil",
+          "prep": "estimated, divided, for frying"
+        },
+        {
+          "qty": "1/4",
+          "unit": "cup",
+          "item": "soy sauce",
+          "prep": "estimated"
+        },
+        {
+          "qty": "2",
+          "unit": "tbsp",
+          "item": "rice vinegar",
+          "prep": "estimated"
+        },
+        {
+          "qty": "2",
+          "unit": "tbsp",
+          "item": "sesame oil",
+          "prep": "estimated"
+        },
+        {
+          "qty": "1 1/2",
+          "unit": "tsp",
+          "item": "salt",
+          "prep": "estimated"
+        },
+        {
+          "qty": "1",
+          "unit": "tsp",
+          "item": "turmeric",
+          "prep": "estimated"
+        }
+      ]
+    }
+  ],
+  "instructions": [
+    "Cook the rice ahead of time; day-old rice works best.",
+    "Heat avocado oil in a large pan or wok. Scramble the eggs, then remove them and set aside.",
+    "Add more avocado oil if needed. Cook the diced carrots and onion until softened, then remove and set aside.",
+    "Fry the rice in 3 batches so it crisps instead of steaming, seasoning each batch as it fries with the soy sauce, rice vinegar, sesame oil, salt, and turmeric.",
+    "Return the eggs, carrots, and onion to the pan and toss everything together until hot and evenly mixed."
+  ],
+  "pairings": [],
+  "tips": [],
+  "notes": "Made by Yidi for the Moskowitz family, Shabbat Dec 19, 2026. Seasoning amounts (avocado oil, soy sauce, rice vinegar, sesame oil, salt, and turmeric) are estimated at Yidi's direction.",
+  "source": "Yidi",
+  "tags_need_review": false,
+  "pdf": "pdfs/egg-fried-rice.pdf",
+  "needs_kosher_review": false,
+  "kosher_review_notes": "",
+  "pdf_stale": false,
+  "history": [
+    {
+      "ts": "2026-12-20T15:20:18.022238Z",
+      "actor": "sous-chef",
+      "action": "intake",
+      "changes": [
+        "Created recipe"
+      ],
+      "reasoning": "Intake of Yidi's Egg Fried Rice text submission (Dec 20, 2026). Seasoning amounts estimated at his direction and marked estimated. Pareve. Banner photo AI-generated (no submitted photo)."
+    }
+  ]
+}
