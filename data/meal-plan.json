@@ -4997,9 +4997,16 @@
           "lunch": {
             "recipe": null,
             "custom": null,
-            "skipped": true,
-            "note": "Eat out",
-            "dishes": []
+            "skipped": false,
+            "note": "",
+            "dishes": [
+              {
+                "recipe": "caramel-chewy-pie",
+                "drafted": false,
+                "reason": null,
+                "locked": false
+              }
+            ]
           },
           "dinner": {
             "recipe": null,
