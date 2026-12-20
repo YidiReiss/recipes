@@ -5170,6 +5170,20 @@
           "at": 1797793608666,
           "qty": 0.5,
           "unit": "(17.2 oz) package"
+        },
+        {
+          "key": "red or pink salmon|(16 oz) can",
+          "session": "smxw7ovrm1pk2rd",
+          "at": 1797793616314,
+          "qty": 1,
+          "unit": "(16 oz) can"
+        },
+        {
+          "key": "ground beef|lb",
+          "session": "smxw7ovrm1pk2rd",
+          "at": 1797793618226,
+          "qty": 1,
+          "unit": "lb"
         }
       ],
       "draftChips": {
