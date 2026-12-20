@@ -1,0 +1,144 @@
+{
+  "id": "capons-with-mushroom-stuffing",
+  "title": "Capons with Mushroom Stuffing",
+  "kosher_status": "meat",
+  "kosher_for_passover": false,
+  "categories": [
+    "main",
+    "chicken"
+  ],
+  "tags": [
+    "shabbat",
+    "comfort"
+  ],
+  "prep_minutes": 25,
+  "cook_minutes": 105,
+  "servings": "4",
+  "leftover_friendly": true,
+  "leftover_note": "",
+  "needs_side": false,
+  "banner_image": "assets/images/capons-with-mushroom-stuffing.jpg",
+  "photo_generated": false,
+  "ingredients": [
+    {
+      "section": "",
+      "items": [
+        {
+          "qty": "1",
+          "unit": "cup",
+          "item": "white rice",
+          "prep": "uncooked"
+        },
+        {
+          "qty": "2",
+          "unit": "tbsp",
+          "item": "oil"
+        },
+        {
+          "qty": "1",
+          "unit": null,
+          "item": "onion",
+          "prep": "chopped"
+        },
+        {
+          "qty": "8",
+          "unit": "oz",
+          "item": "fresh mushrooms",
+          "prep": "diced"
+        },
+        {
+          "qty": "1/2",
+          "unit": null,
+          "item": "red pepper",
+          "prep": "diced"
+        },
+        {
+          "qty": "",
+          "unit": null,
+          "item": "salt and pepper",
+          "prep": "to taste",
+          "optional": true
+        },
+        {
+          "qty": "1",
+          "unit": null,
+          "item": "egg"
+        },
+        {
+          "qty": "4",
+          "unit": null,
+          "item": "chicken capons (dark, boneless chicken thighs with the skin intact)"
+        }
+      ]
+    },
+    {
+      "section": "Glaze",
+      "items": [
+        {
+          "qty": "1",
+          "unit": "cup",
+          "item": "hot and spicy duck sauce"
+        },
+        {
+          "qty": "1/4",
+          "unit": "cup",
+          "item": "apricot jam"
+        },
+        {
+          "qty": "3",
+          "unit": "tbsp",
+          "item": "brown sugar"
+        },
+        {
+          "qty": "1",
+          "unit": "tbsp",
+          "item": "lemon juice"
+        },
+        {
+          "qty": "1/2",
+          "unit": "tsp",
+          "item": "garlic powder"
+        }
+      ]
+    }
+  ],
+  "instructions": [
+    "Preheat oven to 400°F.",
+    "Heat oil in a sauté pan over medium heat. Add onions and sauté until translucent, about 5 to 7 minutes. Add mushrooms and pepper and continue to sauté until all vegetables are soft, about 15 minutes. Add raw rice to the pan and stir to combine. Remove from heat. Season with salt and pepper to taste. Stir in egg.",
+    "Stuff the capons with the vegetable-rice mixture and place in a baking pan.",
+    "In a small bowl, combine duck sauce, jam, brown sugar, lemon juice, and garlic powder. Pour over chicken. Cover and bake for 1½ hours. Check chicken during baking to make sure that the liquid hasn't dried up. Uncover during the last 15 minutes."
+  ],
+  "pairings": [],
+  "tips": [
+    {
+      "title": "Placement",
+      "text": "Be sure to place the capons tightly against each other, seam side down, so they don't open."
+    },
+    {
+      "title": "What are capons?",
+      "text": "Sometimes, people get confused about which part of the chicken they should buy when making stuffed capons. Capons, as referred to here, are dark, boneless chicken thighs with the skin intact."
+    },
+    {
+      "title": "Health note",
+      "text": "In today's day and age, most people—if tested—would be found vitamin D deficient to some degree. Vitamin D is a vitamin we absorb through sunrays, and the deficiency is very common for those of us not directly exposed to adequate sunlight. Therefore, we have to get our vitamin D from the foods we eat. Mushrooms are actually the only produce that contain this essential vitamin."
+    }
+  ],
+  "notes": "Bored of typical chicken recipes? Gear up for something new! The tender meat of the chicken capon together with this spicy stuffing is a main dish that will create wonderful memories for special occasions.",
+  "source": "Cookbook, p. 157 (Meat & Poultry)",
+  "tags_need_review": false,
+  "pdf": "pdfs/capons-with-mushroom-stuffing.pdf",
+  "needs_kosher_review": false,
+  "kosher_review_notes": "",
+  "pdf_stale": false,
+  "history": [
+    {
+      "ts": "2026-12-20T18:54:22.895703Z",
+      "actor": "sous-chef",
+      "action": "intake",
+      "changes": [
+        "Created recipe"
+      ],
+      "reasoning": "Intake of cookbook photo submission (Dec 20, 2026), p. 157. Meat. Banner cropped from the submitted photo's dish picture."
+    }
+  ]
+}
