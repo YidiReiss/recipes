@@ -101,10 +101,10 @@
       "title": "Buffalo sauce"
     }
   ],
-  "title": "No-Fry Hot Poppers",
+  "title": "No-Fry Chicken Hot Poppers",
   "needs_kosher_review": false,
   "kosher_review_notes": "",
-  "pdf_stale": false,
+  "pdf_stale": true,
   "history": [
     {
       "ts": "2026-10-18T07:16:28.087Z",
@@ -118,6 +118,30 @@
         }
       ],
       "reasoning": "Backfill: prep was 0 (unset); estimated prep 25 min (base 5 + cube 1.5 lb chicken + breading assembly + sauce) per Sous Chef estimation rules. Servings 6 and cook 15 kept."
+    },
+    {
+      "ts": "2026-12-20T17:56:38.813Z",
+      "actor": "site-editor (Yidi)",
+      "action": "edit",
+      "changes": [
+        {
+          "field": "title",
+          "from": "No-Fry Hot Poppers",
+          "to": "No-Fry Chicken Hot Poppers"
+        },
+        {
+          "field": "pdf_stale",
+          "from": false,
+          "to": true
+        },
+        {
+          "field": "needs_side",
+          "from": null,
+          "to": false
+        }
+      ],
+      "reasoning": null
     }
-  ]
+  ],
+  "needs_side": false
 }
