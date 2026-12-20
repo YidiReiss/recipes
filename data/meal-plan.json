@@ -4903,6 +4903,14 @@
                 "locked": false,
                 "variant": null,
                 "reason": "Leftovers from a dinner this week"
+              },
+              {
+                "recipe": "potato-latkes",
+                "leftovers": false,
+                "cookDate": "2026-12-22",
+                "drafted": false,
+                "reason": null,
+                "locked": true
               }
             ]
           },
