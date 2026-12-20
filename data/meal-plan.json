@@ -5054,8 +5054,9 @@
           "id": "mmxw8pmoq",
           "text": "Burritoa",
           "have": false,
-          "updatedAt": 1797794977562,
-          "updatedBy": "smxw7ovrm1pk2rd"
+          "updatedAt": 1797794986806,
+          "updatedBy": "smxw7ovrm1pk2rd",
+          "deleted": true
         }
       ],
       "haveGenerated": [
