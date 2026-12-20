@@ -5035,7 +5035,15 @@
           }
         }
       ],
-      "manualItems": [],
+      "manualItems": [
+        {
+          "id": "mmxw7yuus",
+          "text": "Soy Sauce",
+          "have": false,
+          "updatedAt": 1797793728436,
+          "updatedBy": "smxw7ovrm1pk2rd"
+        }
+      ],
       "haveGenerated": [
         {
           "key": "panko or cornflake crumb|cup",
