@@ -5330,6 +5330,13 @@
           "at": 1797797355528,
           "qty": 1,
           "unit": "lb"
+        },
+        {
+          "key": "hot sauce (such as frank's)|cup",
+          "session": "smxw9gjj14ayucf",
+          "at": 1797797359249,
+          "qty": 0.33,
+          "unit": "cup"
         }
       ],
       "draftChips": {
