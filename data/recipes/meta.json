@@ -3172,5 +3172,56 @@
     "pdf_stale": false,
     "search_text": "rice eggs carrots onion avocado oil soy sauce rice vinegar sesame oil salt turmeric Made by Yidi for the Moskowitz family, Shabbat Dec 19, 2026. Seasoning amounts (avocado oil, soy sauce, rice vinegar, sesame oil, salt, and turmeric) are estimated at Yidi's direction.",
     "ingredients_text": "rice eggs carrots onion avocado oil soy sauce rice vinegar sesame oil salt turmeric"
+  },
+  {
+    "id": "potato-latkes",
+    "title": "Potato Latkes",
+    "banner_image": "assets/images/potato-latkes.jpg",
+    "kosher_status": "pareve",
+    "kosher_for_passover": false,
+    "categories": [
+      "side",
+      "appetizer"
+    ],
+    "tags": [
+      "crispy",
+      "comfort",
+      "vegetarian"
+    ],
+    "prep_minutes": 30,
+    "cook_minutes": 30,
+    "servings": "8",
+    "leftover_friendly": false,
+    "needs_side": false,
+    "tags_need_review": false,
+    "photo_generated": true,
+    "pdf_stale": false,
+    "search_text": "Idaho potatoes (about 4.5-5 lb total) onions large eggs baking powder Diamond Crystal kosher salt (or 2 tsp Morton kosher salt or 1 1/2 tsp fine table salt) black pepper garlic powder refined avocado oil (pale yellow, high smoke point) or canola oil peeled 2-inch chunk of raw carrot",
+    "ingredients_text": "Idaho potatoes (about 4.5-5 lb total) onions large eggs baking powder Diamond Crystal kosher salt (or 2 tsp Morton kosher salt or 1 1/2 tsp fine table salt) black pepper garlic powder refined avocado oil (pale yellow, high smoke point) or canola oil peeled 2-inch chunk of raw carrot"
+  },
+  {
+    "id": "capons-with-mushroom-stuffing",
+    "title": "Capons with Mushroom Stuffing",
+    "banner_image": "assets/images/capons-with-mushroom-stuffing.jpg",
+    "kosher_status": "meat",
+    "kosher_for_passover": false,
+    "categories": [
+      "main",
+      "chicken"
+    ],
+    "tags": [
+      "shabbat",
+      "comfort"
+    ],
+    "prep_minutes": 25,
+    "cook_minutes": 105,
+    "servings": "4",
+    "leftover_friendly": true,
+    "needs_side": false,
+    "tags_need_review": false,
+    "photo_generated": false,
+    "pdf_stale": false,
+    "search_text": "white rice oil onion fresh mushrooms red pepper salt and pepper egg chicken capons (dark, boneless chicken thighs with the skin intact) hot and spicy duck sauce apricot jam brown sugar lemon juice garlic powder Bored of typical chicken recipes? Gear up for something new! The tender meat of the chicken capon together with this spicy stuffing is a main dish that will create wonderful memories for special occasions.",
+    "ingredients_text": "white rice oil onion fresh mushrooms red pepper salt and pepper egg chicken capons (dark, boneless chicken thighs with the skin intact) hot and spicy duck sauce apricot jam brown sugar lemon juice garlic powder"
   }
 ]
