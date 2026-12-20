@@ -5046,9 +5046,14 @@
         {
           "id": "mmxw7z56o",
           "text": "Abes Parvelicious ice cream",
-          "have": false,
-          "updatedAt": 1797793741824,
-          "updatedBy": "smxw7ovrm1pk2rd"
+          "have": true,
+          "updatedAt": 1797797001726,
+          "updatedBy": "smxw9gjj14ayucf",
+          "haveSession": "smxw9gjj14ayucf",
+          "haveAt": 1797797001726,
+          "haveSessions": [
+            "smxw9gjj14ayucf"
+          ]
         },
         {
           "id": "mmxw8pmoq",
