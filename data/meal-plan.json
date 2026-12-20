@@ -5085,6 +5085,13 @@
           "at": 1797793357974,
           "qty": 0.5,
           "unit": "cup"
+        },
+        {
+          "key": "chopped fresh dill or 1 tsp dried dill|tbsp",
+          "session": "smxw7ovrm1pk2rd",
+          "at": 1797793372574,
+          "qty": 1,
+          "unit": "tbsp"
         }
       ],
       "draftChips": {
