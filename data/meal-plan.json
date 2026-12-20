@@ -5285,6 +5285,13 @@
           "at": 1797796532416,
           "qty": 8,
           "unit": "oz"
+        },
+        {
+          "key": "garlic|clove",
+          "session": "smxw9gjj14ayucf",
+          "at": 1797796544647,
+          "qty": 5,
+          "unit": "clove"
         }
       ],
       "draftChips": {
