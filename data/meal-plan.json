@@ -5205,6 +5205,13 @@
           "at": 1797793631310,
           "qty": 1,
           "unit": "8-oz"
+        },
+        {
+          "key": "peeled 2-inch chunk of raw carrot|",
+          "session": "smxw7ovrm1pk2rd",
+          "at": 1797793643934,
+          "qty": 1,
+          "unit": ""
         }
       ],
       "draftChips": {
@@ -5215,7 +5222,13 @@
         ],
         "useUp": []
       },
-      "optionalPromoted": [],
+      "optionalPromoted": [
+        {
+          "key": "peeled 2-inch chunk of raw carrot|",
+          "promotedAt": null,
+          "removedAt": 1797793643935
+        }
+      ],
       "carryInPool": {},
       "lunchWarnings": []
     }
