@@ -5002,6 +5002,8 @@
             "dishes": [
               {
                 "recipe": "caramel-chewy-pie",
+                "leftovers": false,
+                "cookDate": "2026-12-24",
                 "drafted": false,
                 "reason": null,
                 "locked": false
