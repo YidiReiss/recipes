@@ -5036,7 +5036,15 @@
         }
       ],
       "manualItems": [],
-      "haveGenerated": [],
+      "haveGenerated": [
+        {
+          "key": "panko or cornflake crumb|cup",
+          "session": "smxw7ovrm1pk2rd",
+          "at": 1797793263059,
+          "qty": 1.5,
+          "unit": "cup"
+        }
+      ],
       "draftChips": {
         "hostingFri": false,
         "hostingSat": false,
