@@ -4977,6 +4977,10 @@
             ]
           },
           "dinner": {
+            "recipe": null,
+            "custom": null,
+            "skipped": false,
+            "note": "",
             "dishes": [
               {
                 "recipe": "barley-mushroom-soup",
@@ -4985,10 +4989,16 @@
                 "drafted": false,
                 "reason": null,
                 "locked": true
+              },
+              {
+                "recipe": "capons-with-mushroom-stuffing",
+                "leftovers": false,
+                "cookDate": null,
+                "drafted": false,
+                "reason": null,
+                "locked": true
               }
-            ],
-            "skipped": false,
-            "note": ""
+            ]
           }
         },
         {
