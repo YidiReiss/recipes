@@ -192,7 +192,7 @@
     "lots": [
       {
         "lotId": "rcpt-2026-11-15-df799n9wbm",
-        "qty": 0.86,
+        "qty": 0,
         "unit": "lb",
         "addedAt": "2026-11-15",
         "receiptDate": "2026-11-15",
@@ -206,6 +206,13 @@
             "qtyAfter": 0.86,
             "kind": "cooked",
             "dish": "Margherita Pizza"
+          },
+          {
+            "at": "2026-12-20",
+            "delta": -0.86,
+            "qtyAfter": 0,
+            "kind": "cooked",
+            "dish": "Burritos"
           }
         ],
         "boughtName": "Tomato Stem",
@@ -285,12 +292,37 @@
         "openedAt": "2026-11-20",
         "expiresAt": null,
         "status": "good"
+      },
+      {
+        "lotId": "rcpt-2026-12-07-1evurr41yq",
+        "qty": 1.06,
+        "unit": "lb",
+        "addedAt": "2026-12-07",
+        "receiptDate": "2026-12-07",
+        "storage": "pantry",
+        "source": "receipt",
+        "unconfirmed": false,
+        "history": [
+          {
+            "at": "2026-12-20",
+            "delta": -0.14,
+            "qtyAfter": 1.06,
+            "kind": "cooked",
+            "dish": "Burritos"
+          }
+        ],
+        "boughtName": "Tomato Stem",
+        "category": "tomatoes",
+        "openedAt": "2026-12-20",
+        "expiresAt": null,
+        "status": "good"
       }
     ],
     "consumedReceiptLots": [
-      "rcpt-2026-11-01-1menk3sh34"
+      "rcpt-2026-11-01-1menk3sh34",
+      "rcpt-2026-11-15-df799n9wbm"
     ],
-    "updatedAt": 1795747852697
+    "updatedAt": 1797821526401
   },
   "garlic loose": {
     "base": "garlic loose",
@@ -515,6 +547,21 @@
         "category": "apples",
         "expiresAt": "2026-12-06",
         "status": "expired"
+      },
+      {
+        "lotId": "rcpt-2026-12-07-863d8s1ryf",
+        "qty": 1.58,
+        "unit": "lb",
+        "addedAt": "2026-12-07",
+        "receiptDate": "2026-12-07",
+        "storage": "pantry",
+        "source": "receipt",
+        "unconfirmed": false,
+        "history": [],
+        "boughtName": "Apple Granny Smith Large",
+        "category": "apples",
+        "expiresAt": "2026-12-28",
+        "status": "good"
       }
     ],
     "consumedReceiptLots": [],
@@ -1159,14 +1206,22 @@
       },
       {
         "lotId": "rcpt-2026-11-08-1faz0p8l9v",
-        "qty": 1,
+        "qty": 0,
         "unit": "ea",
         "addedAt": "2026-11-08",
         "receiptDate": "2026-11-08",
         "storage": "pantry",
         "source": "receipt",
         "unconfirmed": false,
-        "history": [],
+        "history": [
+          {
+            "at": "2026-12-20",
+            "delta": -1,
+            "qtyAfter": 0,
+            "kind": "cooked",
+            "dish": "Burritos"
+          }
+        ],
         "boughtName": "Black Beans",
         "category": "black beans",
         "expiresAt": "2028-11-07",
@@ -1174,9 +1229,10 @@
       }
     ],
     "consumedReceiptLots": [
-      "rcpt-2026-11-08-capabo1j2j"
+      "rcpt-2026-11-08-capabo1j2j",
+      "rcpt-2026-11-08-1faz0p8l9v"
     ],
-    "updatedAt": 1795186305786
+    "updatedAt": 1797821526378
   },
   "hearts of palm": {
     "base": "hearts of palm",
@@ -1350,6 +1406,22 @@
         "category": "romaine lettuce",
         "packSize": "3 ct",
         "expiresAt": "2026-10-06",
+        "status": "expired"
+      },
+      {
+        "lotId": "rcpt-2026-12-07-16ua3ec1i2",
+        "qty": 1,
+        "unit": "3 ct",
+        "addedAt": "2026-12-07",
+        "receiptDate": "2026-12-07",
+        "storage": "fridge",
+        "source": "receipt",
+        "unconfirmed": false,
+        "history": [],
+        "boughtName": "Romaine Hearts",
+        "category": "lettuce",
+        "packSize": "3 ct",
+        "expiresAt": "2026-12-14",
         "status": "expired"
       }
     ],
@@ -1861,6 +1933,21 @@
         "boughtName": "Cucumber Persian",
         "category": "cucumbers",
         "expiresAt": "2026-11-05",
+        "status": "expired"
+      },
+      {
+        "lotId": "rcpt-2026-12-07-1px6nct2x3",
+        "qty": 1.13,
+        "unit": "lb",
+        "addedAt": "2026-12-07",
+        "receiptDate": "2026-12-07",
+        "storage": "fridge",
+        "source": "receipt",
+        "unconfirmed": false,
+        "history": [],
+        "boughtName": "Cucumber Persian",
+        "category": "cucumbers",
+        "expiresAt": "2026-12-11",
         "status": "expired"
       }
     ],
@@ -2631,5 +2718,882 @@
     "consumedReceiptLots": [
       "rcpt-2026-09-29-12o5lql1wj"
     ]
+  },
+  "potato bag idaho russet": {
+    "base": "potato bag idaho russet",
+    "displayName": "Potato Bag Idaho/Russet",
+    "unit": "5 lb",
+    "lots": [
+      {
+        "lotId": "rcpt-2026-12-07-h0agnd1gvd",
+        "qty": 1,
+        "unit": "5 lb",
+        "addedAt": "2026-12-07",
+        "receiptDate": "2026-12-07",
+        "storage": "pantry",
+        "source": "receipt",
+        "unconfirmed": false,
+        "history": [],
+        "boughtName": "Potato Bag Idaho/Russet",
+        "category": "potatoes",
+        "packSize": "5 lb",
+        "expiresAt": "2026-12-21",
+        "status": "good"
+      }
+    ],
+    "consumedReceiptLots": [],
+    "updatedAt": 1797793194748
+  },
+  "squash green": {
+    "base": "squash green",
+    "displayName": "Squash Green",
+    "unit": "lb",
+    "lots": [
+      {
+        "lotId": "rcpt-2026-12-07-tjiwdm1x5x",
+        "qty": 0.73,
+        "unit": "lb",
+        "addedAt": "2026-12-07",
+        "receiptDate": "2026-12-07",
+        "storage": "pantry",
+        "source": "receipt",
+        "unconfirmed": false,
+        "history": [],
+        "boughtName": "Squash Green",
+        "category": "squash",
+        "expiresAt": null,
+        "status": "good"
+      }
+    ],
+    "consumedReceiptLots": [],
+    "updatedAt": 1797793194749
+  },
+  "onion spanish": {
+    "base": "onion spanish",
+    "displayName": "Onion Spanish",
+    "unit": "lb",
+    "lots": [
+      {
+        "lotId": "rcpt-2026-12-07-6t5z7u1jzn",
+        "qty": 2.38,
+        "unit": "lb",
+        "addedAt": "2026-12-07",
+        "receiptDate": "2026-12-07",
+        "storage": "pantry",
+        "source": "receipt",
+        "unconfirmed": false,
+        "history": [],
+        "boughtName": "Onion Spanish",
+        "category": "onions",
+        "expiresAt": "2027-01-06",
+        "status": "good"
+      }
+    ],
+    "consumedReceiptLots": [],
+    "updatedAt": 1797793194750
+  },
+  "chicken combo drums thigh": {
+    "base": "chicken combo drums thigh",
+    "displayName": "Chicken Combo - Drums & Thighs",
+    "unit": "lb",
+    "lots": [
+      {
+        "lotId": "rcpt-2026-12-07-5ofc89wzfs",
+        "qty": null,
+        "unit": "lb",
+        "addedAt": "2026-12-07",
+        "receiptDate": "2026-12-07",
+        "storage": "freezer",
+        "source": "receipt",
+        "unconfirmed": true,
+        "history": [],
+        "boughtName": "Chicken Combo - Drums & Thighs",
+        "category": "meat",
+        "expiresAt": "2027-09-03",
+        "qualityOnly": true,
+        "status": "good"
+      }
+    ],
+    "consumedReceiptLots": [],
+    "updatedAt": 1797793194750
+  },
+  "rack ribs of lamb": {
+    "base": "rack ribs of lamb",
+    "displayName": "Rack Ribs of Lamb",
+    "unit": "lb",
+    "lots": [
+      {
+        "lotId": "rcpt-2026-12-07-6pjx5a1ugb",
+        "qty": null,
+        "unit": "lb",
+        "addedAt": "2026-12-07",
+        "receiptDate": "2026-12-07",
+        "storage": "freezer",
+        "source": "receipt",
+        "unconfirmed": true,
+        "history": [],
+        "boughtName": "Rack Ribs of Lamb",
+        "category": "meat",
+        "expiresAt": "2027-04-06",
+        "qualityOnly": true,
+        "status": "good"
+      }
+    ],
+    "consumedReceiptLots": [],
+    "updatedAt": 1797793194751
+  },
+  "tuscanini crackers parchment oregano": {
+    "base": "tuscanini crackers parchment oregano",
+    "displayName": "Crackers Parchment Oregano",
+    "unit": "2.64 oz",
+    "lots": [
+      {
+        "lotId": "rcpt-2026-12-07-1uqa3381cx",
+        "qty": 1,
+        "unit": "2.64 oz",
+        "addedAt": "2026-12-07",
+        "receiptDate": "2026-12-07",
+        "storage": "fridge",
+        "source": "receipt",
+        "unconfirmed": false,
+        "history": [],
+        "boughtName": "Crackers Parchment Oregano",
+        "category": "crackers",
+        "packSize": "2.64 oz",
+        "expiresAt": "2026-12-14",
+        "status": "expired"
+      }
+    ],
+    "consumedReceiptLots": [],
+    "updatedAt": 1797793194751
+  },
+  "carmit wafers chocolate with cream": {
+    "base": "carmit wafers chocolate with cream",
+    "displayName": "Wafers Chocolate with Cream",
+    "unit": "6.3 oz",
+    "lots": [
+      {
+        "lotId": "rcpt-2026-12-07-12l84cyvmf",
+        "qty": 1,
+        "unit": "6.3 oz",
+        "addedAt": "2026-12-07",
+        "receiptDate": "2026-12-07",
+        "storage": "pantry",
+        "source": "receipt",
+        "unconfirmed": false,
+        "history": [],
+        "boughtName": "Wafers Chocolate with Cream",
+        "category": "wafers",
+        "packSize": "6.3 oz",
+        "expiresAt": null,
+        "status": "good"
+      }
+    ],
+    "consumedReceiptLots": [],
+    "updatedAt": 1797793194752
+  },
+  "ronzoni lasagna curly #80": {
+    "base": "ronzoni lasagna curly #80",
+    "displayName": "Lasagna Curly #80",
+    "unit": "16 oz",
+    "lots": [
+      {
+        "lotId": "rcpt-2026-12-07-ec431p1yxn",
+        "qty": 1,
+        "unit": "16 oz",
+        "addedAt": "2026-12-07",
+        "receiptDate": "2026-12-07",
+        "storage": "pantry",
+        "source": "receipt",
+        "unconfirmed": false,
+        "history": [],
+        "boughtName": "Lasagna Curly #80",
+        "category": "pasta",
+        "packSize": "16 oz",
+        "expiresAt": null,
+        "status": "good"
+      }
+    ],
+    "consumedReceiptLots": [],
+    "updatedAt": 1797793194752
+  },
+  "ronzoni spaghetti #8": {
+    "base": "ronzoni spaghetti #8",
+    "displayName": "Spaghetti #8",
+    "unit": "ea",
+    "lots": [
+      {
+        "lotId": "rcpt-2026-12-07-1rtqk5l75h",
+        "qty": 2,
+        "unit": "ea",
+        "addedAt": "2026-12-07",
+        "receiptDate": "2026-12-07",
+        "storage": "pantry",
+        "source": "receipt",
+        "unconfirmed": false,
+        "history": [],
+        "boughtName": "Spaghetti #8",
+        "category": "pasta",
+        "expiresAt": "2028-12-06",
+        "status": "good"
+      }
+    ],
+    "consumedReceiptLots": [],
+    "updatedAt": 1797793194753
+  },
+  "bowl b pasta sauce roasted garlic": {
+    "base": "bowl b pasta sauce roasted garlic",
+    "displayName": "Pasta Sauce Roasted Garlic",
+    "unit": "24 oz",
+    "lots": [
+      {
+        "lotId": "rcpt-2026-12-07-1gvrika1c3",
+        "qty": 1,
+        "unit": "24 oz",
+        "addedAt": "2026-12-07",
+        "receiptDate": "2026-12-07",
+        "storage": "pantry",
+        "source": "receipt",
+        "unconfirmed": false,
+        "history": [],
+        "boughtName": "Pasta Sauce Roasted Garlic",
+        "category": "pasta sauce",
+        "packSize": "24 oz",
+        "expiresAt": "2028-05-30",
+        "status": "good"
+      }
+    ],
+    "consumedReceiptLots": [],
+    "updatedAt": 1797793194753
+  },
+  "bowl b pasta sauce tomato basil": {
+    "base": "bowl b pasta sauce tomato basil",
+    "displayName": "Pasta Sauce Tomato Basil",
+    "unit": "24 oz",
+    "lots": [
+      {
+        "lotId": "rcpt-2026-12-07-ak8god1xk7",
+        "qty": 1,
+        "unit": "24 oz",
+        "addedAt": "2026-12-07",
+        "receiptDate": "2026-12-07",
+        "storage": "pantry",
+        "source": "receipt",
+        "unconfirmed": false,
+        "history": [],
+        "boughtName": "Pasta Sauce Tomato Basil",
+        "category": "pasta sauce",
+        "packSize": "24 oz",
+        "expiresAt": "2028-05-30",
+        "status": "good"
+      }
+    ],
+    "consumedReceiptLots": [],
+    "updatedAt": 1797793194754
+  },
+  "galil 100% pure avocado oil": {
+    "base": "galil 100% pure avocado oil",
+    "displayName": "100% Pure Avocado Oil",
+    "unit": "1 L",
+    "lots": [
+      {
+        "lotId": "rcpt-2026-12-07-1ypjuk6zvq",
+        "qty": 1,
+        "unit": "1 L",
+        "addedAt": "2026-12-07",
+        "receiptDate": "2026-12-07",
+        "storage": "pantry",
+        "source": "receipt",
+        "unconfirmed": false,
+        "history": [],
+        "boughtName": "100% Pure Avocado Oil",
+        "category": "avocado oil",
+        "packSize": "1 L",
+        "expiresAt": null,
+        "status": "good"
+      }
+    ],
+    "consumedReceiptLots": [],
+    "updatedAt": 1797793194754
+  },
+  "kedem grape juice light concord": {
+    "base": "kedem grape juice light concord",
+    "displayName": "Grape Juice Light Concord",
+    "unit": "64 oz",
+    "lots": [
+      {
+        "lotId": "rcpt-2026-12-07-15952u7igd",
+        "qty": 1,
+        "unit": "64 oz",
+        "addedAt": "2026-12-07",
+        "receiptDate": "2026-12-07",
+        "storage": "fridge",
+        "source": "receipt",
+        "unconfirmed": false,
+        "history": [],
+        "boughtName": "Grape Juice Light Concord",
+        "category": "grape juice",
+        "packSize": "64 oz",
+        "expiresAt": "2026-12-14",
+        "status": "expired"
+      }
+    ],
+    "consumedReceiptLots": [],
+    "updatedAt": 1797793194754
+  },
+  "liebers snackers red": {
+    "base": "liebers snackers red",
+    "displayName": "Snackers (Red)",
+    "unit": "13.7 oz",
+    "lots": [
+      {
+        "lotId": "rcpt-2026-12-07-f0fq9mqaeb",
+        "qty": 1,
+        "unit": "13.7 oz",
+        "addedAt": "2026-12-07",
+        "receiptDate": "2026-12-07",
+        "storage": "pantry",
+        "source": "receipt",
+        "unconfirmed": false,
+        "history": [],
+        "boughtName": "Snackers (Red)",
+        "category": "crackers",
+        "packSize": "13.7 oz",
+        "expiresAt": null,
+        "status": "good"
+      }
+    ],
+    "consumedReceiptLots": [],
+    "updatedAt": 1797793194755
+  },
+  "osem bamba": {
+    "base": "osem bamba",
+    "displayName": "Bamba Small",
+    "unit": "1 oz",
+    "lots": [
+      {
+        "lotId": "rcpt-2026-12-07-tqbwqm16du",
+        "qty": 4,
+        "unit": "1 oz",
+        "addedAt": "2026-12-07",
+        "receiptDate": "2026-12-07",
+        "storage": "pantry",
+        "source": "receipt",
+        "unconfirmed": false,
+        "history": [],
+        "boughtName": "Bamba Small",
+        "category": "snacks",
+        "packSize": "1 oz",
+        "expiresAt": null,
+        "status": "good"
+      }
+    ],
+    "consumedReceiptLots": [],
+    "updatedAt": 1797793194755
+  },
+  "kitov corn pop": {
+    "base": "kitov corn pop",
+    "displayName": "Corn Pops",
+    "unit": "0.5 oz",
+    "lots": [
+      {
+        "lotId": "rcpt-2026-12-07-1ojj6ibl69",
+        "qty": 2,
+        "unit": "0.5 oz",
+        "addedAt": "2026-12-07",
+        "receiptDate": "2026-12-07",
+        "storage": "fridge",
+        "source": "receipt",
+        "unconfirmed": false,
+        "history": [],
+        "boughtName": "Corn Pops",
+        "category": "snacks",
+        "packSize": "0.5 oz",
+        "expiresAt": "2026-12-08",
+        "status": "expired"
+      }
+    ],
+    "consumedReceiptLots": [],
+    "updatedAt": 1797793194756
+  },
+  "gefen oil sesame": {
+    "base": "gefen oil sesame",
+    "displayName": "Oil Sesame",
+    "unit": "10 oz",
+    "lots": [
+      {
+        "lotId": "rcpt-2026-12-07-yk2y5v1s5v",
+        "qty": 1,
+        "unit": "10 oz",
+        "addedAt": "2026-12-07",
+        "receiptDate": "2026-12-07",
+        "storage": "pantry",
+        "source": "receipt",
+        "unconfirmed": false,
+        "history": [],
+        "boughtName": "Oil Sesame",
+        "category": "sesame oil",
+        "packSize": "10 oz",
+        "expiresAt": "2027-06-05",
+        "status": "good"
+      }
+    ],
+    "consumedReceiptLots": [],
+    "updatedAt": 1797793194756
+  },
+  "mccain fries crinkle cut": {
+    "base": "mccain fries crinkle cut",
+    "displayName": "Fries Crinkle Cut",
+    "unit": "32 oz",
+    "lots": [
+      {
+        "lotId": "rcpt-2026-12-07-eovbknhp9a",
+        "qty": 1,
+        "unit": "32 oz",
+        "addedAt": "2026-12-07",
+        "receiptDate": "2026-12-07",
+        "storage": "pantry",
+        "source": "receipt",
+        "unconfirmed": false,
+        "history": [],
+        "boughtName": "Fries Crinkle Cut",
+        "category": "frozen fries",
+        "packSize": "32 oz",
+        "expiresAt": null,
+        "status": "good"
+      }
+    ],
+    "consumedReceiptLots": [],
+    "updatedAt": 1797793194756
+  },
+  "mothers broccoli floret": {
+    "base": "mothers broccoli floret",
+    "displayName": "Broccoli Florets",
+    "unit": "24 oz",
+    "lots": [
+      {
+        "lotId": "rcpt-2026-12-07-1igc9rh1xz",
+        "qty": 1,
+        "unit": "24 oz",
+        "addedAt": "2026-12-07",
+        "receiptDate": "2026-12-07",
+        "storage": "fridge",
+        "source": "receipt",
+        "unconfirmed": false,
+        "history": [],
+        "boughtName": "Broccoli Florets",
+        "category": "frozen vegetables",
+        "packSize": "24 oz",
+        "expiresAt": "2026-12-10",
+        "status": "expired"
+      }
+    ],
+    "consumedReceiptLots": [],
+    "updatedAt": 1797793194756
+  },
+  "mothers cauliflower floret": {
+    "base": "mothers cauliflower floret",
+    "displayName": "Cauliflower Florets",
+    "unit": "24 oz",
+    "lots": [
+      {
+        "lotId": "rcpt-2026-12-07-1dfwf07nht",
+        "qty": 1,
+        "unit": "24 oz",
+        "addedAt": "2026-12-07",
+        "receiptDate": "2026-12-07",
+        "storage": "fridge",
+        "source": "receipt",
+        "unconfirmed": false,
+        "history": [],
+        "boughtName": "Cauliflower Florets",
+        "category": "frozen vegetables",
+        "packSize": "24 oz",
+        "expiresAt": "2026-12-10",
+        "status": "expired"
+      }
+    ],
+    "consumedReceiptLots": [],
+    "updatedAt": 1797793194757
+  },
+  "mill road 1% l f milk": {
+    "base": "mill road 1% l f milk",
+    "displayName": "1% L/F Milk",
+    "unit": "64 oz",
+    "lots": [
+      {
+        "lotId": "rcpt-2026-12-07-ncauf51meh",
+        "qty": 1,
+        "unit": "64 oz",
+        "addedAt": "2026-12-07",
+        "receiptDate": "2026-12-07",
+        "storage": "fridge",
+        "source": "receipt",
+        "unconfirmed": false,
+        "history": [],
+        "boughtName": "1% L/F Milk",
+        "category": "milk",
+        "packSize": "64 oz",
+        "expiresAt": "2026-12-21",
+        "status": "good"
+      }
+    ],
+    "consumedReceiptLots": [],
+    "updatedAt": 1797793194757
+  },
+  "friendship farmer cheese": {
+    "base": "friendship farmer cheese",
+    "displayName": "Farmer Cheese",
+    "unit": "7.5 oz",
+    "lots": [
+      {
+        "lotId": "rcpt-2026-12-07-1gixj3w1ks",
+        "qty": 1,
+        "unit": "7.5 oz",
+        "addedAt": "2026-12-07",
+        "receiptDate": "2026-12-07",
+        "storage": "pantry",
+        "source": "receipt",
+        "unconfirmed": false,
+        "history": [],
+        "boughtName": "Farmer Cheese",
+        "category": "cheese",
+        "packSize": "7.5 oz",
+        "expiresAt": null,
+        "status": "good"
+      }
+    ],
+    "consumedReceiptLots": [],
+    "updatedAt": 1797793194757
+  },
+  "farms creamery sour cream": {
+    "base": "farms creamery sour cream",
+    "displayName": "Sour Cream",
+    "unit": "16 oz",
+    "lots": [
+      {
+        "lotId": "rcpt-2026-12-07-w1mqodp1wd",
+        "qty": 1,
+        "unit": "16 oz",
+        "addedAt": "2026-12-07",
+        "receiptDate": "2026-12-07",
+        "storage": "fridge",
+        "source": "receipt",
+        "unconfirmed": false,
+        "history": [],
+        "boughtName": "Sour Cream",
+        "category": "sour cream",
+        "packSize": "16 oz",
+        "expiresAt": "2026-12-28",
+        "status": "good"
+      }
+    ],
+    "consumedReceiptLots": [],
+    "updatedAt": 1797793194758
+  },
+  "tropicana premium orange juice": {
+    "base": "tropicana premium orange juice",
+    "displayName": "Premium Orange Juice",
+    "unit": "46 oz",
+    "lots": [
+      {
+        "lotId": "rcpt-2026-12-07-1n0iqio13a",
+        "qty": 1,
+        "unit": "46 oz",
+        "addedAt": "2026-12-07",
+        "receiptDate": "2026-12-07",
+        "storage": "pantry",
+        "source": "receipt",
+        "unconfirmed": false,
+        "history": [],
+        "boughtName": "Premium Orange Juice",
+        "category": "orange juice",
+        "packSize": "46 oz",
+        "expiresAt": "2026-12-17",
+        "status": "expired"
+      }
+    ],
+    "consumedReceiptLots": [],
+    "updatedAt": 1797793194758
+  },
+  "starbucks iced coffee c b vanilla sweet cream": {
+    "base": "starbucks iced coffee c b vanilla sweet cream",
+    "displayName": "Iced Coffee C/B Vanilla Sweet Cream",
+    "unit": "40 oz",
+    "lots": [
+      {
+        "lotId": "rcpt-2026-12-07-k159pk1rc6",
+        "qty": 1,
+        "unit": "40 oz",
+        "addedAt": "2026-12-07",
+        "receiptDate": "2026-12-07",
+        "storage": "pantry",
+        "source": "receipt",
+        "unconfirmed": false,
+        "history": [],
+        "boughtName": "Iced Coffee C/B Vanilla Sweet Cream",
+        "category": "iced coffee",
+        "packSize": "40 oz",
+        "expiresAt": null,
+        "status": "good"
+      }
+    ],
+    "consumedReceiptLots": [],
+    "updatedAt": 1797793194759
+  },
+  "challah egg roll": {
+    "base": "challah egg roll",
+    "displayName": "Challah Egg Rolls",
+    "unit": "6 pk",
+    "lots": [
+      {
+        "lotId": "rcpt-2026-12-07-dyab3os6l0",
+        "qty": 1,
+        "unit": "6 pk",
+        "addedAt": "2026-12-07",
+        "receiptDate": "2026-12-07",
+        "storage": "pantry",
+        "source": "receipt",
+        "unconfirmed": false,
+        "history": [],
+        "boughtName": "Challah Egg Rolls",
+        "category": "bread",
+        "packSize": "6 pk",
+        "expiresAt": "2026-12-13",
+        "status": "expired"
+      }
+    ],
+    "consumedReceiptLots": [],
+    "updatedAt": 1797793194759
+  },
+  "bag_fee": {
+    "base": "bag_fee",
+    "displayName": "Bag Fee",
+    "unit": "bag",
+    "lots": [
+      {
+        "lotId": "rcpt-2026-11-19-1w7sazapvm",
+        "qty": 1,
+        "unit": "bag",
+        "addedAt": "2026-11-19",
+        "receiptDate": "2026-11-19",
+        "storage": "pantry",
+        "source": "receipt",
+        "unconfirmed": false,
+        "history": [],
+        "boughtName": "Bag Fee",
+        "category": "bag fee",
+        "packSize": "bag",
+        "expiresAt": null,
+        "status": "good"
+      }
+    ],
+    "consumedReceiptLots": [],
+    "updatedAt": 1797793194760
+  },
+  "avocado_bag_hass_medium": {
+    "base": "avocado_bag_hass_medium",
+    "displayName": "Avocado Bag Hass Medium",
+    "unit": "bag",
+    "lots": [
+      {
+        "lotId": "rcpt-2026-11-19-hkgnfm1z13",
+        "qty": 1,
+        "unit": "bag",
+        "addedAt": "2026-11-19",
+        "receiptDate": "2026-11-19",
+        "storage": "pantry",
+        "source": "receipt",
+        "unconfirmed": false,
+        "history": [],
+        "boughtName": "Avocado Bag Hass Medium",
+        "category": "fresh produce",
+        "packSize": "bag",
+        "expiresAt": null,
+        "status": "good"
+      }
+    ],
+    "consumedReceiptLots": [],
+    "updatedAt": 1797793194760
+  },
+  "dried_cranberry": {
+    "base": "dried_cranberry",
+    "displayName": "Dried Cranberries",
+    "unit": "ea",
+    "lots": [
+      {
+        "lotId": "rcpt-2026-11-19-t8bphr1rv3",
+        "qty": 1,
+        "unit": "ea",
+        "addedAt": "2026-11-19",
+        "receiptDate": "2026-11-19",
+        "storage": "pantry",
+        "source": "receipt",
+        "unconfirmed": false,
+        "history": [],
+        "boughtName": "Dried Cranberries",
+        "category": "dried fruit",
+        "expiresAt": null,
+        "status": "good"
+      }
+    ],
+    "consumedReceiptLots": [],
+    "updatedAt": 1797793194760
+  },
+  "pomegranate_seeds_8oz": {
+    "base": "pomegranate_seeds_8oz",
+    "displayName": "Pomegranate Seeds",
+    "unit": "8 oz",
+    "lots": [
+      {
+        "lotId": "rcpt-2026-11-19-1mzx1u3l1y",
+        "qty": 1,
+        "unit": "8 oz",
+        "addedAt": "2026-11-19",
+        "receiptDate": "2026-11-19",
+        "storage": "pantry",
+        "source": "receipt",
+        "unconfirmed": false,
+        "history": [],
+        "boughtName": "Pomegranate Seeds",
+        "category": "fresh produce",
+        "packSize": "8 oz",
+        "expiresAt": null,
+        "status": "good"
+      }
+    ],
+    "consumedReceiptLots": [],
+    "updatedAt": 1797793194760
+  },
+  "cabbage_green_shred_10oz": {
+    "base": "cabbage_green_shred_10oz",
+    "displayName": "Cabbage Green Shred",
+    "unit": "10 oz",
+    "lots": [
+      {
+        "lotId": "rcpt-2026-11-19-1j3p7851v1",
+        "qty": 1,
+        "unit": "10 oz",
+        "addedAt": "2026-11-19",
+        "receiptDate": "2026-11-19",
+        "storage": "pantry",
+        "source": "receipt",
+        "unconfirmed": false,
+        "history": [],
+        "boughtName": "Cabbage Green Shred",
+        "category": "fresh produce",
+        "packSize": "10 oz",
+        "expiresAt": null,
+        "status": "good"
+      },
+      {
+        "lotId": "rcpt-2026-11-19-aqfn471r7b",
+        "qty": 1,
+        "unit": "10 oz",
+        "addedAt": "2026-11-19",
+        "receiptDate": "2026-11-19",
+        "storage": "pantry",
+        "source": "receipt",
+        "unconfirmed": false,
+        "history": [],
+        "boughtName": "Cabbage Green Shred",
+        "category": "fresh produce",
+        "packSize": "10 oz",
+        "expiresAt": null,
+        "status": "good"
+      }
+    ],
+    "consumedReceiptLots": [],
+    "updatedAt": 1797793194760
+  },
+  "bouquet_medium_seasonal": {
+    "base": "bouquet_medium_seasonal",
+    "displayName": "Bqt Medium Seasonal",
+    "unit": "medium",
+    "lots": [
+      {
+        "lotId": "rcpt-2026-11-19-11rac6p2fh",
+        "qty": 1,
+        "unit": "medium",
+        "addedAt": "2026-11-19",
+        "receiptDate": "2026-11-19",
+        "storage": "pantry",
+        "source": "receipt",
+        "unconfirmed": false,
+        "history": [],
+        "boughtName": "Bqt Medium Seasonal",
+        "category": "flowers",
+        "packSize": "medium",
+        "expiresAt": null,
+        "status": "good"
+      }
+    ],
+    "consumedReceiptLots": [],
+    "updatedAt": 1797793194761
+  },
+  "kale_greens_10oz": {
+    "base": "kale_greens_10oz",
+    "displayName": "Greens Kale",
+    "unit": "10 oz",
+    "lots": [
+      {
+        "lotId": "rcpt-2026-11-19-jtlaad1y21",
+        "qty": 1,
+        "unit": "10 oz",
+        "addedAt": "2026-11-19",
+        "receiptDate": "2026-11-19",
+        "storage": "pantry",
+        "source": "receipt",
+        "unconfirmed": false,
+        "history": [],
+        "boughtName": "Greens Kale",
+        "category": "leafy greens",
+        "packSize": "10 oz",
+        "expiresAt": null,
+        "status": "good"
+      },
+      {
+        "lotId": "rcpt-2026-11-19-3jjfwbxlks",
+        "qty": 1,
+        "unit": "10 oz",
+        "addedAt": "2026-11-19",
+        "receiptDate": "2026-11-19",
+        "storage": "pantry",
+        "source": "receipt",
+        "unconfirmed": false,
+        "history": [],
+        "boughtName": "Greens Kale",
+        "category": "leafy greens",
+        "packSize": "10 oz",
+        "expiresAt": null,
+        "status": "good"
+      }
+    ],
+    "consumedReceiptLots": [],
+    "updatedAt": 1797793194763
+  },
+  "semi_sweet_chocolate_chip": {
+    "base": "semi_sweet_chocolate_chip",
+    "displayName": "Semi Sweet Choc Chips",
+    "unit": "ea",
+    "lots": [
+      {
+        "lotId": "rcpt-2026-11-19-1wzk75ng7c",
+        "qty": 1,
+        "unit": "ea",
+        "addedAt": "2026-11-19",
+        "receiptDate": "2026-11-19",
+        "storage": "pantry",
+        "source": "receipt",
+        "unconfirmed": false,
+        "history": [],
+        "boughtName": "Semi Sweet Choc Chips",
+        "category": "chocolate chips",
+        "expiresAt": null,
+        "status": "good"
+      }
+    ],
+    "consumedReceiptLots": [],
+    "updatedAt": 1797793194763
   }
 }
