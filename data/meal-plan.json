@@ -4813,7 +4813,94 @@
                 "drafted": true,
                 "locked": false,
                 "variant": "beef",
-                "reason": "Ground-beef night · Beef version · Favorite · Not made in 4 wks · Leftovers cover a lunch"
+                "reason": "Ground-beef night · Beef version · Favorite · Not made in 4 wks · Leftovers cover a lunch",
+                "cookedAt": 1797821526279,
+                "pantryDeductions": [
+                  {
+                    "baseKey": "black bean",
+                    "lotId": "rcpt-2026-11-08-1faz0p8l9v",
+                    "deductedQty": 1,
+                    "rawConvertedQty": 1,
+                    "ceilingDeductedQty": 1,
+                    "exactFractionUsed": false,
+                    "unit": "ea",
+                    "dishTitle": "Burritos",
+                    "prevLot": {
+                      "lotId": "rcpt-2026-11-08-1faz0p8l9v",
+                      "qty": 1,
+                      "unit": "ea",
+                      "addedAt": "2026-11-08",
+                      "receiptDate": "2026-11-08",
+                      "storage": "pantry",
+                      "source": "receipt",
+                      "unconfirmed": false,
+                      "history": [],
+                      "boughtName": "Black Beans",
+                      "category": "black beans",
+                      "expiresAt": "2028-11-07",
+                      "status": "good"
+                    }
+                  },
+                  {
+                    "baseKey": "tomato stem",
+                    "lotId": "rcpt-2026-11-15-df799n9wbm",
+                    "deductedQty": 0.86,
+                    "rawConvertedQty": 0.58,
+                    "ceilingDeductedQty": 1,
+                    "exactFractionUsed": true,
+                    "unit": "lb",
+                    "dishTitle": "Burritos",
+                    "prevLot": {
+                      "lotId": "rcpt-2026-11-15-df799n9wbm",
+                      "qty": 0.86,
+                      "unit": "lb",
+                      "addedAt": "2026-11-15",
+                      "receiptDate": "2026-11-15",
+                      "storage": "pantry",
+                      "source": "receipt",
+                      "unconfirmed": false,
+                      "history": [
+                        {
+                          "at": "2026-11-26",
+                          "delta": -0.4,
+                          "qtyAfter": 0.86,
+                          "kind": "cooked",
+                          "dish": "Margherita Pizza"
+                        }
+                      ],
+                      "boughtName": "Tomato Stem",
+                      "category": "tomatoes",
+                      "openedAt": "2026-11-26",
+                      "expiresAt": null,
+                      "status": "good"
+                    }
+                  },
+                  {
+                    "baseKey": "tomato stem",
+                    "lotId": "rcpt-2026-12-07-1evurr41yq",
+                    "deductedQty": 0.14,
+                    "rawConvertedQty": 0.58,
+                    "ceilingDeductedQty": 1,
+                    "exactFractionUsed": true,
+                    "unit": "lb",
+                    "dishTitle": "Burritos",
+                    "prevLot": {
+                      "lotId": "rcpt-2026-12-07-1evurr41yq",
+                      "qty": 1.2,
+                      "unit": "lb",
+                      "addedAt": "2026-12-07",
+                      "receiptDate": "2026-12-07",
+                      "storage": "pantry",
+                      "source": "receipt",
+                      "unconfirmed": false,
+                      "history": [],
+                      "boughtName": "Tomato Stem",
+                      "category": "tomatoes",
+                      "expiresAt": null,
+                      "status": "good"
+                    }
+                  }
+                ]
               }
             ]
           }
