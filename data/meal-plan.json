@@ -5856,6 +5856,25 @@
           "at": 1798385948389,
           "qty": 1,
           "unit": ""
+        },
+        {
+          "key": "fresh ginger|tsp",
+          "session": "smy68hugrz8wp2s",
+          "at": 1798399276155,
+          "qty": 1,
+          "unit": "tsp"
+        },
+        {
+          "key": "shallot|",
+          "session": "smy68hugrz8wp2s",
+          "at": 1798399277251,
+          "qty": 4,
+          "unit": ""
+        },
+        {
+          "key": "avocado oil|",
+          "session": "smy68hugrz8wp2s",
+          "at": 1798399279965
         }
       ],
       "manualItems": [],
