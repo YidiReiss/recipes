@@ -5121,10 +5121,9 @@
             ]
           },
           "dinner": {
-            "recipe": null,
-            "custom": null,
-            "skipped": false,
-            "note": ""
+            "dishes": [],
+            "skipped": true,
+            "note": "Invited to Kayla and jake"
           }
         },
         {
