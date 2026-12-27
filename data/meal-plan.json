@@ -5622,7 +5622,15 @@
       ],
       "haveGenerated": [],
       "manualItems": [],
-      "optionalPromoted": []
+      "optionalPromoted": [],
+      "draftChips": {
+        "hostingFri": false,
+        "hostingSat": false,
+        "eatOut": [
+          5
+        ],
+        "useUp": []
+      }
     }
   },
   "recipePrefs": {
