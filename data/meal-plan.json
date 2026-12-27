@@ -5901,6 +5901,13 @@
           "key": "chicken piece|",
           "session": "smy68hugrz8wp2s",
           "at": 1798399312356
+        },
+        {
+          "key": "red wine (something you'd drink, not cooking wine)|bottle",
+          "session": "smy68hugrz8wp2s",
+          "at": 1798399317152,
+          "qty": 2,
+          "unit": "bottle"
         }
       ],
       "manualItems": [],
