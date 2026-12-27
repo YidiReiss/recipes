@@ -5748,6 +5748,20 @@
           "key": "cornflake, crushed slightly (for coating)|",
           "session": "smy60e1zl8hkh01",
           "at": 1798385666526
+        },
+        {
+          "key": "idaho potato (about 4.5-5 lb total)|",
+          "session": "smy60e1zl8hkh01",
+          "at": 1798385712209,
+          "qty": 10,
+          "unit": ""
+        },
+        {
+          "key": "carrot|",
+          "session": "smy60e1zl8hkh01",
+          "at": 1798385713788,
+          "qty": 2,
+          "unit": ""
         }
       ],
       "manualItems": [],
