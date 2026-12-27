@@ -2592,5 +2592,16 @@
     "actor": "site-editor (Yidi)",
     "note": "Changed ingredients",
     "created_at": "2026-12-27T15:36:03.048Z"
+  },
+  {
+    "id": "edit-my60ha95-ul2p",
+    "status": "done",
+    "type": "direct-edit",
+    "edit_target": "macarone-paflotski",
+    "recipe_id": "macarone-paflotski",
+    "title": "Macarone Paflotski",
+    "actor": "site-editor (Yidi)",
+    "note": "Changed ingredients, needs_side",
+    "created_at": "2026-12-27T15:36:51.997Z"
   }
 ]
