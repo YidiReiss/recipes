@@ -5776,6 +5776,13 @@
           "at": 1798385735343,
           "qty": 2.5,
           "unit": ""
+        },
+        {
+          "key": "tomato sauce|15-oz can",
+          "session": "smy60e1zl8hkh01",
+          "at": 1798385826798,
+          "qty": 1,
+          "unit": "15-oz can"
         }
       ],
       "manualItems": [],
