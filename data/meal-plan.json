@@ -5849,10 +5849,23 @@
           "key": "plain flour (for dredging, seasoned with salt and pepper)|",
           "session": "smy60e1zl8hkh01",
           "at": 1798385885350
+        },
+        {
+          "key": "peeled 2-inch chunk of raw carrot|",
+          "session": "smy60e1zl8hkh01",
+          "at": 1798385948389,
+          "qty": 1,
+          "unit": ""
         }
       ],
       "manualItems": [],
-      "optionalPromoted": [],
+      "optionalPromoted": [
+        {
+          "key": "peeled 2-inch chunk of raw carrot|",
+          "promotedAt": null,
+          "removedAt": 1798385948390
+        }
+      ],
       "draftChips": {
         "hostingFri": false,
         "hostingSat": false,
