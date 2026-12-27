@@ -90,7 +90,7 @@
   "pdf": null,
   "needs_kosher_review": false,
   "kosher_review_notes": "",
-  "pdf_stale": true,
+  "pdf_stale": false,
   "needs_side": false,
   "history": [
     {
@@ -115,6 +115,15 @@
         }
       ],
       "reasoning": null
+    },
+    {
+      "ts": "2026-12-27T16:45:19.159Z",
+      "actor": "sous-chef",
+      "action": "re-press",
+      "changes": [
+        "PDF regenerated"
+      ],
+      "reasoning": "pdf_stale was true (photo replaced / recipe edited)"
     }
   ]
 }
