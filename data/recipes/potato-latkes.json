@@ -96,7 +96,7 @@
   "pdf": "pdfs/potato-latkes.pdf",
   "needs_kosher_review": false,
   "kosher_review_notes": "",
-  "pdf_stale": true,
+  "pdf_stale": false,
   "history": [
     {
       "ts": "2026-12-20T18:54:22.895703Z",
@@ -124,6 +124,15 @@
         }
       ],
       "reasoning": null
+    },
+    {
+      "ts": "2026-12-27T16:45:37.001Z",
+      "actor": "sous-chef",
+      "action": "re-press",
+      "changes": [
+        "PDF regenerated"
+      ],
+      "reasoning": "pdf_stale was true (photo replaced / recipe edited)"
     }
   ]
 }
