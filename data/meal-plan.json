@@ -5790,6 +5790,20 @@
           "at": 1798385829917,
           "qty": 1,
           "unit": "tbsp"
+        },
+        {
+          "key": "red wine vinegar or sherry vinegar|tbsp",
+          "session": "smy60e1zl8hkh01",
+          "at": 1798385845482,
+          "qty": 1,
+          "unit": "tbsp"
+        },
+        {
+          "key": "rice vinegar|tbsp",
+          "session": "smy60e1zl8hkh01",
+          "at": 1798385846587,
+          "qty": 1,
+          "unit": "tbsp"
         }
       ],
       "manualItems": [],
