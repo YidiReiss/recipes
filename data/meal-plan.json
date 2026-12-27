@@ -5570,12 +5570,12 @@
             "note": "",
             "dishes": [
               {
-                "recipe": "penne-alla-vodka",
+                "recipe": "michelin-star-beef-short-ribs-fallow",
                 "leftovers": false,
                 "cookDate": null,
-                "drafted": true,
-                "locked": false,
-                "reason": "Favorite · Not made in 4 wks · Leftovers cover a lunch"
+                "drafted": false,
+                "reason": null,
+                "locked": true
               }
             ]
           }
@@ -5588,7 +5588,7 @@
             "note": "",
             "dishes": [
               {
-                "recipe": "penne-alla-vodka",
+                "recipe": "michelin-star-beef-short-ribs-fallow",
                 "leftovers": true,
                 "cookDate": null,
                 "drafted": true,
@@ -5658,7 +5658,7 @@
             "note": "",
             "dishes": [
               {
-                "recipe": "penne-alla-vodka",
+                "recipe": "cornflake-chicken",
                 "leftovers": true,
                 "cookDate": null,
                 "drafted": true,
@@ -5693,7 +5693,7 @@
             "note": "",
             "dishes": [
               {
-                "recipe": "cornflake-chicken",
+                "recipe": "gochujang-korean-tofu",
                 "leftovers": true,
                 "cookDate": null,
                 "drafted": true,
