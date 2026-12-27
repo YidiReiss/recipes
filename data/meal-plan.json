@@ -5811,6 +5811,13 @@
           "at": 1798385851370,
           "qty": 1,
           "unit": "tbsp"
+        },
+        {
+          "key": "full-fat mayonnaise|cup",
+          "session": "smy60e1zl8hkh01",
+          "at": 1798385860386,
+          "qty": 0.5,
+          "unit": "cup"
         }
       ],
       "manualItems": [],
