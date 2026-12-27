@@ -5882,6 +5882,13 @@
           "at": 1798399281239,
           "qty": 1,
           "unit": ""
+        },
+        {
+          "key": "egg|",
+          "session": "smy68hugrz8wp2s",
+          "at": 1798399300261,
+          "qty": 3,
+          "unit": ""
         }
       ],
       "manualItems": [],
