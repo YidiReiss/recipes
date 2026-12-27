@@ -5121,9 +5121,20 @@
             ]
           },
           "dinner": {
-            "dishes": [],
+            "recipe": null,
+            "custom": null,
             "skipped": true,
-            "note": "Invited to Kayla and jake"
+            "note": "Invited to Kayla and jake",
+            "dishes": [
+              {
+                "recipe": "sheet-pan-garlic-butter-mushrooms",
+                "leftovers": false,
+                "cookDate": null,
+                "drafted": false,
+                "reason": null,
+                "locked": true
+              }
+            ]
           }
         },
         {
