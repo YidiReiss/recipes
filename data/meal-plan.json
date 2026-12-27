@@ -5762,6 +5762,20 @@
           "at": 1798385713788,
           "qty": 2,
           "unit": ""
+        },
+        {
+          "key": "garlic|clove",
+          "session": "smy60e1zl8hkh01",
+          "at": 1798385733856,
+          "qty": 7,
+          "unit": "clove"
+        },
+        {
+          "key": "onion|",
+          "session": "smy60e1zl8hkh01",
+          "at": 1798385735343,
+          "qty": 2.5,
+          "unit": ""
         }
       ],
       "manualItems": [],
