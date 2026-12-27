@@ -5825,6 +5825,13 @@
           "at": 1798385866659,
           "qty": 0.25,
           "unit": "cup"
+        },
+        {
+          "key": "tomato paste|tbsp",
+          "session": "smy60e1zl8hkh01",
+          "at": 1798385873669,
+          "qty": 3,
+          "unit": "tbsp"
         }
       ],
       "manualItems": [],
