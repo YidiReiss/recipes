@@ -971,7 +971,7 @@
     "lots": [
       {
         "lotId": "rcpt-2026-11-15-bhkajgkmuw",
-        "qty": 0.8333,
+        "qty": 0.75,
         "unit": "12 ct",
         "addedAt": "2026-11-15",
         "receiptDate": "2026-11-15",
@@ -985,6 +985,13 @@
             "qtyAfter": 0.8333,
             "kind": "cooked",
             "dish": "Chocolate Chip Oreo Cookie Cake"
+          },
+          {
+            "at": "2026-12-27",
+            "delta": -0.0833,
+            "qtyAfter": 0.75,
+            "kind": "cooked",
+            "dish": "No-Fry Chicken Hot Poppers"
           }
         ],
         "boughtName": "X-Large Eggs",
@@ -996,7 +1003,7 @@
       }
     ],
     "consumedReceiptLots": [],
-    "updatedAt": 1795362219904
+    "updatedAt": 1798383186868
   },
   "polly o twist cheese mozzarella cheddar": {
     "base": "polly o twist cheese mozzarella cheddar",
@@ -2738,7 +2745,7 @@
         "category": "potatoes",
         "packSize": "5 lb",
         "expiresAt": "2026-12-21",
-        "status": "good"
+        "status": "expired"
       }
     ],
     "consumedReceiptLots": [],
@@ -3235,7 +3242,7 @@
         "category": "milk",
         "packSize": "64 oz",
         "expiresAt": "2026-12-21",
-        "status": "good"
+        "status": "expired"
       }
     ],
     "consumedReceiptLots": [],
