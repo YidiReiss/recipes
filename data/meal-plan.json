@@ -5133,6 +5133,14 @@
                 "drafted": false,
                 "reason": null,
                 "locked": true
+              },
+              {
+                "recipe": "sheet-pan-garlic-butter-mushrooms",
+                "leftovers": false,
+                "cookDate": null,
+                "drafted": false,
+                "reason": null,
+                "locked": true
               }
             ]
           }
