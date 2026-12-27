@@ -971,7 +971,7 @@
     "lots": [
       {
         "lotId": "rcpt-2026-11-15-bhkajgkmuw",
-        "qty": 0.75,
+        "qty": 0.6667,
         "unit": "12 ct",
         "addedAt": "2026-11-15",
         "receiptDate": "2026-11-15",
@@ -992,6 +992,13 @@
             "qtyAfter": 0.75,
             "kind": "cooked",
             "dish": "No-Fry Chicken Hot Poppers"
+          },
+          {
+            "at": "2026-12-27",
+            "delta": -0.0833,
+            "qtyAfter": 0.6667,
+            "kind": "cooked",
+            "dish": "Salmon Loaf En Croute with Cucumber Dill Sauce"
           }
         ],
         "boughtName": "X-Large Eggs",
@@ -1003,7 +1010,7 @@
       }
     ],
     "consumedReceiptLots": [],
-    "updatedAt": 1798383186868
+    "updatedAt": 1798383200346
   },
   "polly o twist cheese mozzarella cheddar": {
     "base": "polly o twist cheese mozzarella cheddar",
