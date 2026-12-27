@@ -4935,45 +4935,7 @@
                 "cookDate": null,
                 "drafted": false,
                 "reason": null,
-                "locked": true,
-                "cookedAt": 1798383186796,
-                "pantryDeductions": [
-                  {
-                    "baseKey": "jacks f x large egg",
-                    "lotId": "rcpt-2026-11-15-bhkajgkmuw",
-                    "deductedQty": 0.0833,
-                    "rawConvertedQty": 0.0833,
-                    "ceilingDeductedQty": 0.0833,
-                    "exactFractionUsed": false,
-                    "unit": "12 ct",
-                    "dishTitle": "No-Fry Chicken Hot Poppers",
-                    "prevLot": {
-                      "lotId": "rcpt-2026-11-15-bhkajgkmuw",
-                      "qty": 0.8333,
-                      "unit": "12 ct",
-                      "addedAt": "2026-11-15",
-                      "receiptDate": "2026-11-15",
-                      "storage": "fridge",
-                      "source": "receipt",
-                      "unconfirmed": false,
-                      "history": [
-                        {
-                          "at": "2026-11-22",
-                          "delta": -0.1667,
-                          "qtyAfter": 0.8333,
-                          "kind": "cooked",
-                          "dish": "Chocolate Chip Oreo Cookie Cake"
-                        }
-                      ],
-                      "boughtName": "X-Large Eggs",
-                      "category": "eggs",
-                      "packSize": "12 ct",
-                      "openedAt": "2026-11-22",
-                      "expiresAt": null,
-                      "status": "good"
-                    }
-                  }
-                ]
+                "locked": true
               }
             ]
           }
@@ -5008,7 +4970,9 @@
                 "cookDate": null,
                 "drafted": false,
                 "reason": null,
-                "locked": true
+                "locked": true,
+                "cookedAt": 1798383190007,
+                "pantryDeductions": []
               }
             ]
           }
