@@ -730,48 +730,48 @@
           "lunch": {
             "dishes": [],
             "skipped": true,
-            "note": "Vacation — eating out / away"
+            "note": "Vacation \u2014 eating out / away"
           },
           "dinner": {
             "dishes": [],
             "skipped": true,
-            "note": "Vacation — eating out / away"
+            "note": "Vacation \u2014 eating out / away"
           }
         },
         {
           "lunch": {
             "dishes": [],
             "skipped": true,
-            "note": "Vacation — eating out / away"
+            "note": "Vacation \u2014 eating out / away"
           },
           "dinner": {
             "dishes": [],
             "skipped": true,
-            "note": "Vacation — eating out / away"
+            "note": "Vacation \u2014 eating out / away"
           }
         },
         {
           "lunch": {
             "dishes": [],
             "skipped": true,
-            "note": "Vacation — eating out / away"
+            "note": "Vacation \u2014 eating out / away"
           },
           "dinner": {
             "dishes": [],
             "skipped": true,
-            "note": "Vacation — eating out / away"
+            "note": "Vacation \u2014 eating out / away"
           }
         },
         {
           "lunch": {
             "dishes": [],
             "skipped": true,
-            "note": "Vacation — eating out / away"
+            "note": "Vacation \u2014 eating out / away"
           },
           "dinner": {
             "dishes": [],
             "skipped": true,
-            "note": "Vacation — eating out / away"
+            "note": "Vacation \u2014 eating out / away"
           }
         }
       ],
@@ -834,14 +834,14 @@
             "recipe": null,
             "custom": null,
             "skipped": true,
-            "note": "Vacation — eating out / away",
+            "note": "Vacation \u2014 eating out / away",
             "dishes": []
           },
           "dinner": {
             "recipe": null,
             "custom": null,
             "skipped": true,
-            "note": "Vacation — eating out / away",
+            "note": "Vacation \u2014 eating out / away",
             "dishes": []
           }
         },
@@ -850,14 +850,14 @@
             "recipe": null,
             "custom": null,
             "skipped": true,
-            "note": "Vacation — eating out / away",
+            "note": "Vacation \u2014 eating out / away",
             "dishes": []
           },
           "dinner": {
             "recipe": null,
             "custom": null,
             "skipped": true,
-            "note": "Vacation — eating out / away",
+            "note": "Vacation \u2014 eating out / away",
             "dishes": []
           }
         },
@@ -866,14 +866,14 @@
             "recipe": null,
             "custom": null,
             "skipped": true,
-            "note": "Vacation — eating out / away",
+            "note": "Vacation \u2014 eating out / away",
             "dishes": []
           },
           "dinner": {
             "recipe": null,
             "custom": null,
             "skipped": true,
-            "note": "Vacation — eating out / away",
+            "note": "Vacation \u2014 eating out / away",
             "dishes": []
           }
         },
@@ -882,14 +882,14 @@
             "recipe": null,
             "custom": null,
             "skipped": true,
-            "note": "Vacation — eating out / away",
+            "note": "Vacation \u2014 eating out / away",
             "dishes": []
           },
           "dinner": {
             "recipe": null,
             "custom": null,
             "skipped": true,
-            "note": "Vacation — eating out / away",
+            "note": "Vacation \u2014 eating out / away",
             "dishes": []
           }
         },
@@ -1024,7 +1024,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": true,
-                "reason": "Pasta night · Leftovers cover a lunch"
+                "reason": "Pasta night \u00b7 Leftovers cover a lunch"
               }
             ]
           }
@@ -1059,7 +1059,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Favorite · Leftovers cover a lunch"
+                "reason": "Favorite \u00b7 Leftovers cover a lunch"
               },
               {
                 "recipe": "rice",
@@ -1147,7 +1147,7 @@
                 "cookDate": null,
                 "locked": true,
                 "drafted": true,
-                "reason": "Standing — Thursday pizza night"
+                "reason": "Standing \u2014 Thursday pizza night"
               }
             ]
           }
@@ -1704,7 +1704,7 @@
                 "cookDate": null,
                 "locked": true,
                 "drafted": true,
-                "reason": "Standing — Thursday pizza night"
+                "reason": "Standing \u2014 Thursday pizza night"
               }
             ]
           }
@@ -1923,7 +1923,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Chicken night · Favorite · Leftovers cover a lunch",
+                "reason": "Chicken night \u00b7 Favorite \u00b7 Leftovers cover a lunch",
                 "cookedAt": 1795174555089,
                 "pantryDeductions": [
                   {
@@ -2169,7 +2169,7 @@
                 "cookDate": null,
                 "locked": true,
                 "drafted": true,
-                "reason": "Standing — Thursday pizza night",
+                "reason": "Standing \u2014 Thursday pizza night",
                 "cookedAt": 1795142832516,
                 "pantryDeductions": []
               }
@@ -3569,7 +3569,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Fish / veg night · Favorite · Leftovers cover a lunch",
+                "reason": "Fish / veg night \u00b7 Favorite \u00b7 Leftovers cover a lunch",
                 "cookedAt": 1795747838267,
                 "pantryDeductions": []
               }
@@ -3859,7 +3859,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Favorite · Leftovers cover a lunch"
+                "reason": "Favorite \u00b7 Leftovers cover a lunch"
               }
             ]
           }
@@ -3894,7 +3894,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Chicken night · Rated fine · Not made in 3 wks · Leftovers cover a lunch",
+                "reason": "Chicken night \u00b7 Rated fine \u00b7 Not made in 3 wks \u00b7 Leftovers cover a lunch",
                 "cookedAt": 1796208131191,
                 "pantryDeductions": []
               },
@@ -3976,7 +3976,7 @@
                 "cookDate": null,
                 "locked": true,
                 "drafted": true,
-                "reason": "Standing — Thursday pizza night"
+                "reason": "Standing \u2014 Thursday pizza night"
               }
             ]
           }
@@ -4686,7 +4686,7 @@
                 "cookDate": null,
                 "locked": true,
                 "drafted": true,
-                "reason": "Standing — Thursday pizza night",
+                "reason": "Standing \u2014 Thursday pizza night",
                 "cookedAt": 1797594746521,
                 "pantryDeductions": []
               }
@@ -4731,7 +4731,7 @@
                 "drafted": false,
                 "reason": null,
                 "locked": true,
-                "custom": "At Moskowitz — Egg Fried Rice (made for them)"
+                "custom": "At Moskowitz \u2014 Egg Fried Rice (made for them)"
               }
             ]
           },
@@ -4813,7 +4813,7 @@
                 "drafted": true,
                 "locked": false,
                 "variant": "beef",
-                "reason": "Ground-beef night · Beef version · Favorite · Not made in 4 wks · Leftovers cover a lunch",
+                "reason": "Ground-beef night \u00b7 Beef version \u00b7 Favorite \u00b7 Not made in 4 wks \u00b7 Leftovers cover a lunch",
                 "cookedAt": 1797821526279,
                 "pantryDeductions": [
                   {
@@ -5015,7 +5015,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Favorite · Not made in 9 wks · Leftovers cover a lunch",
+                "reason": "Favorite \u00b7 Not made in 9 wks \u00b7 Leftovers cover a lunch",
                 "cookedAt": 1798383200197,
                 "pantryDeductions": [
                   {
@@ -5095,7 +5095,7 @@
                 "cookDate": null,
                 "locked": true,
                 "drafted": true,
-                "reason": "Standing — Thursday pizza night",
+                "reason": "Standing \u2014 Thursday pizza night",
                 "cookedAt": 1798383208450,
                 "pantryDeductions": []
               }
@@ -5540,7 +5540,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Ground-beef night · Favorite · Not made in 4 wks · Leftovers cover a lunch"
+                "reason": "Ground-beef night \u00b7 Favorite \u00b7 Not made in 4 wks \u00b7 Leftovers cover a lunch"
               }
             ]
           }
@@ -5618,7 +5618,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Chicken night · Favorite · Not made in 3 wks · Leftovers cover a lunch"
+                "reason": "Chicken night \u00b7 Favorite \u00b7 Not made in 3 wks \u00b7 Leftovers cover a lunch"
               }
             ]
           }
@@ -5653,7 +5653,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Fish / veg night · Favorite · Not made in 4 wks · Leftovers cover a lunch"
+                "reason": "Fish / veg night \u00b7 Favorite \u00b7 Not made in 4 wks \u00b7 Leftovers cover a lunch"
               }
             ]
           }
@@ -5688,7 +5688,7 @@
                 "cookDate": null,
                 "locked": true,
                 "drafted": true,
-                "reason": "Standing — Thursday pizza night"
+                "reason": "Standing \u2014 Thursday pizza night"
               }
             ]
           }
@@ -6230,7 +6230,12 @@
     },
     "no-fry-hot-poppers": {
       "rating": "favorite",
-      "updatedAt": 1798383188227,
+      "updatedAt": 1798481848460,
+      "updatedBy": "Yidi"
+    },
+    "barley-mushroom-soup": {
+      "rating": "favorite",
+      "updatedAt": 1798481848460,
       "updatedBy": "Yidi"
     }
   },
@@ -6261,7 +6266,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Ground-beef night · Favorite · Leftovers cover a lunch"
+                "reason": "Ground-beef night \u00b7 Favorite \u00b7 Leftovers cover a lunch"
               }
             ],
             "skipped": false,
@@ -6294,7 +6299,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Pasta night · Leftovers cover a lunch"
+                "reason": "Pasta night \u00b7 Leftovers cover a lunch"
               }
             ],
             "skipped": false,
@@ -6327,7 +6332,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Chicken night · Leftovers cover a lunch"
+                "reason": "Chicken night \u00b7 Leftovers cover a lunch"
               }
             ],
             "skipped": false,
@@ -6360,7 +6365,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Fish / veg night · Leftovers cover a lunch"
+                "reason": "Fish / veg night \u00b7 Leftovers cover a lunch"
               }
             ],
             "skipped": false,
@@ -6393,7 +6398,7 @@
                 "cookDate": null,
                 "locked": true,
                 "drafted": true,
-                "reason": "Standing — Thursday pizza night"
+                "reason": "Standing \u2014 Thursday pizza night"
               }
             ],
             "skipped": false,
@@ -6426,7 +6431,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Shabbat dinner · Never made — worth a try"
+                "reason": "Shabbat dinner \u00b7 Never made \u2014 worth a try"
               }
             ],
             "skipped": false,
@@ -6442,7 +6447,7 @@
                 "cookDate": "2026-11-05",
                 "drafted": true,
                 "locked": false,
-                "reason": "Shabbat lunch · Cook Thursday"
+                "reason": "Shabbat lunch \u00b7 Cook Thursday"
               }
             ],
             "skipped": false,
@@ -6473,7 +6478,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Pasta night · Leftovers cover a lunch"
+                "reason": "Pasta night \u00b7 Leftovers cover a lunch"
               }
             ],
             "skipped": false,
@@ -6506,7 +6511,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Chicken night · Leftovers cover a lunch"
+                "reason": "Chicken night \u00b7 Leftovers cover a lunch"
               }
             ],
             "skipped": false,
@@ -6539,7 +6544,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Fish / veg night · Leftovers cover a lunch"
+                "reason": "Fish / veg night \u00b7 Leftovers cover a lunch"
               }
             ],
             "skipped": false,
@@ -6572,7 +6577,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Pasta night · #2 this week · Leftovers cover a lunch"
+                "reason": "Pasta night \u00b7 #2 this week \u00b7 Leftovers cover a lunch"
               }
             ],
             "skipped": false,
@@ -6605,7 +6610,7 @@
                 "cookDate": null,
                 "locked": true,
                 "drafted": true,
-                "reason": "Standing — Thursday pizza night"
+                "reason": "Standing \u2014 Thursday pizza night"
               }
             ],
             "skipped": false,
@@ -6638,7 +6643,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Shabbat dinner · Never made — worth a try"
+                "reason": "Shabbat dinner \u00b7 Never made \u2014 worth a try"
               }
             ],
             "skipped": false,
@@ -6654,7 +6659,7 @@
                 "cookDate": "2026-11-05",
                 "drafted": true,
                 "locked": false,
-                "reason": "Shabbat lunch · Cook Thursday"
+                "reason": "Shabbat lunch \u00b7 Cook Thursday"
               }
             ],
             "skipped": false,
@@ -6708,7 +6713,7 @@
                 "drafted": true,
                 "locked": true,
                 "variant": "beef",
-                "reason": "Ground-beef night · Beef version · Favorite · Never made — worth a try · Leftovers cover a lunch"
+                "reason": "Ground-beef night \u00b7 Beef version \u00b7 Favorite \u00b7 Never made \u2014 worth a try \u00b7 Leftovers cover a lunch"
               }
             ]
           }
@@ -6795,7 +6800,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Pasta night · Favorite · Never made — worth a try · Leftovers cover a lunch"
+                "reason": "Pasta night \u00b7 Favorite \u00b7 Never made \u2014 worth a try \u00b7 Leftovers cover a lunch"
               }
             ]
           }
@@ -6830,7 +6835,7 @@
                 "cookDate": null,
                 "locked": true,
                 "drafted": true,
-                "reason": "Standing — Thursday pizza night"
+                "reason": "Standing \u2014 Thursday pizza night"
               }
             ]
           }
@@ -6895,7 +6900,7 @@
                 "drafted": true,
                 "locked": false,
                 "variant": "beef",
-                "reason": "Ground-beef night · Beef version · Favorite · Never made — worth a try · Leftovers cover a lunch"
+                "reason": "Ground-beef night \u00b7 Beef version \u00b7 Favorite \u00b7 Never made \u2014 worth a try \u00b7 Leftovers cover a lunch"
               }
             ],
             "skipped": false,
@@ -6970,7 +6975,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Pasta night · Favorite · Leftovers cover a lunch"
+                "reason": "Pasta night \u00b7 Favorite \u00b7 Leftovers cover a lunch"
               }
             ],
             "skipped": false,
@@ -7001,7 +7006,7 @@
                 "cookDate": null,
                 "locked": true,
                 "drafted": true,
-                "reason": "Standing — Thursday pizza night"
+                "reason": "Standing \u2014 Thursday pizza night"
               }
             ],
             "skipped": false,
@@ -7071,7 +7076,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Ground-beef night · Favorite · Leftovers cover a lunch"
+                "reason": "Ground-beef night \u00b7 Favorite \u00b7 Leftovers cover a lunch"
               }
             ],
             "skipped": false,
@@ -7104,7 +7109,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Pasta night · Favorite · Leftovers cover a lunch"
+                "reason": "Pasta night \u00b7 Favorite \u00b7 Leftovers cover a lunch"
               }
             ],
             "skipped": false,
@@ -7137,7 +7142,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Chicken night · Favorite · Leftovers cover a lunch"
+                "reason": "Chicken night \u00b7 Favorite \u00b7 Leftovers cover a lunch"
               }
             ],
             "skipped": false,
@@ -7170,7 +7175,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Fish / veg night · Favorite · Leftovers cover a lunch"
+                "reason": "Fish / veg night \u00b7 Favorite \u00b7 Leftovers cover a lunch"
               }
             ],
             "skipped": false,
@@ -7203,7 +7208,7 @@
                 "cookDate": null,
                 "locked": true,
                 "drafted": true,
-                "reason": "Standing — Thursday pizza night"
+                "reason": "Standing \u2014 Thursday pizza night"
               }
             ],
             "skipped": false,
@@ -7236,7 +7241,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Shabbat dinner · Favorite · Never made — worth a try · Serves a crowd"
+                "reason": "Shabbat dinner \u00b7 Favorite \u00b7 Never made \u2014 worth a try \u00b7 Serves a crowd"
               }
             ],
             "skipped": false,
@@ -7252,7 +7257,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Shabbat lunch · Rated fine"
+                "reason": "Shabbat lunch \u00b7 Rated fine"
               }
             ],
             "skipped": false,
@@ -7283,7 +7288,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Ground-beef night · Favorite · Leftovers cover a lunch"
+                "reason": "Ground-beef night \u00b7 Favorite \u00b7 Leftovers cover a lunch"
               }
             ],
             "skipped": false,
@@ -7314,7 +7319,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Pasta night · Favorite · Leftovers cover a lunch"
+                "reason": "Pasta night \u00b7 Favorite \u00b7 Leftovers cover a lunch"
               }
             ],
             "skipped": false,
@@ -7345,7 +7350,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Chicken night · Favorite · Leftovers cover a lunch"
+                "reason": "Chicken night \u00b7 Favorite \u00b7 Leftovers cover a lunch"
               }
             ],
             "skipped": false,
@@ -7376,7 +7381,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Fish / veg night · Favorite · Leftovers cover a lunch"
+                "reason": "Fish / veg night \u00b7 Favorite \u00b7 Leftovers cover a lunch"
               }
             ],
             "skipped": false,
@@ -7407,7 +7412,7 @@
                 "cookDate": null,
                 "locked": true,
                 "drafted": true,
-                "reason": "Standing — Thursday pizza night"
+                "reason": "Standing \u2014 Thursday pizza night"
               }
             ],
             "skipped": false,
@@ -7438,7 +7443,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Shabbat dinner · Favorite · Never made — worth a try"
+                "reason": "Shabbat dinner \u00b7 Favorite \u00b7 Never made \u2014 worth a try"
               }
             ],
             "skipped": false,
@@ -7486,7 +7491,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Ground-beef night · Favorite · Leftovers cover a lunch"
+                "reason": "Ground-beef night \u00b7 Favorite \u00b7 Leftovers cover a lunch"
               }
             ],
             "skipped": false,
@@ -7517,7 +7522,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Pasta night · Favorite · Leftovers cover a lunch"
+                "reason": "Pasta night \u00b7 Favorite \u00b7 Leftovers cover a lunch"
               }
             ],
             "skipped": false,
@@ -7548,7 +7553,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Fish / veg night · Favorite · Leftovers cover a lunch"
+                "reason": "Fish / veg night \u00b7 Favorite \u00b7 Leftovers cover a lunch"
               }
             ],
             "skipped": false,
@@ -7579,7 +7584,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Chicken night · Leftovers cover a lunch"
+                "reason": "Chicken night \u00b7 Leftovers cover a lunch"
               }
             ],
             "skipped": false,
@@ -7610,7 +7615,7 @@
                 "cookDate": null,
                 "locked": true,
                 "drafted": true,
-                "reason": "Standing — Thursday pizza night"
+                "reason": "Standing \u2014 Thursday pizza night"
               }
             ],
             "skipped": false,
@@ -7641,7 +7646,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Shabbat dinner · Favorite · Never made — worth a try"
+                "reason": "Shabbat dinner \u00b7 Favorite \u00b7 Never made \u2014 worth a try"
               }
             ],
             "skipped": false,
@@ -7657,7 +7662,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Shabbat lunch · Favorite"
+                "reason": "Shabbat lunch \u00b7 Favorite"
               }
             ],
             "skipped": false,
@@ -7686,7 +7691,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Ground-beef night · Favorite · Leftovers cover a lunch"
+                "reason": "Ground-beef night \u00b7 Favorite \u00b7 Leftovers cover a lunch"
               }
             ],
             "skipped": false,
@@ -7717,7 +7722,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Pasta night · Favorite · Leftovers cover a lunch"
+                "reason": "Pasta night \u00b7 Favorite \u00b7 Leftovers cover a lunch"
               }
             ],
             "skipped": false,
@@ -7748,7 +7753,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Fish / veg night · Favorite · Leftovers cover a lunch"
+                "reason": "Fish / veg night \u00b7 Favorite \u00b7 Leftovers cover a lunch"
               }
             ],
             "skipped": false,
@@ -7779,7 +7784,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Chicken night · Leftovers cover a lunch"
+                "reason": "Chicken night \u00b7 Leftovers cover a lunch"
               }
             ],
             "skipped": false,
@@ -7810,7 +7815,7 @@
                 "cookDate": null,
                 "locked": true,
                 "drafted": true,
-                "reason": "Standing — Thursday pizza night"
+                "reason": "Standing \u2014 Thursday pizza night"
               }
             ],
             "skipped": false,
@@ -7841,7 +7846,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Shabbat dinner · Favorite · Never made — worth a try"
+                "reason": "Shabbat dinner \u00b7 Favorite \u00b7 Never made \u2014 worth a try"
               }
             ],
             "skipped": false,
@@ -7857,7 +7862,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Shabbat lunch · Favorite"
+                "reason": "Shabbat lunch \u00b7 Favorite"
               }
             ],
             "skipped": false,
@@ -7898,7 +7903,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Pasta night · Favorite · Leftovers cover a lunch"
+                "reason": "Pasta night \u00b7 Favorite \u00b7 Leftovers cover a lunch"
               }
             ],
             "skipped": false,
@@ -7929,7 +7934,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Fish / veg night · Favorite · Not made in 6 wks · Leftovers cover a lunch"
+                "reason": "Fish / veg night \u00b7 Favorite \u00b7 Not made in 6 wks \u00b7 Leftovers cover a lunch"
               }
             ],
             "skipped": false,
@@ -7960,7 +7965,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Chicken night · Rated fine · Not made in 3 wks · Leftovers cover a lunch"
+                "reason": "Chicken night \u00b7 Rated fine \u00b7 Not made in 3 wks \u00b7 Leftovers cover a lunch"
               }
             ],
             "skipped": false,
@@ -7991,7 +7996,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Pasta night · #2 this week · Favorite · Leftovers cover a lunch"
+                "reason": "Pasta night \u00b7 #2 this week \u00b7 Favorite \u00b7 Leftovers cover a lunch"
               }
             ],
             "skipped": false,
@@ -8022,7 +8027,7 @@
                 "cookDate": null,
                 "locked": true,
                 "drafted": true,
-                "reason": "Standing — Thursday pizza night"
+                "reason": "Standing \u2014 Thursday pizza night"
               }
             ],
             "skipped": false,
@@ -8053,7 +8058,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Shabbat dinner · Favorite · Never made — worth a try"
+                "reason": "Shabbat dinner \u00b7 Favorite \u00b7 Never made \u2014 worth a try"
               }
             ],
             "skipped": false,
@@ -8069,7 +8074,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Shabbat lunch · Favorite"
+                "reason": "Shabbat lunch \u00b7 Favorite"
               }
             ],
             "skipped": false,
@@ -8098,7 +8103,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Pasta night · Favorite · Leftovers cover a lunch"
+                "reason": "Pasta night \u00b7 Favorite \u00b7 Leftovers cover a lunch"
               }
             ],
             "skipped": false,
@@ -8129,7 +8134,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Fish / veg night · Favorite · Not made in 6 wks · Leftovers cover a lunch"
+                "reason": "Fish / veg night \u00b7 Favorite \u00b7 Not made in 6 wks \u00b7 Leftovers cover a lunch"
               }
             ],
             "skipped": false,
@@ -8160,7 +8165,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Chicken night · Rated fine · Not made in 3 wks · Leftovers cover a lunch"
+                "reason": "Chicken night \u00b7 Rated fine \u00b7 Not made in 3 wks \u00b7 Leftovers cover a lunch"
               }
             ],
             "skipped": false,
@@ -8191,7 +8196,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Pasta night · #2 this week · Favorite · Leftovers cover a lunch"
+                "reason": "Pasta night \u00b7 #2 this week \u00b7 Favorite \u00b7 Leftovers cover a lunch"
               }
             ],
             "skipped": false,
@@ -8222,7 +8227,7 @@
                 "cookDate": null,
                 "locked": true,
                 "drafted": true,
-                "reason": "Standing — Thursday pizza night"
+                "reason": "Standing \u2014 Thursday pizza night"
               }
             ],
             "skipped": false,
@@ -8253,7 +8258,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Shabbat dinner · Favorite · Never made — worth a try"
+                "reason": "Shabbat dinner \u00b7 Favorite \u00b7 Never made \u2014 worth a try"
               }
             ],
             "skipped": false,
@@ -8269,7 +8274,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Shabbat lunch · Favorite"
+                "reason": "Shabbat lunch \u00b7 Favorite"
               }
             ],
             "skipped": false,
@@ -8336,7 +8341,7 @@
                 "drafted": true,
                 "locked": false,
                 "variant": "beef",
-                "reason": "Ground-beef night · Beef version · Favorite · Not made in 3 wks · Leftovers cover a lunch"
+                "reason": "Ground-beef night \u00b7 Beef version \u00b7 Favorite \u00b7 Not made in 3 wks \u00b7 Leftovers cover a lunch"
               }
             ],
             "skipped": false,
@@ -8369,7 +8374,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Pasta night · Favorite · Not made in 4 wks · Leftovers cover a lunch"
+                "reason": "Pasta night \u00b7 Favorite \u00b7 Not made in 4 wks \u00b7 Leftovers cover a lunch"
               }
             ],
             "skipped": false,
@@ -8402,7 +8407,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Chicken night · Favorite · Not made in 3 wks · Leftovers cover a lunch"
+                "reason": "Chicken night \u00b7 Favorite \u00b7 Not made in 3 wks \u00b7 Leftovers cover a lunch"
               }
             ],
             "skipped": false,
@@ -8435,7 +8440,7 @@
                 "cookDate": null,
                 "locked": true,
                 "drafted": true,
-                "reason": "Standing — Thursday pizza night"
+                "reason": "Standing \u2014 Thursday pizza night"
               }
             ],
             "skipped": false,
@@ -8458,7 +8463,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Shabbat dinner · Favorite · Never made — worth a try"
+                "reason": "Shabbat dinner \u00b7 Favorite \u00b7 Never made \u2014 worth a try"
               }
             ],
             "skipped": false,
@@ -8474,7 +8479,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Shabbat lunch · Favorite"
+                "reason": "Shabbat lunch \u00b7 Favorite"
               }
             ],
             "skipped": false,
@@ -8529,7 +8534,7 @@
                 "drafted": true,
                 "locked": false,
                 "variant": "beef",
-                "reason": "Ground-beef night · Beef version · Favorite · Not made in 3 wks · Leftovers cover a lunch"
+                "reason": "Ground-beef night \u00b7 Beef version \u00b7 Favorite \u00b7 Not made in 3 wks \u00b7 Leftovers cover a lunch"
               }
             ],
             "skipped": false,
@@ -8562,7 +8567,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Pasta night · Favorite · Not made in 4 wks · Leftovers cover a lunch"
+                "reason": "Pasta night \u00b7 Favorite \u00b7 Not made in 4 wks \u00b7 Leftovers cover a lunch"
               }
             ],
             "skipped": false,
@@ -8595,7 +8600,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Chicken night · Favorite · Not made in 3 wks · Leftovers cover a lunch"
+                "reason": "Chicken night \u00b7 Favorite \u00b7 Not made in 3 wks \u00b7 Leftovers cover a lunch"
               }
             ],
             "skipped": false,
@@ -8628,7 +8633,7 @@
                 "cookDate": null,
                 "locked": true,
                 "drafted": true,
-                "reason": "Standing — Thursday pizza night"
+                "reason": "Standing \u2014 Thursday pizza night"
               }
             ],
             "skipped": false,
@@ -8651,7 +8656,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Shabbat dinner · Favorite · Never made — worth a try"
+                "reason": "Shabbat dinner \u00b7 Favorite \u00b7 Never made \u2014 worth a try"
               }
             ],
             "skipped": false,
@@ -8667,7 +8672,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Shabbat lunch · Favorite"
+                "reason": "Shabbat lunch \u00b7 Favorite"
               }
             ],
             "skipped": false,
@@ -8724,7 +8729,7 @@
                 "drafted": true,
                 "locked": false,
                 "variant": "beef",
-                "reason": "Ground-beef night · Beef version · Favorite · Not made in 4 wks · Leftovers cover a lunch"
+                "reason": "Ground-beef night \u00b7 Beef version \u00b7 Favorite \u00b7 Not made in 4 wks \u00b7 Leftovers cover a lunch"
               }
             ],
             "skipped": false,
@@ -8755,7 +8760,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Pasta night · Favorite · Not made in 5 wks · Leftovers cover a lunch"
+                "reason": "Pasta night \u00b7 Favorite \u00b7 Not made in 5 wks \u00b7 Leftovers cover a lunch"
               }
             ],
             "skipped": false,
@@ -8786,7 +8791,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Chicken night · Favorite · Leftovers cover a lunch"
+                "reason": "Chicken night \u00b7 Favorite \u00b7 Leftovers cover a lunch"
               }
             ],
             "skipped": false,
@@ -8817,7 +8822,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Fish / veg night · Favorite · Not made in 3 wks · Leftovers cover a lunch"
+                "reason": "Fish / veg night \u00b7 Favorite \u00b7 Not made in 3 wks \u00b7 Leftovers cover a lunch"
               }
             ],
             "skipped": false,
@@ -8848,7 +8853,7 @@
                 "cookDate": null,
                 "locked": true,
                 "drafted": true,
-                "reason": "Standing — Thursday pizza night"
+                "reason": "Standing \u2014 Thursday pizza night"
               }
             ],
             "skipped": false,
@@ -8869,7 +8874,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Shabbat dinner · Favorite · Never made — worth a try"
+                "reason": "Shabbat dinner \u00b7 Favorite \u00b7 Never made \u2014 worth a try"
               }
             ],
             "skipped": false,
@@ -8906,7 +8911,7 @@
                 "drafted": true,
                 "locked": false,
                 "variant": "beef",
-                "reason": "Ground-beef night · Beef version · Favorite · Not made in 4 wks · Leftovers cover a lunch"
+                "reason": "Ground-beef night \u00b7 Beef version \u00b7 Favorite \u00b7 Not made in 4 wks \u00b7 Leftovers cover a lunch"
               }
             ],
             "skipped": false,
@@ -8937,7 +8942,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Pasta night · Favorite · Not made in 5 wks · Leftovers cover a lunch"
+                "reason": "Pasta night \u00b7 Favorite \u00b7 Not made in 5 wks \u00b7 Leftovers cover a lunch"
               }
             ],
             "skipped": false,
@@ -8968,7 +8973,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Chicken night · Favorite · Leftovers cover a lunch"
+                "reason": "Chicken night \u00b7 Favorite \u00b7 Leftovers cover a lunch"
               }
             ],
             "skipped": false,
@@ -8999,7 +9004,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Fish / veg night · Favorite · Not made in 3 wks · Leftovers cover a lunch"
+                "reason": "Fish / veg night \u00b7 Favorite \u00b7 Not made in 3 wks \u00b7 Leftovers cover a lunch"
               }
             ],
             "skipped": false,
@@ -9030,7 +9035,7 @@
                 "cookDate": null,
                 "locked": true,
                 "drafted": true,
-                "reason": "Standing — Thursday pizza night"
+                "reason": "Standing \u2014 Thursday pizza night"
               }
             ],
             "skipped": false,
@@ -9051,7 +9056,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Shabbat dinner · Favorite · Never made — worth a try"
+                "reason": "Shabbat dinner \u00b7 Favorite \u00b7 Never made \u2014 worth a try"
               }
             ],
             "skipped": false,
@@ -9109,7 +9114,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Ground-beef night · Favorite · Not made in 4 wks · Leftovers cover a lunch"
+                "reason": "Ground-beef night \u00b7 Favorite \u00b7 Not made in 4 wks \u00b7 Leftovers cover a lunch"
               }
             ],
             "skipped": false,
@@ -9140,7 +9145,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Pasta night · Favorite · Not made in 4 wks · Leftovers cover a lunch"
+                "reason": "Pasta night \u00b7 Favorite \u00b7 Not made in 4 wks \u00b7 Leftovers cover a lunch"
               }
             ],
             "skipped": false,
@@ -9171,7 +9176,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Chicken night · Favorite · Not made in 3 wks · Leftovers cover a lunch"
+                "reason": "Chicken night \u00b7 Favorite \u00b7 Not made in 3 wks \u00b7 Leftovers cover a lunch"
               }
             ],
             "skipped": false,
@@ -9202,7 +9207,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Fish / veg night · Favorite · Not made in 4 wks · Leftovers cover a lunch"
+                "reason": "Fish / veg night \u00b7 Favorite \u00b7 Not made in 4 wks \u00b7 Leftovers cover a lunch"
               }
             ],
             "skipped": false,
@@ -9233,7 +9238,7 @@
                 "cookDate": null,
                 "locked": true,
                 "drafted": true,
-                "reason": "Standing — Thursday pizza night"
+                "reason": "Standing \u2014 Thursday pizza night"
               }
             ],
             "skipped": false,
@@ -9291,7 +9296,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Ground-beef night · Favorite · Not made in 4 wks · Leftovers cover a lunch"
+                "reason": "Ground-beef night \u00b7 Favorite \u00b7 Not made in 4 wks \u00b7 Leftovers cover a lunch"
               }
             ],
             "skipped": false,
@@ -9322,7 +9327,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Pasta night · Favorite · Not made in 4 wks · Leftovers cover a lunch"
+                "reason": "Pasta night \u00b7 Favorite \u00b7 Not made in 4 wks \u00b7 Leftovers cover a lunch"
               }
             ],
             "skipped": false,
@@ -9353,7 +9358,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Chicken night · Favorite · Not made in 3 wks · Leftovers cover a lunch"
+                "reason": "Chicken night \u00b7 Favorite \u00b7 Not made in 3 wks \u00b7 Leftovers cover a lunch"
               }
             ],
             "skipped": false,
@@ -9384,7 +9389,7 @@
                 "cookDate": null,
                 "drafted": true,
                 "locked": false,
-                "reason": "Fish / veg night · Favorite · Not made in 4 wks · Leftovers cover a lunch"
+                "reason": "Fish / veg night \u00b7 Favorite \u00b7 Not made in 4 wks \u00b7 Leftovers cover a lunch"
               }
             ],
             "skipped": false,
@@ -9415,7 +9420,7 @@
                 "cookDate": null,
                 "locked": true,
                 "drafted": true,
-                "reason": "Standing — Thursday pizza night"
+                "reason": "Standing \u2014 Thursday pizza night"
               }
             ],
             "skipped": false,
